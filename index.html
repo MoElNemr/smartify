@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="brand_name">Smartify - حلول الأنظمة الذكية وأتمتة المباني</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome / RemixIcon Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Unified Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo-brand">
+                <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+                <span>SMARTIFY</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <div class="nav-links">
+                    <a href="index.html" class="active" data-i18n="nav.home">الرئيسية</a>
+                    <a href="services.html" data-i18n="nav.services">الخدمات</a>
+                    <a href="packages.html" data-i18n="nav.packages">الباقات</a>
+                    <a href="about.html" data-i18n="nav.about">من نحن</a>
+                    <a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a>
+                    <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
+                    <a href="blog.html" data-i18n="nav.blog">المدونة</a>
+                    <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
+                    <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
+                    <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="lang-btn">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>English</span>
+                    </button>
+                    <a href="quote.html" class="btn btn-primary" data-i18n="cta.book_inspection">احجز معاينة مجانية</a>
+                    <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>
+                    <span data-i18n="hero.title_main">ارتقِ بأسلوب حياتك.</span><br>
+                    <span style="color: var(--primary);" data-i18n="hero.title_accent">بمنتهى السهولة والذكاء.</span>
+                </h1>
+                <p data-i18n="hero.desc">
+                    نحن في Smartify نبتكر حلولاً متكاملة للمنازل والشركات الذكية، تمنحك التحكم الكامل في الإضاءة، الأمان، والتكييف بلمسة واحدة أو بأمر صوتي.
+                </p>
+                <div class="hero-buttons">
+                    <a href="services.html" class="btn btn-primary" data-i18n="cta.explore_services">استكشف خدماتنا</a>
+                    <a href="quote.html" class="btn btn-outline" data-i18n="cta.request_quote">احصل على عرض سعر</a>
+                </div>
+            </div>
+            
+            <div class="hero-media">
+                <div class="hero-card-preview">
+                    <!-- SVG Hero Smart Control Illustration -->
+                    <svg viewBox="0 0 600 400" width="100%" height="100%" style="background: var(--bg-dark-teal); display: block;">
+                        <rect width="600" height="400" fill="#063B32" />
+                        <circle cx="300" cy="200" r="140" fill="#0B5C4D" opacity="0.6" />
+                        <circle cx="300" cy="200" r="90" fill="#0D6E5C" opacity="0.8" />
+                        <!-- Central Smart Hub -->
+                        <circle cx="300" cy="200" r="45" fill="#D1E7DF" />
+                        <path d="M290 190 L310 190 L310 210 L290 210 Z" fill="#063B32" />
+                        <circle cx="300" cy="180" r="6" fill="#063B32" />
+                        <!-- Satellite Icons -->
+                        <g transform="translate(180, 120)">
+                            <circle cx="0" cy="0" r="24" fill="#EAF4F1" />
+                            <path d="M-6 -2 L6 -2 L0 -10 Z" fill="#0B5C4D" />
+                            <rect x="-6" y="-2" width="12" height="10" fill="#0B5C4D" />
+                        </g>
+                        <g transform="translate(420, 120)">
+                            <circle cx="0" cy="0" r="24" fill="#EAF4F1" />
+                            <circle cx="0" cy="-2" r="6" fill="#0B5C4D" />
+                            <path d="M-8 8 C-8 2, 8 2, 8 8 Z" fill="#0B5C4D" />
+                        </g>
+                        <g transform="translate(180, 280)">
+                            <circle cx="0" cy="0" r="24" fill="#EAF4F1" />
+                            <path d="M-6 4 L6 4 L4 -8 L-4 -8 Z" fill="#0B5C4D" />
+                        </g>
+                        <g transform="translate(420, 280)">
+                            <circle cx="0" cy="0" r="24" fill="#EAF4F1" />
+                            <rect x="-8" y="-8" width="16" height="16" rx="3" fill="#0B5C4D" />
+                        </g>
+                        <!-- Connecting Waves -->
+                        <line x1="300" y1="200" x2="180" y2="120" stroke="#D1E7DF" stroke-width="2" stroke-dasharray="4,4" />
+                        <line x1="300" y1="200" x2="420" y2="120" stroke="#D1E7DF" stroke-width="2" stroke-dasharray="4,4" />
+                        <line x1="300" y1="200" x2="180" y2="280" stroke="#D1E7DF" stroke-width="2" stroke-dasharray="4,4" />
+                        <line x1="300" y1="200" x2="420" y2="280" stroke="#D1E7DF" stroke-width="2" stroke-dasharray="4,4" />
+                        <!-- Text -->
+                        <text x="300" y="360" text-anchor="middle" fill="#EAF4F1" font-size="18" font-weight="bold" font-family="sans-serif">SMARTIFY ECOSYSTEM</text>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Pills Row (Matches Image Feature Bar) -->
+        <section class="features-bar">
+            <div class="features-grid">
+                <div class="feature-pill">
+                    <div class="pill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="pill-text">
+                        <h4 data-i18n="hero.pill_1_title">جودة احترافية</h4>
+                        <p data-i18n="hero.pill_1_desc">أحدث الأجهزة العالمية مع تنفيذ عالي الدقة.</p>
+                    </div>
+                </div>
+
+                <div class="feature-pill">
+                    <div class="pill-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <div class="pill-text">
+                        <h4 data-i18n="hero.pill_2_title">حلول ذكية</h4>
+                        <p data-i18n="hero.pill_2_desc">مصممة خصيصاً لتناسب احتياجات مكانك.</p>
+                    </div>
+                </div>
+
+                <div class="feature-pill">
+                    <div class="pill-icon"><i class="fa-solid fa-users"></i></div>
+                    <div class="pill-text">
+                        <h4 data-i18n="hero.pill_3_title">للجميع</h4>
+                        <p data-i18n="hero.pill_3_desc">حلول مرنة للمنازل، المكاتب، والفنادق.</p>
+                    </div>
+                </div>
+
+                <div class="feature-pill">
+                    <div class="pill-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <div class="pill-text">
+                        <h4 data-i18n="hero.pill_4_title">توفير واستدامة</h4>
+                        <p data-i18n="hero.pill_4_desc">تقليل استهلاك الطاقة بنسبة تصل إلى 35%.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="container">
+            <h2 data-i18n="services.title">حلولنا الذكية المتكاملة</h2>
+            <p class="section-subtitle" data-i18n="services.subtitle">نقدم حلولاً ذكية مصممة حسب نوع مكانك وليس مجرد منتجات منفصلة</p>
+
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-house-laptop"></i></div>
+                    <h3 data-i18n="services.smart_home">Smart Home</h3>
+                    <p data-i18n="services.smart_home_desc">تحكم كامل في الإضاءة، التكييف، الستائر، والأجهزة الكهربائية من هاتفك أو عن طريق أليكسا وجوجل.</p>
+                    <div class="card-action">
+                        <a href="services.html" class="circle-arrow-btn"><i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-building"></i></div>
+                    <h3 data-i18n="services.smart_office">Smart Office</h3>
+                    <p data-i18n="services.smart_office_desc">أنظمة اجتماعات تفاعلية، إدارة طاقة ذكية، والتحكم في الدخول لتوفير بيئة عمل متطورة وأكثر إنتاجية.</p>
+                    <div class="card-action">
+                        <a href="services.html" class="circle-arrow-btn"><i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-user-shield"></i></div>
+                    <h3 data-i18n="services.smart_security">Smart Security</h3>
+                    <p data-i18n="services.smart_security_desc">كاميرات مراقبة ذكية، أقفال إلكترونية بصمة وبركود، وأنظمة إنذار مبكر ضد السرقات والتسريبات.</p>
+                    <div class="card-action">
+                        <a href="services.html" class="circle-arrow-btn"><i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3 data-i18n="services.smart_lighting">Smart Lighting</h3>
+                    <p data-i18n="services.smart_lighting_desc">سيناريوهات إضاءة مخصصة للمزاج والأنشطة، إضاءة مخفية متحركة، وتوفير عالي في استهلاك الكهرباء.</p>
+                    <div class="card-action">
+                        <a href="services.html" class="circle-arrow-btn"><i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-sliders"></i></div>
+                    <h3 data-i18n="services.appliance_control">التحكم في الأجهزة</h3>
+                    <p data-i18n="services.appliance_control_desc">ربط الشاشات، أجهزة الصوت، والستائر الكهربائية بجداول زمنية وحساسات حركة لراحة لا مثيل لها.</p>
+                    <div class="card-action">
+                        <a href="services.html" class="circle-arrow-btn"><i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-hotel"></i></div>
+                    <h3 data-i18n="services.hotel_enterprise">أنظمة الفنادق والشركات</h3>
+                    <p data-i18n="services.hotel_enterprise_desc">أنظمة RCU للفنادق لإدارة الغرف ذكياً وتوفير الطاقة مع تجربة فاخرة للنزلاء.</p>
+                    <div class="card-action">
+                        <a href="services.html" class="circle-arrow-btn"><i class="fa-solid fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section style="background: #ffffff; padding: 4rem 0; border-top: 1px solid var(--card-border);">
+            <div class="container">
+                <h2 data-i18n="why_us.title">لماذا Smartify؟</h2>
+                <p class="section-subtitle" data-i18n="why_us.subtitle">نبتكر تجربة فريدة تجمع بين التقنية العالية والأناقة وسهولة الاستخدام</p>
+
+                <div class="grid-4">
+                    <div class="feature-pill" style="flex-direction: column; text-align: center; align-items: center;">
+                        <div class="pill-icon" style="width: 60px; height: 60px; font-size: 1.8rem;"><i class="fa-solid fa-hammer"></i></div>
+                        <div class="pill-text">
+                            <h4 data-i18n="why_us.reason_1_title">بدون تكسير في الحوائط</h4>
+                            <p data-i18n="why_us.reason_1_desc">نستخدم أحدث التقنيات اللاسلكية للتثبيت السريع دون الحاجة لتعديلات إنشائية.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-pill" style="flex-direction: column; text-align: center; align-items: center;">
+                        <div class="pill-icon" style="width: 60px; height: 60px; font-size: 1.8rem;"><i class="fa-solid fa-microphone-lines"></i></div>
+                        <div class="pill-text">
+                            <h4 data-i18n="why_us.reason_2_title">تحكم صوتي كامل</h4>
+                            <p data-i18n="why_us.reason_2_desc">دعم كامل باللغتين العربية والإنجليزي مع Apple Siri، Amazon Alexa، وGoogle Assistant.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-pill" style="flex-direction: column; text-align: center; align-items: center;">
+                        <div class="pill-icon" style="width: 60px; height: 60px; font-size: 1.8rem;"><i class="fa-solid fa-award"></i></div>
+                        <div class="pill-text">
+                            <h4 data-i18n="why_us.reason_3_title">ضمان 5 سنوات</h4>
+                            <p data-i18n="why_us.reason_3_desc">ضمان حقيقي يصل إلى 5 سنوات على الأجهزة مع دعم فني وصيانة دورية.</p>
+                        </div>
+                    </div>
+
+                    <div class="feature-pill" style="flex-direction: column; text-align: center; align-items: center;">
+                        <div class="pill-icon" style="width: 60px; height: 60px; font-size: 1.8rem;"><i class="fa-solid fa-plug-circle-check"></i></div>
+                        <div class="pill-text">
+                            <h4 data-i18n="why_us.reason_4_title">وفر في الكهرباء</h4>
+                            <p data-i18n="why_us.reason_4_desc">حساسات ذكية تفصل الأجهزة والتكييف تلقائياً عند مغادرة الغرفة لتوفير أقصى قدر من الطاقة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Steps -->
+        <section class="container">
+            <h2 data-i18n="process.title">خطوات العمل معنا</h2>
+            <p class="section-subtitle" data-i18n="process.subtitle">رحلة سلسة ومنظمة من الفكرة وحتى التشغيل والدعم المستمر</p>
+
+            <div class="workflow-steps">
+                <div class="step-card">
+                    <div class="step-badge">1</div>
+                    <h3 data-i18n="process.step_1_title">1. المعاينة المجانية</h3>
+                    <p data-i18n="process.step_1_desc">يزورك مهندس مختص لفحص المكان وفهم كافة الاحتياجات والمتطلبات.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-badge">2</div>
+                    <h3 data-i18n="process.step_2_title">2. تصميم الحل المناسب</h3>
+                    <p data-i18n="process.step_2_desc">نعد لك مخططاً تقنياً وعرض سعر مخصص يتناسب مع ميزانيتك.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-badge">3</div>
+                    <h3 data-i18n="process.step_3_title">3. التوريد والتركيب</h3>
+                    <p data-i18n="process.step_3_desc">فريقنا الهندسي يقوم بتركيب وبرمجة النظام في وقت قياسي وبأعلى دقة.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-badge">4</div>
+                    <h3 data-i18n="process.step_4_title">4. الدعم والتدريب</h3>
+                    <p data-i18n="process.step_4_desc">ندربك على استخدام التطبيق ونقدم لك خدمة صيانة ودعم فني دائم.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Counter Banner -->
+        <div class="stats-banner">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3 data-i18n="stats.projects">+500</h3>
+                    <p data-i18n="stats.projects">مشروع منفذ</p>
+                </div>
+                <div class="stat-item">
+                    <h3 data-i18n="stats.clients">+200</h3>
+                    <p data-i18n="stats.clients">عميل سعيد</p>
+                </div>
+                <div class="stat-item">
+                    <h3 data-i18n="stats.rating">4.9/5</h3>
+                    <p data-i18n="stats.rating">تقييم العملاء</p>
+                </div>
+                <div class="stat-item">
+                    <h3 data-i18n="stats.guarantee">5 سنوات</h3>
+                    <p data-i18n="stats.guarantee">ضمان شامل</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Banner -->
+        <section class="cta-banner">
+            <h2>جاهز لتحويل مكانك إلى عالم ذكي؟</h2>
+            <p>احصل على معاينة مجانية واستشارة تقنية من مهندسينا الآن</p>
+            <a href="quote.html" class="btn btn-secondary cta-button" data-i18n="cta.book_inspection">احجز معاينة مجانية الآن</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo-brand">
+                    <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <span>SMARTIFY</span>
+                </div>
+                <p data-i18n="footer.desc">Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4 data-i18n="footer.quick_links">روابط السريعة</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">الخدمات</a></li>
+                    <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+                    <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4 data-i18n="footer.services_head">خدماتنا</h4>
+                <ul>
+                    <li><a href="services.html" data-i18n="services.smart_home">Smart Home</a></li>
+                    <li><a href="services.html" data-i18n="services.smart_office">Smart Office</a></li>
+                    <li><a href="services.html" data-i18n="services.smart_security">Smart Security</a></li>
+                    <li><a href="services.html" data-i18n="services.smart_lighting">Smart Lighting</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
+                <ul>
+                    <li><i class="fa-solid fa-phone" style="margin-inline-end: 8px;"></i> +20 100 000 0000</li>
+                    <li><i class="fa-solid fa-envelope" style="margin-inline-end: 8px;"></i> info@smartify.eg</li>
+                    <li><i class="fa-solid fa-location-dot" style="margin-inline-end: 8px;"></i> القاهرة، مصر</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+        </div>
+    </footer>
+
+    <!-- Translation & App Scripts -->
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="nav.quote">اطلب تصميم نظامك الذكي - Smartify</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo-brand">
+                <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+                <span>SMARTIFY</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <div class="nav-links">
+                    <a href="index.html" data-i18n="nav.home">الرئيسية</a>
+                    <a href="services.html" data-i18n="nav.services">الخدمات</a>
+                    <a href="packages.html" data-i18n="nav.packages">الباقات</a>
+                    <a href="about.html" data-i18n="nav.about">من نحن</a>
+                    <a href="quote.html" class="active" data-i18n="nav.quote">اطلب تصميم نظامك</a>
+                    <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
+                    <a href="blog.html" data-i18n="nav.blog">المدونة</a>
+                    <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
+                    <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
+                    <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="lang-btn">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>English</span>
+                    </button>
+                    <a href="quote.html" class="btn btn-primary" data-i18n="cta.book_inspection">احجز معاينة مجانية</a>
+                    <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app-content">
+        <section class="container">
+            <h1 style="text-align: center; margin-bottom: 0.5rem;" data-i18n="quote.title">اطلب تصميم نظامك الذكي</h1>
+            <p class="section-subtitle" data-i18n="quote.subtitle">قم بتعبئة النموذج وسنقوم بإعداد تصميم مخصص يتناسب تماماً مع مساحتك وميزانيتك</p>
+
+            <div class="form-card">
+                <form id="quote-form">
+                    <div class="form-grid">
+                        <!-- Name -->
+                        <div class="form-group">
+                            <label data-i18n="quote.name">الاسم بالكامل</label>
+                            <input type="text" class="form-control" id="client-name" required placeholder="مثال: أحمد محمد" data-i18n-placeholder="quote.name">
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="form-group">
+                            <label data-i18n="quote.phone">رقم الهاتف / الواتساب</label>
+                            <input type="tel" class="form-control" id="client-phone" required placeholder="01000000000" data-i18n-placeholder="quote.phone">
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label data-i18n="quote.email">البريد الإلكتروني</label>
+                            <input type="email" class="form-control" id="client-email" placeholder="name@example.com" data-i18n-placeholder="quote.email">
+                        </div>
+
+                        <!-- Property Type -->
+                        <div class="form-group">
+                            <label data-i18n="quote.property_type">نوع المكان</label>
+                            <select class="form-control" id="property-type" required>
+                                <option value="فيلة / قصر" data-i18n="quote.prop_villa">فيلة / قصر</option>
+                                <option value="شقة مسكونة / جديدة" data-i18n="quote.prop_apt">شقة مسكونة / جديدة</option>
+                                <option value="مكتب / شركة" data-i18n="quote.prop_office">مكتب / شركة</option>
+                                <option value="فندق / مشروع تجاري" data-i18n="quote.prop_hotel">فندق / مشروع تجاري</option>
+                            </select>
+                        </div>
+
+                        <!-- Area -->
+                        <div class="form-group">
+                            <label data-i18n="quote.area_sqm">المساحة التقريبية (متر مربع)</label>
+                            <input type="number" class="form-control" id="property-area" placeholder="مثال: 250" data-i18n-placeholder="quote.area_sqm">
+                        </div>
+
+                        <!-- Budget -->
+                        <div class="form-group">
+                            <label data-i18n="quote.budget">الميزانية التقريبية</label>
+                            <select class="form-control" id="budget-tier">
+                                <option value="اقتصادية (Smart Starter)" data-i18n="quote.budget_light">اقتصادية (Smart Starter)</option>
+                                <option value="متوسطة (Smart Comfort)" selected data-i18n="quote.budget_mid">متوسطة (Smart Comfort)</option>
+                                <option value="فاخرة (Smart Luxury)" data-i18n="quote.budget_high">فاخرة (Smart Luxury)</option>
+                            </select>
+                        </div>
+
+                        <!-- Services Checkboxes -->
+                        <div class="form-group full-width">
+                            <label data-i18n="quote.services_needed">الخدمات المطلوبة</label>
+                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.8rem; margin-top: 0.5rem;">
+                                <label style="font-weight: normal; cursor: pointer; display: flex; align-items: center; gap: 0.5rem;">
+                                    <input type="checkbox" name="services" value="Smart Home (إضاءة وتكييف)"> Smart Home (إضاءة وتكييف)
+                                </label>
+                                <label style="font-weight: normal; cursor: pointer; display: flex; align-items: center; gap: 0.5rem;">
+                                    <input type="checkbox" name="services" value="أقفال وأمان ذكي"> أقفال وأمان ذكي
+                                </label>
+                                <label style="font-weight: normal; cursor: pointer; display: flex; align-items: center; gap: 0.5rem;">
+                                    <input type="checkbox" name="services" value="ستائر كهربائية"> ستائر كهربائية
+                                </label>
+                                <label style="font-weight: normal; cursor: pointer; display: flex; align-items: center; gap: 0.5rem;">
+                                    <input type="checkbox" name="services" value="نظام صوتي وسينما"> نظام صوتي وسينما
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Notes -->
+                        <div class="form-group full-width">
+                            <label data-i18n="quote.notes">تفاصيل أو ملاحظات إضافية</label>
+                            <textarea class="form-control" id="notes" placeholder="اكتب أي استفسارات أو تفاصيل إضافية هنا..." data-i18n-placeholder="quote.notes"></textarea>
+                        </div>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 2rem;">
+                        <button type="submit" class="btn btn-primary" style="width: 100%; max-width: 400px; padding: 1rem;" data-i18n="cta.submit_quote">
+                            <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> إرسال الطلب عبر واتساب
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo-brand">
+                    <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <span>SMARTIFY</span>
+                </div>
+                <p data-i18n="footer.desc">Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer.quick_links">روابط السريعة</h4>
+                <ul>
+                    <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+                    <li><a href="services.html" data-i18n="nav.services">الخدمات</a></li>
+                    <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer.services_head">خدماتنا</h4>
+                <ul>
+                    <li><a href="services.html" data-i18n="services.smart_home">Smart Home</a></li>
+                    <li><a href="services.html" data-i18n="services.smart_office">Smart Office</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
+                <ul>
+                    <li><i class="fa-solid fa-phone" style="margin-inline-end: 8px;"></i> +20 100 000 0000</li>
+                    <li><i class="fa-solid fa-envelope" style="margin-inline-end: 8px;"></i> info@smartify.eg</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('quote-form')?.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('client-name').value;
+            const phone = document.getElementById('client-phone').value;
+            const type = document.getElementById('property-type').value;
+            const area = document.getElementById('property-area').value;
+            const budget = document.getElementById('budget-tier').value;
+            const notes = document.getElementById('notes').value;
+            
+            const services = Array.from(document.querySelectorAll('input[name="services"]:checked')).map(c => c.value).join(', ');
+            
+            const msg = `مرحباً Smartify، أود طلب تصميم نظام ذكي:\n- الاسم: ${name}\n- الهاتف: ${phone}\n- نوع المكان: ${type}\n- المساحة: ${area} م²\n- الميزانية: ${budget}\n- الخدمات: ${services}\n- ملاحظات: ${notes}`;
+            
+            const url = `https://wa.me/201000000000?text=${encodeURIComponent(msg)}`;
+            window.open(url, '_blank');
+        });
+    </script>
+</body>
+</html>
