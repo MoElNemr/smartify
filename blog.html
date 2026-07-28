@@ -1,151 +1,219 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="blog.title">مدونة Smartify - نصائح ودليل المنزل الذكي</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body>
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="blog.title">
+      مدونة Smartify - نصائح ودليل المنزل الذكي
+    </title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
     <header>
-        <div class="nav-container">
-            <a href="index.html" class="logo-brand">
-                <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
-                <span>SMARTIFY</span>
-            </a>
-            
-            <nav class="nav-menu">
-                <div class="nav-links">
-                    <a href="index.html" data-i18n="nav.home">الرئيسية</a>
-                    <a href="services.html" data-i18n="nav.services">الخدمات</a>
-                    <a href="packages.html" data-i18n="nav.packages">الباقات</a>
-                    <a href="about.html" data-i18n="nav.about">من نحن</a>
-                    <a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a>
-                    <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-                    <a href="blog.html" class="active" data-i18n="nav.blog">المدونة</a>
-                    <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
-                    <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
-                    <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
-                </div>
+      <div class="nav-container">
+        <a href="index.html" class="logo-brand">
+          <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+          <span>SMARTIFY</span>
+        </a>
 
-                <div class="nav-actions">
-                    <button class="lang-btn">
-                        <i class="fa-solid fa-globe"></i>
-                        <span>English</span>
-                    </button>
-                    <a href="quote.html" class="btn btn-primary" data-i18n="cta.book_inspection">احجز معاينة مجانية</a>
-                    <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
-                </div>
-            </nav>
-        </div>
+        <nav class="nav-menu">
+          <div class="nav-links">
+            <a href="index.html" data-i18n="nav.home">الرئيسية</a>
+            <a href="services.html" data-i18n="nav.services">الخدمات</a>
+            <a href="packages.html" data-i18n="nav.packages">الباقات</a>
+            <a href="about.html" data-i18n="nav.about">من نحن</a>
+            <a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a>
+            <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
+            <a href="blog.html" class="active" data-i18n="nav.blog">المدونة</a>
+            <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
+            <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
+            <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+          </div>
+
+          <div class="nav-actions">
+            <button class="lang-btn">
+              <i class="fa-solid fa-globe"></i>
+              <span>English</span>
+            </button>
+
+            <button class="mobile-menu-btn">
+              <i class="fa-solid fa-bars"></i>
+            </button>
+          </div>
+        </nav>
+      </div>
     </header>
 
     <main id="app-content">
-        <section class="container">
-            <h1 style="text-align: center; margin-bottom: 0.5rem;" data-i18n="blog.title">مدونة Smartify</h1>
-            <p class="section-subtitle" data-i18n="blog.subtitle">مقالات ونصائح تخصصية لتبسيط مفهوم المنزل الذكي ومساعدتك في اختيار التقنيات الأفضل</p>
+      <section class="container">
+        <h1
+          style="text-align: center; margin-bottom: 0.5rem"
+          data-i18n="blog.title"
+        >
+          مدونة Smartify
+        </h1>
+        <p class="section-subtitle" data-i18n="blog.subtitle">
+          مقالات ونصائح تخصصية لتبسيط مفهوم المنزل الذكي ومساعدتك في اختيار
+          التقنيات الأفضل
+        </p>
 
-            <div class="grid-3" style="margin-top: 3rem;">
-                <!-- Blog 1 -->
-                <article class="card">
-                    <div class="card-img-wrapper">
-                        <svg viewBox="0 0 400 200" width="100%" height="100%">
-                            <rect width="400" height="200" fill="#063B32" />
-                            <circle cx="200" cy="100" r="60" fill="#0B5C4D" />
-                            <path d="M180 110 L200 80 L220 110 Z" fill="#D1E7DF" />
-                        </svg>
-                    </div>
-                    <div class="blog-card-meta">
-                        <span class="blog-tag">دليل شامل</span>
-                        <span><i class="fa-regular fa-clock"></i> 5 دقائق قراءة</span>
-                    </div>
-                    <h3 data-i18n="blog.art1_title">ما هو الـ Smart Home وكيف يغير حياتك اليومية؟</h3>
-                    <p data-i18n="blog.art1_desc">دليل شامل يشرح مفهوم المنزل الذكي وكيفية البدء بأبسط الخطوات الممكنة وتحويل مفاتيحك العادية إلى مفاتيح ذكية.</p>
-                    <div class="card-action">
-                        <a href="quote.html" class="btn btn-secondary" style="width: 100%; text-align: center;" data-i18n="cta.read_more">اقرأ المقال الكامل</a>
-                    </div>
-                </article>
-
-                <!-- Blog 2 -->
-                <article class="card">
-                    <div class="card-img-wrapper">
-                        <svg viewBox="0 0 400 200" width="100%" height="100%">
-                            <rect width="400" height="200" fill="#08483B" />
-                            <circle cx="200" cy="100" r="50" fill="#D1E7DF" opacity="0.3" />
-                            <path d="M190 70 L210 70 L195 105 L215 105 L185 140 L195 110 L180 110 Z" fill="#D1E7DF" />
-                        </svg>
-                    </div>
-                    <div class="blog-card-meta">
-                        <span class="blog-tag">توفير الطاقة</span>
-                        <span><i class="fa-regular fa-clock"></i> 4 دقائق قراءة</span>
-                    </div>
-                    <h3 data-i18n="blog.art2_title">هل المنزل الذكي يوفر في فاتورة الكهرباء؟</h3>
-                    <p data-i18n="blog.art2_desc">دراسة بالأرقام تكشف كيف يمكنك توفير مبالغ طائلة سنوياً باستخدام الحساسات الذكية وضبط درجات التكييف تلقائياً.</p>
-                    <div class="card-action">
-                        <a href="quote.html" class="btn btn-secondary" style="width: 100%; text-align: center;" data-i18n="cta.read_more">اقرأ المقال الكامل</a>
-                    </div>
-                </article>
-
-                <!-- Blog 3 -->
-                <article class="card">
-                    <div class="card-img-wrapper">
-                        <svg viewBox="0 0 400 200" width="100%" height="100%">
-                            <rect width="400" height="200" fill="#0B5C4D" />
-                            <path d="M170 120 C170 80 230 80 230 120 Z" fill="#D1E7DF" />
-                            <rect x="185" y="100" width="30" height="35" rx="4" fill="#063B32" />
-                        </svg>
-                    </div>
-                    <div class="blog-card-meta">
-                        <span class="blog-tag">الأمان والسلامة</span>
-                        <span><i class="fa-regular fa-clock"></i> 6 دقائق قراءة</span>
-                    </div>
-                    <h3 data-i18n="blog.art3_title">أفضل 5 أفكار لتأمين منزلك ذكياً في 2026</h3>
-                    <p data-i18n="blog.art3_desc">تعرف على أحدث الأقفال الإلكترونية والحساسات الذكية لحماية عائلتك وممتلكاتك ضد التسلل والتسريبات.</p>
-                    <div class="card-action">
-                        <a href="quote.html" class="btn btn-secondary" style="width: 100%; text-align: center;" data-i18n="cta.read_more">اقرأ المقال الكامل</a>
-                    </div>
-                </article>
+        <div class="grid-3" style="margin-top: 3rem">
+          <!-- Blog 1 -->
+          <article class="card">
+            <div class="card-img-wrapper">
+              <svg viewBox="0 0 400 200" width="100%" height="100%">
+                <rect width="400" height="200" fill="#063B32" />
+                <circle cx="200" cy="100" r="60" fill="#0B5C4D" />
+                <path d="M180 110 L200 80 L220 110 Z" fill="#D1E7DF" />
+              </svg>
             </div>
-        </section>
+            <div class="blog-card-meta">
+              <span class="blog-tag">دليل شامل</span>
+              <span><i class="fa-regular fa-clock"></i> 5 دقائق قراءة</span>
+            </div>
+            <h3 data-i18n="blog.art1_title">
+              ما هو الـ Smart Home وكيف يغير حياتك اليومية؟
+            </h3>
+            <p data-i18n="blog.art1_desc">
+              دليل شامل يشرح مفهوم المنزل الذكي وكيفية البدء بأبسط الخطوات
+              الممكنة وتحويل مفاتيحك العادية إلى مفاتيح ذكية.
+            </p>
+            <div class="card-action">
+              <a
+                href="quote.html"
+                class="btn btn-secondary"
+                style="width: 100%; text-align: center"
+                data-i18n="cta.read_more"
+                >اقرأ المقال الكامل</a
+              >
+            </div>
+          </article>
+
+          <!-- Blog 2 -->
+          <article class="card">
+            <div class="card-img-wrapper">
+              <svg viewBox="0 0 400 200" width="100%" height="100%">
+                <rect width="400" height="200" fill="#08483B" />
+                <circle cx="200" cy="100" r="50" fill="#D1E7DF" opacity="0.3" />
+                <path
+                  d="M190 70 L210 70 L195 105 L215 105 L185 140 L195 110 L180 110 Z"
+                  fill="#D1E7DF"
+                />
+              </svg>
+            </div>
+            <div class="blog-card-meta">
+              <span class="blog-tag">توفير الطاقة</span>
+              <span><i class="fa-regular fa-clock"></i> 4 دقائق قراءة</span>
+            </div>
+            <h3 data-i18n="blog.art2_title">
+              هل المنزل الذكي يوفر في فاتورة الكهرباء؟
+            </h3>
+            <p data-i18n="blog.art2_desc">
+              دراسة بالأرقام تكشف كيف يمكنك توفير مبالغ طائلة سنوياً باستخدام
+              الحساسات الذكية وضبط درجات التكييف تلقائياً.
+            </p>
+            <div class="card-action">
+              <a
+                href="quote.html"
+                class="btn btn-secondary"
+                style="width: 100%; text-align: center"
+                data-i18n="cta.read_more"
+                >اقرأ المقال الكامل</a
+              >
+            </div>
+          </article>
+
+          <!-- Blog 3 -->
+          <article class="card">
+            <div class="card-img-wrapper">
+              <svg viewBox="0 0 400 200" width="100%" height="100%">
+                <rect width="400" height="200" fill="#0B5C4D" />
+                <path d="M170 120 C170 80 230 80 230 120 Z" fill="#D1E7DF" />
+                <rect
+                  x="185"
+                  y="100"
+                  width="30"
+                  height="35"
+                  rx="4"
+                  fill="#063B32"
+                />
+              </svg>
+            </div>
+            <div class="blog-card-meta">
+              <span class="blog-tag">الأمان والسلامة</span>
+              <span><i class="fa-regular fa-clock"></i> 6 دقائق قراءة</span>
+            </div>
+            <h3 data-i18n="blog.art3_title">
+              أفضل 5 أفكار لتأمين منزلك ذكياً في 2026
+            </h3>
+            <p data-i18n="blog.art3_desc">
+              تعرف على أحدث الأقفال الإلكترونية والحساسات الذكية لحماية عائلتك
+              وممتلكاتك ضد التسلل والتسريبات.
+            </p>
+            <div class="card-action">
+              <a
+                href="quote.html"
+                class="btn btn-secondary"
+                style="width: 100%; text-align: center"
+                data-i18n="cta.read_more"
+                >اقرأ المقال الكامل</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
 
     <footer>
-        <div class="footer-grid">
-            <div class="footer-brand">
-                <div class="logo-brand">
-                    <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
-                    <span>SMARTIFY</span>
-                </div>
-                <p data-i18n="footer.desc">Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار.</p>
-            </div>
-            <div class="footer-links">
-                <h4 data-i18n="footer.quick_links">روابط السريعة</h4>
-                <ul>
-                    <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-                    <li><a href="blog.html" data-i18n="nav.blog">المدونة</a></li>
-                </ul>
-            </div>
-            <div class="footer-links">
-                <h4 data-i18n="footer.services_head">خدماتنا</h4>
-                <ul>
-                    <li><a href="services.html" data-i18n="services.smart_home">Smart Home</a></li>
-                </ul>
-            </div>
-            <div class="footer-links">
-                <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
-                <ul>
-                    <li><i class="fa-solid fa-phone" style="margin-inline-end: 8px;"></i> +20 100 000 0000</li>
-                </ul>
-            </div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-brand">
+            <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+            <span>SMARTIFY</span>
+          </div>
+          <p data-i18n="footer.desc">
+            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية
+            بأعلى أداء وأفضل أسعار.
+          </p>
         </div>
-        <div class="footer-bottom">
-            <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+        <div class="footer-links">
+          <h4 data-i18n="footer.quick_links">روابط السريعة</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="blog.html" data-i18n="nav.blog">المدونة</a></li>
+          </ul>
         </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.services_head">خدماتنا</h4>
+          <ul>
+            <li>
+              <a href="services.html" data-i18n="services.smart_home"
+                >Smart Home</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
+          <ul>
+            <li>
+              <i class="fa-solid fa-phone" style="margin-inline-end: 8px"></i>
+              +20 100 000 0000
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+      </div>
     </footer>
 
     <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
-</body>
+  </body>
 </html>
+
