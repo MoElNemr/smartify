@@ -4,17 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title data-i18n="portfolio.title">أعمالنا وقصص النجاح - Smartify</title>
+    <!-- Framework & Icon Stylesheets -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="fonts/remixicon.css" />
     <link rel="stylesheet" href="css/style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
   </head>
   <body>
+    <!-- Unified Header Navigation -->
     <header>
       <div class="nav-container">
         <a href="index.html" class="logo-brand">
-          <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+          <div class="logo-icon">
+            <img src="images/icon.jpeg" alt="Smartify Icon" />
+          </div>
           <span>SMARTIFY</span>
         </a>
 
@@ -23,25 +25,32 @@
             <a href="index.html" data-i18n="nav.home">الرئيسية</a>
             <a href="services.html" data-i18n="nav.services">الخدمات</a>
             <a href="packages.html" data-i18n="nav.packages">الباقات</a>
+            <a href="portfolio.html" class="active" data-i18n="nav.portfolio">أعمالنا</a>
             <a href="about.html" data-i18n="nav.about">من نحن</a>
-            <a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a>
-            <a href="portfolio.html" class="active" data-i18n="nav.portfolio"
-              >أعمالنا</a
-            >
-            <a href="blog.html" data-i18n="nav.blog">المدونة</a>
-            <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
-            <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
             <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+
+            <div class="nav-dropdown">
+              <a href="#" class="nav-dropdown-toggle">
+                <span data-i18n="nav.more">المزيد</span>
+                <i class="ri-arrow-down-s-line"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="blog.html" data-i18n="nav.blog">المدونة</a>
+                <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
+                <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
+              </div>
+            </div>
           </div>
 
           <div class="nav-actions">
-            <button class="lang-btn">
-              <i class="fa-solid fa-globe"></i>
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">اطلب تصميم نظامك</a>
+            <button class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line"></i>
               <span>English</span>
             </button>
 
-            <button class="mobile-menu-btn">
-              <i class="fa-solid fa-bars"></i>
+            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+              <i class="ri-menu-line"></i>
             </button>
           </div>
         </nav>
@@ -66,7 +75,6 @@
             <div class="card-img-wrapper">
               <svg viewBox="0 0 400 220" width="100%" height="100%">
                 <rect width="400" height="220" fill="#063B32" />
-                <!-- Villa Silhouette -->
                 <path d="M100 160 L200 80 L300 160 Z" fill="#0B5C4D" />
                 <rect x="130" y="140" width="140" height="60" fill="#08483B" />
                 <rect x="180" y="160" width="40" height="40" fill="#D1E7DF" />
@@ -74,8 +82,8 @@
               </svg>
             </div>
             <div class="blog-card-meta">
-              <span class="blog-tag">فيلات سكنية</span>
-              <span>المساحة: 600 م²</span>
+              <span class="blog-tag" data-i18n="portfolio.tag_villas">فيلات سكنية</span>
+              <span data-i18n="portfolio.p1_area">المساحة: 600 م²</span>
             </div>
             <h3 data-i18n="portfolio.p1_title">مشروع فيلا التجمع الخامس</h3>
             <p data-i18n="portfolio.p1_desc">
@@ -87,6 +95,7 @@
                 href="quote.html"
                 class="btn btn-secondary"
                 style="width: 100%; text-align: center"
+                data-i18n="portfolio.view_details"
                 >شاهد تفاصيل المشروع</a
               >
             </div>
@@ -97,7 +106,6 @@
             <div class="card-img-wrapper">
               <svg viewBox="0 0 400 220" width="100%" height="100%">
                 <rect width="400" height="220" fill="#08483B" />
-                <!-- Building Silhouette -->
                 <rect x="120" y="50" width="160" height="150" fill="#063B32" />
                 <rect x="140" y="70" width="30" height="30" fill="#D1E7DF" />
                 <rect x="195" y="70" width="30" height="30" fill="#D1E7DF" />
@@ -106,8 +114,8 @@
               </svg>
             </div>
             <div class="blog-card-meta">
-              <span class="blog-tag">مركات ومكاتب</span>
-              <span>300 موظف</span>
+              <span class="blog-tag" data-i18n="portfolio.tag_offices">شركات ومكاتب</span>
+              <span data-i18n="portfolio.p2_area">300 موظف</span>
             </div>
             <h3 data-i18n="portfolio.p2_title">مقر شركة برمجيات بالشيخ زايد</h3>
             <p data-i18n="portfolio.p2_desc">
@@ -119,6 +127,7 @@
                 href="quote.html"
                 class="btn btn-secondary"
                 style="width: 100%; text-align: center"
+                data-i18n="portfolio.view_details"
                 >شاهد تفاصيل المشروع</a
               >
             </div>
@@ -129,7 +138,6 @@
             <div class="card-img-wrapper">
               <svg viewBox="0 0 400 220" width="100%" height="100%">
                 <rect width="400" height="220" fill="#0B5C4D" />
-                <!-- Resort / Hotel -->
                 <rect x="80" y="90" width="240" height="100" fill="#063B32" />
                 <circle cx="200" cy="70" r="25" fill="#D1E7DF" opacity="0.9" />
                 <rect x="100" y="120" width="40" height="40" fill="#EAF4F1" />
@@ -138,12 +146,12 @@
               </svg>
             </div>
             <div class="blog-card-meta">
-              <span class="blog-tag">فنادق وضيافة</span>
-              <span>45 غرفة RCU</span>
+              <span class="blog-tag" data-i18n="portfolio.tag_hotels">فنادق وضيافة</span>
+              <span data-i18n="portfolio.p3_area">45 غرفة RCU</span>
             </div>
             <h3 data-i18n="portfolio.p3_title">فندق بوتيك بالساحل الشمالي</h3>
             <p data-i18n="portfolio.p3_desc">
-              نظام RCU ذكي لـ 45 غرفه فندقية مع تحكم كامل بالتكييف والدخول
+              نظام RCU ذكي لـ 45 غرفة فندقية مع تحكم كامل بالتكييف والدخول
               وتوفير الطاقة.
             </p>
             <div class="card-action">
@@ -151,6 +159,7 @@
                 href="quote.html"
                 class="btn btn-secondary"
                 style="width: 100%; text-align: center"
+                data-i18n="portfolio.view_details"
                 >شاهد تفاصيل المشروع</a
               >
             </div>
@@ -163,40 +172,44 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="logo-brand">
-            <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+            <div class="logo-icon">
+              <img src="images/icon.jpeg" alt="Smartify Icon" />
+            </div>
             <span>SMARTIFY</span>
           </div>
           <p data-i18n="footer.desc">
             Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية
             بأعلى أداء وأفضل أسعار.
           </p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+          </div>
         </div>
         <div class="footer-links">
           <h4 data-i18n="footer.quick_links">روابط السريعة</h4>
           <ul>
             <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-            <li>
-              <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-            </li>
+            <li><a href="services.html" data-i18n="nav.services">الخدمات</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a></li>
+            <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
           </ul>
         </div>
         <div class="footer-links">
           <h4 data-i18n="footer.services_head">خدماتنا</h4>
           <ul>
-            <li>
-              <a href="services.html" data-i18n="services.smart_home"
-                >Smart Home</a
-              >
-            </li>
+            <li><a href="services.html" data-i18n="services.smart_home">Smart Home</a></li>
+            <li><a href="services.html" data-i18n="services.smart_office">Smart Office</a></li>
           </ul>
         </div>
         <div class="footer-links">
           <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
           <ul>
-            <li>
-              <i class="fa-solid fa-phone" style="margin-inline-end: 8px"></i>
-              +20 100 000 0000
-            </li>
+            <li><i class="ri-phone-line" style="margin-inline-end: 8px"></i> +20 100 000 0000</li>
+            <li><i class="ri-mail-line" style="margin-inline-end: 8px"></i> info@smartify.eg</li>
+            <li><i class="ri-map-pin-line" style="margin-inline-end: 8px"></i> القاهرة، مصر</li>
           </ul>
         </div>
       </div>
@@ -205,8 +218,9 @@
       </div>
     </footer>
 
+    <!-- Framework & Application Scripts -->
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>
-

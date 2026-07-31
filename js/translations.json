@@ -12,7 +12,8 @@
       "faq": "الأسئلة الشائعة",
       "partners": "شركاؤنا",
       "packages": "الباقات",
-      "portfolio": "أعمالنا"
+      "portfolio": "أعمالنا",
+      "more": "المزيد"
     },
     "cta": {
       "book_inspection": "احجز معاينة مجانية",
@@ -50,7 +51,9 @@
       "appliance_control": "التحكم في الأجهزة والستائر",
       "appliance_control_desc": "ربط الشاشات، أجهزة الصوت، والستائر الكهربائية بجداول زمنية وحساسات حركة لراحة لا مثيل لها.",
       "hotel_enterprise": "أنظمة الفنادق والشركات الكبرى",
-      "hotel_enterprise_desc": "أنظمة RCU للفنادق لإدارة الغرف ذكياً وتوفير الطاقة مع تجربة فاخرة للنزلاء."
+      "hotel_enterprise_desc": "أنظمة RCU للفنادق لإدارة الغرف ذكياً وتوفير الطاقة مع تجربة فاخرة للنزلاء.",
+      "cta_title": "محتار في اختيار الحل المناسب لمساحتك؟",
+      "cta_desc": "تحدث مع أحد مهندسينا المختصين لمساعدتك في تحديد الاحتياجات الفعلية"
     },
     "why_us": {
       "title": "لماذا Smartify؟",
@@ -82,7 +85,8 @@
       "story_title": "قصة Smartify",
       "story_desc": "تأسست Smartify بهدف تحويل المساحات التقليدية إلى بيئات تفاعلية متطورة. نؤمن بأن البيت الذكي ليس رفاهية معقدة، بل وسيلة تجعل حياتك أسهل، أكثر أماناً، وأقل استهلاكاً للطاقة.",
       "vision_title": "رؤيتنا",
-      "vision_desc": "أن نكون الخيار الأول والحر الموثوق لكل من يبحث عن الأتمتة والحلول الذكية عبر تقديم أفضل التقنيات العالمية بأيدي مهندسين محترفين."
+      "vision_desc": "أن نكون الخيار الأول والحر الموثوق لكل من يبحث عن الأتمتة والحلول الذكية عبر تقديم أفضل التقنيات العالمية بأيدي مهندسين محترفين.",
+      "cta_title": "تعرف أكثر على خدماتنا أو احجز استشارتك اليوم"
     },
     "quote": {
       "title": "اطلب تصميم نظامك الذكي",
@@ -125,7 +129,11 @@
       "q3": "هل السمارت هوم يوفر في استهلاك الكهرباء بالفعل؟",
       "q3_a": "بالتأكيد! يساعد النظام الذكي في تقليل الاستهلاك بنسبة 25% إلى 35% بفضل الحساسات وجداول إغلاق التكييف والإضاءة عند عدم وجود أحد.",
       "q4": "ما هي مدة الضمان والدعم الفني؟",
-      "q4_a": "نقدم ضماناً حقيقياً يصل إلى 5 سنوات على الأجهزة مع دعم فني متواصل وصيانة فورية عند الحاجة."
+      "q4_a": "نقدم ضماناً حقيقياً يصل إلى 5 سنوات على الأجهزة مع دعم فني متواصل وصيانة فورية عند الحاجة.",
+      "q5": "كم تستغرق مدة التركيب للمكان بالكامل؟",
+      "q5_a": "تستغرق عملية التركيب والبرمجة للشقة أو الفيلا عادة بين يوم إلى يومين فقط، نظراً لأننا نستخدم وحدات لاسلكية سريعة البرمجة بدون تعطل للحياة اليومية.",
+      "q6": "ماذا يحدث إذا انقطعت شبكة الإنترنت؟",
+      "q6_a": "تظل كافة المفاتيح والحساسات تعمل بشكل يدوي ومحلي تماماً عن طريق البروتوكول الداخلي (Zigbee Mesh) حتى في حال عدم وجود إنترنت."
     },
     "blog": {
       "title": "مدونة Smartify",
@@ -135,7 +143,13 @@
       "art2_title": "هل المنزل الذكي يوفر في فاتورة الكهرباء؟",
       "art2_desc": "دراسة بالأرقام تكشف كيف يمكنك توفير مبالغ طائلة سنوياً باستخدام الحساسات الذكية.",
       "art3_title": "أفضل 5 أفكار لتأمين منزلك ذكياً في 2026",
-      "art3_desc": "تعرف على أحدث الأقفال الإلكترونية والحساسات الذكية لحماية عائلتك وممتلكاتك."
+      "art3_desc": "تعرف على أحدث الأقفال الإلكترونية والحساسات الذكية لحماية عائلتك وممتلكاتك.",
+      "tag_guide": "دليل شامل",
+      "tag_energy": "توفير الطاقة",
+      "tag_security": "الأمان والسلامة",
+      "time_5min": "5 دقائق قراءة",
+      "time_4min": "4 دقائق قراءة",
+      "time_6min": "6 دقائق قراءة"
     },
     "portfolio": {
       "title": "أعمالنا وقصص النجاح",
@@ -145,17 +159,30 @@
       "p2_title": "مقر شركة برمجيات بالشيخ زايد",
       "p2_desc": "تجهيز نظام مكاتب ذكية وتحكم بالصوت والأمان لـ 300 موظف.",
       "p3_title": "فندق بوتيك بالساحل الشمالي",
-      "p3_desc": "نظام RCU ذكي لـ 45 غرفه فندقية مع تحكم كامل بالتكييف والدخول."
+      "p3_desc": "نظام RCU ذكي لـ 45 غرفة فندقية مع تحكم كامل بالتكييف والدخول.",
+      "tag_villas": "فيلات سكنية",
+      "tag_offices": "شركات ومكاتب",
+      "tag_hotels": "فنادق وضيافة",
+      "p1_area": "المساحة: 600 م²",
+      "p2_area": "300 موظف",
+      "p3_area": "45 غرفة RCU",
+      "view_details": "شاهد تفاصيل المشروع"
     },
     "partners": {
       "title": "شركاء النجاح العالمية",
       "subtitle": "نتعامل مع أكبر العلامات التجارية المصنعة للأنظمة الذكية عالمياً",
       "p1": "Tuya Smart",
+      "p1_desc": "أكبر منصة IoT عالمية تربط ملايين الأجهزة والمقابس واللوحات الذكية.",
       "p2": "Sonoff",
+      "p2_desc": "الماركة الأولى في مفاتيح الكهرباء اللاسلكية والحساسات عالية الاعتمادية.",
       "p3": "Aqara",
+      "p3_desc": "أجهزة الاستشعار الأرقى مع دعم رسمي ومنظومة Apple HomeKit وZigbee 3.0.",
       "p4": "Schneider Electric",
+      "p4_desc": "الحلول الألمانية والأوروبية الفاخرة لوحة مفاتيح الأتمتة والمباني الكبرى.",
       "p5": "Philips Hue",
-      "p6": "Yale Smart Locks"
+      "p5_desc": "الأنظمة العالمية الأكثر ابتكاراً في الإضاءة الذكية والسيناريوهات الملونة.",
+      "p6": "Yale Smart Locks",
+      "p6_desc": "الاسم العريق في عالم الأقفال الإلكترونية الذكية والحماية البيومترية."
     },
     "stats": {
       "projects": "+500 مشروع منفذ",
@@ -169,6 +196,19 @@
       "services_head": "خدماتنا",
       "contact_info": "بيانات التواصل",
       "rights": "جميع الحقوق محفوظة © Smartify 2026."
+    },
+    "contact": {
+      "subtitle": "نحن هنا للرد على كافة استفساراتك ومساعدتك في اختيار النظام الأنسب",
+      "whatsapp_title": "واتساب مباشر",
+      "whatsapp_desc": "تواصل فوري مع فريق المبيعات والاستشارات",
+      "chat_whatsapp": "محادثة واتساب",
+      "phone_title": "رقم الهاتف",
+      "hours": "متاح من 9 صباحاً حتى 10 مساءً",
+      "email_title": "البريد الإلكتروني",
+      "social_title": "صفحات التواصل الاجتماعي",
+      "send_msg_title": "أرسل لنا رسالة",
+      "message": "الرسالة",
+      "send_btn": "إرسال الرسالة"
     }
   },
   "en": {
@@ -184,7 +224,8 @@
       "faq": "FAQ",
       "partners": "Partners",
       "packages": "Packages",
-      "portfolio": "Portfolio"
+      "portfolio": "Portfolio",
+      "more": "More"
     },
     "cta": {
       "book_inspection": "Book Free Inspection",
@@ -222,7 +263,9 @@
       "appliance_control": "Appliance & Curtain Automation",
       "appliance_control_desc": "Automate TVs, audio, and motor curtains with automated schedules and motion sensors.",
       "hotel_enterprise": "Hotel & Corporate Smart Systems",
-      "hotel_enterprise_desc": "Hospitality RCU room control systems for luxury guest experiences and reduced energy bills."
+      "hotel_enterprise_desc": "Hospitality RCU room control systems for luxury guest experiences and reduced energy bills.",
+      "cta_title": "Unsure about the right solution for your space?",
+      "cta_desc": "Speak with one of our specialized engineers to evaluate your actual requirements."
     },
     "why_us": {
       "title": "Why Choose Smartify?",
@@ -254,7 +297,8 @@
       "story_title": "The Smartify Story",
       "story_desc": "Smartify was founded to convert traditional spaces into intuitive, responsive environments. We believe smart living is not a complex luxury, but an accessible standard that makes your life safer and more efficient.",
       "vision_title": "Our Vision",
-      "vision_desc": "To be the most trusted smart home brand by delivering world-class technologies powered by elite engineering craftsmanship."
+      "vision_desc": "To be the most trusted smart home brand by delivering world-class technologies powered by elite engineering craftsmanship.",
+      "cta_title": "Learn more about our services or book your consultation today"
     },
     "quote": {
       "title": "Request Your Custom Smart Design",
@@ -297,7 +341,11 @@
       "q3": "Does a smart home really save electricity?",
       "q3_a": "Absolutely! Smart occupancy sensors and scheduling reduce energy usage by 25% to 35% by automatically turning off AC and lighting when rooms are vacant.",
       "q4": "What warranty and support do you provide?",
-      "q4_a": "We offer up to 5 years of hardware warranty, along with continuous technical support and maintenance."
+      "q4_a": "We offer up to 5 years of hardware warranty, along with continuous technical support and maintenance.",
+      "q5": "How long does full installation take?",
+      "q5_a": "Installation and programming for an apartment or villa typically takes just 1 to 2 days, using non-intrusive wireless modules.",
+      "q6": "What happens if the internet cuts out?",
+      "q6_a": "All light switches, locks, and sensors continue working manually and locally via Zigbee Mesh even without internet connectivity."
     },
     "blog": {
       "title": "Smartify Blog & Insights",
@@ -307,7 +355,13 @@
       "art2_title": "Does Smart Automation Save on Electricity Bills?",
       "art2_desc": "Data-backed analysis showing how sensors and smart thermostats cut power bills.",
       "art3_title": "Top 5 Smart Home Security Ideas for 2026",
-      "art3_desc": "Discover the latest biometric smart locks and motion sensors for family safety."
+      "art3_desc": "Discover the latest biometric smart locks and motion sensors for family safety.",
+      "tag_guide": "Ultimate Guide",
+      "tag_energy": "Energy Saving",
+      "tag_security": "Safety & Security",
+      "time_5min": "5 min read",
+      "time_4min": "4 min read",
+      "time_6min": "6 min read"
     },
     "portfolio": {
       "title": "Success Stories & Projects",
@@ -317,17 +371,30 @@
       "p2_title": "Software HQ in Sheikh Zayed",
       "p2_desc": "Smart office automation, voice integration, and bio-access control for 300 employees.",
       "p3_title": "Boutique Hotel on North Coast",
-      "p3_desc": "Smart RCU hospitality control system across 45 guest rooms for luxury comfort."
+      "p3_desc": "Smart RCU hospitality control system across 45 guest rooms for luxury comfort.",
+      "tag_villas": "Residential Villas",
+      "tag_offices": "Corporate Offices",
+      "tag_hotels": "Hotels & Hospitality",
+      "p1_area": "Area: 600 sqm",
+      "p2_area": "300 Employees",
+      "p3_area": "45 RCU Rooms",
+      "view_details": "View Project Details"
     },
     "partners": {
       "title": "Our Global Technology Partners",
       "subtitle": "We partner with world leaders in IoT and smart building hardware",
       "p1": "Tuya Smart",
+      "p1_desc": "World leading IoT cloud platform powering millions of smart home devices globally.",
       "p2": "Sonoff",
+      "p2_desc": "Pioneer in high-reliability wireless smart relay switches and environmental sensors.",
       "p3": "Aqara",
+      "p3_desc": "Premium smart sensor lineup with native Apple HomeKit integration and Zigbee 3.0.",
       "p4": "Schneider Electric",
+      "p4_desc": "European luxury building automation switches and enterprise electrical solutions.",
       "p5": "Philips Hue",
-      "p6": "Yale Smart Locks"
+      "p5_desc": "Global industry standard for smart ambient lighting and dynamic color scenes.",
+      "p6": "Yale Smart Locks",
+      "p6_desc": "Centuries-old heritage brand in high-security biometric electronic smart locks."
     },
     "stats": {
       "projects": "+500 Projects Done",
@@ -341,6 +408,19 @@
       "services_head": "Services",
       "contact_info": "Contact Us",
       "rights": "All rights reserved © Smartify 2026."
+    },
+    "contact": {
+      "subtitle": "We are here to answer your questions and help you choose the perfect smart system",
+      "whatsapp_title": "Direct WhatsApp",
+      "whatsapp_desc": "Instant communication with sales and engineering consultants",
+      "chat_whatsapp": "Chat on WhatsApp",
+      "phone_title": "Phone Number",
+      "hours": "Available 9 AM - 10 PM",
+      "email_title": "Email Address",
+      "social_title": "Social Media Channels",
+      "send_msg_title": "Send Us a Message",
+      "message": "Message",
+      "send_btn": "Send Message"
     }
   }
 }

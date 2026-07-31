@@ -4,17 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title data-i18n="nav.about">من نحن - Smartify</title>
+    <!-- Framework & Icon Stylesheets -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="fonts/remixicon.css" />
     <link rel="stylesheet" href="css/style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
   </head>
   <body>
+    <!-- Unified Header Navigation -->
     <header>
       <div class="nav-container">
         <a href="index.html" class="logo-brand">
-          <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+          <div class="logo-icon">
+            <img src="images/icon.jpeg" alt="Smartify Icon" />
+          </div>
           <span>SMARTIFY</span>
         </a>
 
@@ -23,23 +25,32 @@
             <a href="index.html" data-i18n="nav.home">الرئيسية</a>
             <a href="services.html" data-i18n="nav.services">الخدمات</a>
             <a href="packages.html" data-i18n="nav.packages">الباقات</a>
-            <a href="about.html" class="active" data-i18n="nav.about">من نحن</a>
-            <a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a>
             <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-            <a href="blog.html" data-i18n="nav.blog">المدونة</a>
-            <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
-            <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
+            <a href="about.html" class="active" data-i18n="nav.about">من نحن</a>
             <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+
+            <div class="nav-dropdown">
+              <a href="#" class="nav-dropdown-toggle">
+                <span data-i18n="nav.more">المزيد</span>
+                <i class="ri-arrow-down-s-line"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="blog.html" data-i18n="nav.blog">المدونة</a>
+                <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
+                <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
+              </div>
+            </div>
           </div>
 
           <div class="nav-actions">
-            <button class="lang-btn">
-              <i class="fa-solid fa-globe"></i>
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">اطلب تصميم نظامك</a>
+            <button class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line"></i>
               <span>English</span>
             </button>
 
-            <button class="mobile-menu-btn">
-              <i class="fa-solid fa-bars"></i>
+            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+              <i class="ri-menu-line"></i>
             </button>
           </div>
         </nav>
@@ -60,7 +71,7 @@
 
         <div class="grid-2" style="margin-top: 3rem; align-items: center">
           <div class="card" style="padding: 2.5rem">
-            <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+            <div class="card-icon"><i class="ri-rocket-line"></i></div>
             <h2
               style="text-align: start; color: var(--primary)"
               data-i18n="about.story_title"
@@ -78,7 +89,7 @@
           </div>
 
           <div class="card" style="padding: 2.5rem">
-            <div class="card-icon"><i class="fa-solid fa-eye"></i></div>
+            <div class="card-icon"><i class="ri-eye-line"></i></div>
             <h2
               style="text-align: start; color: var(--primary)"
               data-i18n="about.vision_title"
@@ -123,7 +134,7 @@
                 class="pill-icon"
                 style="width: 60px; height: 60px; font-size: 1.8rem"
               >
-                <i class="fa-solid fa-hammer"></i>
+                <i class="ri-hammer-line"></i>
               </div>
               <div class="pill-text">
                 <h4 data-i18n="why_us.reason_1_title">بدون تكسير في الحوائط</h4>
@@ -146,7 +157,7 @@
                 class="pill-icon"
                 style="width: 60px; height: 60px; font-size: 1.8rem"
               >
-                <i class="fa-solid fa-microphone-lines"></i>
+                <i class="ri-mic-line"></i>
               </div>
               <div class="pill-text">
                 <h4 data-i18n="why_us.reason_2_title">تحكم صوتي كامل</h4>
@@ -169,7 +180,7 @@
                 class="pill-icon"
                 style="width: 60px; height: 60px; font-size: 1.8rem"
               >
-                <i class="fa-solid fa-award"></i>
+                <i class="ri-award-line"></i>
               </div>
               <div class="pill-text">
                 <h4 data-i18n="why_us.reason_3_title">ضمان 5 سنوات</h4>
@@ -192,7 +203,7 @@
                 class="pill-icon"
                 style="width: 60px; height: 60px; font-size: 1.8rem"
               >
-                <i class="fa-solid fa-plug-circle-check"></i>
+                <i class="ri-plug-line"></i>
               </div>
               <div class="pill-text">
                 <h4 data-i18n="why_us.reason_4_title">وفر في الكهرباء</h4>
@@ -208,7 +219,7 @@
 
       <!-- 4-Step Methodology -->
       <section class="container">
-        <h2 data-i18n="process.title">طريقة التعامل مع عمالئنا</h2>
+        <h2 data-i18n="process.title">طريقة التعامل مع عملائنا</h2>
         <p class="section-subtitle" data-i18n="process.subtitle">
           منظومة هندسية دقيقة تضمن تنفيذ نظامك الذكي بسرعة وأعلى معايير الأمان
         </p>
@@ -249,7 +260,7 @@
       </section>
 
       <section class="cta-banner">
-        <h2>تعرف أكثر على خدماتنا أو احجز استشارتك اليوم</h2>
+        <h2 data-i18n="about.cta_title">تعرف أكثر على خدماتنا أو احجز استشارتك اليوم</h2>
         <a
           href="quote.html"
           class="btn btn-secondary cta-button"
@@ -263,53 +274,44 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="logo-brand">
-            <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+            <div class="logo-icon">
+              <img src="images/icon.jpeg" alt="Smartify Icon" />
+            </div>
             <span>SMARTIFY</span>
           </div>
           <p data-i18n="footer.desc">
             Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية
             بأعلى أداء وأفضل أسعار.
           </p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+          </div>
         </div>
         <div class="footer-links">
           <h4 data-i18n="footer.quick_links">روابط السريعة</h4>
           <ul>
             <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-            <li>
-              <a href="services.html" data-i18n="nav.services">الخدمات</a>
-            </li>
+            <li><a href="services.html" data-i18n="nav.services">الخدمات</a></li>
             <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+            <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
           </ul>
         </div>
         <div class="footer-links">
           <h4 data-i18n="footer.services_head">خدماتنا</h4>
           <ul>
-            <li>
-              <a href="services.html" data-i18n="services.smart_home"
-                >Smart Home</a
-              >
-            </li>
-            <li>
-              <a href="services.html" data-i18n="services.smart_office"
-                >Smart Office</a
-              >
-            </li>
+            <li><a href="services.html" data-i18n="services.smart_home">Smart Home</a></li>
+            <li><a href="services.html" data-i18n="services.smart_office">Smart Office</a></li>
           </ul>
         </div>
         <div class="footer-links">
           <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
           <ul>
-            <li>
-              <i class="fa-solid fa-phone" style="margin-inline-end: 8px"></i>
-              +20 100 000 0000
-            </li>
-            <li>
-              <i
-                class="fa-solid fa-envelope"
-                style="margin-inline-end: 8px"
-              ></i>
-              info@smartify.eg
-            </li>
+            <li><i class="ri-phone-line" style="margin-inline-end: 8px"></i> +20 100 000 0000</li>
+            <li><i class="ri-mail-line" style="margin-inline-end: 8px"></i> info@smartify.eg</li>
+            <li><i class="ri-map-pin-line" style="margin-inline-end: 8px"></i> القاهرة، مصر</li>
           </ul>
         </div>
       </div>
@@ -318,8 +320,9 @@
       </div>
     </footer>
 
+    <!-- Framework & Application Scripts -->
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>
-

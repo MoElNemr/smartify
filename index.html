@@ -6,46 +6,53 @@
     <title data-i18n="brand_name">
       Smartify - حلول الأنظمة الذكية وأتمتة المباني
     </title>
+    <!-- Framework & Icon Stylesheets -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="fonts/remixicon.css" />
     <link rel="stylesheet" href="css/style.css" />
-    <!-- FontAwesome / RemixIcon Icons -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
   </head>
   <body>
     <!-- Unified Header Navigation -->
     <header>
       <div class="nav-container">
         <a href="index.html" class="logo-brand">
-          <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+          <div class="logo-icon">
+            <img src="images/icon.jpeg" alt="Smartify Icon" />
+          </div>
           <span>SMARTIFY</span>
         </a>
 
         <nav class="nav-menu">
           <div class="nav-links">
-            <a href="index.html" class="active" data-i18n="nav.home"
-              >الرئيسية</a
-            >
+            <a href="index.html" class="active" data-i18n="nav.home">الرئيسية</a>
             <a href="services.html" data-i18n="nav.services">الخدمات</a>
             <a href="packages.html" data-i18n="nav.packages">الباقات</a>
-            <a href="about.html" data-i18n="nav.about">من نحن</a>
-            <a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a>
             <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-            <a href="blog.html" data-i18n="nav.blog">المدونة</a>
-            <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
-            <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
+            <a href="about.html" data-i18n="nav.about">من نحن</a>
             <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+
+            <div class="nav-dropdown">
+              <a href="#" class="nav-dropdown-toggle">
+                <span data-i18n="nav.more">المزيد</span>
+                <i class="ri-arrow-down-s-line"></i>
+              </a>
+              <div class="nav-dropdown-menu">
+                <a href="blog.html" data-i18n="nav.blog">المدونة</a>
+                <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
+                <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
+              </div>
+            </div>
           </div>
 
           <div class="nav-actions">
-            <button class="lang-btn">
-              <i class="fa-solid fa-globe"></i>
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">اطلب تصميم نظامك</a>
+            <button class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line"></i>
               <span>English</span>
             </button>
 
-            <button class="mobile-menu-btn">
-              <i class="fa-solid fa-bars"></i>
+            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+              <i class="ri-menu-line"></i>
             </button>
           </div>
         </nav>
@@ -53,14 +60,12 @@
     </header>
 
     <main id="app-content">
-      <!-- Hero Section -->
+      <!-- Fixed Background Hero Section -->
       <section class="hero">
         <div class="hero-content">
           <h1>
             <span data-i18n="hero.title_main">ارتقِ بأسلوب حياتك.</span><br />
-            <span style="color: var(--primary)" data-i18n="hero.title_accent"
-              >بمنتهى السهولة والذكاء.</span
-            >
+            <span data-i18n="hero.title_accent">بمنتهى السهولة والذكاء.</span>
           </h1>
           <p data-i18n="hero.desc">
             نحن في Smartify نبتكر حلولاً متكاملة للمنازل والشركات الذكية، تمنحك
@@ -81,101 +86,6 @@
             >
           </div>
         </div>
-
-        <div class="hero-media">
-          <div class="hero-card-preview">
-            <!-- SVG Hero Smart Control Illustration -->
-            <svg
-              viewBox="0 0 600 400"
-              width="100%"
-              height="100%"
-              style="background: var(--bg-dark-teal); display: block"
-            >
-              <rect width="600" height="400" fill="#063B32" />
-              <circle cx="300" cy="200" r="140" fill="#0B5C4D" opacity="0.6" />
-              <circle cx="300" cy="200" r="90" fill="#0D6E5C" opacity="0.8" />
-              <!-- Central Smart Hub -->
-              <circle cx="300" cy="200" r="45" fill="#D1E7DF" />
-              <path d="M290 190 L310 190 L310 210 L290 210 Z" fill="#063B32" />
-              <circle cx="300" cy="180" r="6" fill="#063B32" />
-              <!-- Satellite Icons -->
-              <g transform="translate(180, 120)">
-                <circle cx="0" cy="0" r="24" fill="#EAF4F1" />
-                <path d="M-6 -2 L6 -2 L0 -10 Z" fill="#0B5C4D" />
-                <rect x="-6" y="-2" width="12" height="10" fill="#0B5C4D" />
-              </g>
-              <g transform="translate(420, 120)">
-                <circle cx="0" cy="0" r="24" fill="#EAF4F1" />
-                <circle cx="0" cy="-2" r="6" fill="#0B5C4D" />
-                <path d="M-8 8 C-8 2, 8 2, 8 8 Z" fill="#0B5C4D" />
-              </g>
-              <g transform="translate(180, 280)">
-                <circle cx="0" cy="0" r="24" fill="#EAF4F1" />
-                <path d="M-6 4 L6 4 L4 -8 L-4 -8 Z" fill="#0B5C4D" />
-              </g>
-              <g transform="translate(420, 280)">
-                <circle cx="0" cy="0" r="24" fill="#EAF4F1" />
-                <rect
-                  x="-8"
-                  y="-8"
-                  width="16"
-                  height="16"
-                  rx="3"
-                  fill="#0B5C4D"
-                />
-              </g>
-              <!-- Connecting Waves -->
-              <line
-                x1="300"
-                y1="200"
-                x2="180"
-                y2="120"
-                stroke="#D1E7DF"
-                stroke-width="2"
-                stroke-dasharray="4,4"
-              />
-              <line
-                x1="300"
-                y1="200"
-                x2="420"
-                y2="120"
-                stroke="#D1E7DF"
-                stroke-width="2"
-                stroke-dasharray="4,4"
-              />
-              <line
-                x1="300"
-                y1="200"
-                x2="180"
-                y2="280"
-                stroke="#D1E7DF"
-                stroke-width="2"
-                stroke-dasharray="4,4"
-              />
-              <line
-                x1="300"
-                y1="200"
-                x2="420"
-                y2="280"
-                stroke="#D1E7DF"
-                stroke-width="2"
-                stroke-dasharray="4,4"
-              />
-              <!-- Text -->
-              <text
-                x="300"
-                y="360"
-                text-anchor="middle"
-                fill="#EAF4F1"
-                font-size="18"
-                font-weight="bold"
-                font-family="sans-serif"
-              >
-                SMARTIFY ECOSYSTEM
-              </text>
-            </svg>
-          </div>
-        </div>
       </section>
 
       <!-- Feature Pills Row (Matches Image Feature Bar) -->
@@ -183,7 +93,7 @@
         <div class="features-grid">
           <div class="feature-pill">
             <div class="pill-icon">
-              <i class="fa-solid fa-shield-halved"></i>
+              <i class="ri-shield-check-line"></i>
             </div>
             <div class="pill-text">
               <h4 data-i18n="hero.pill_1_title">جودة احترافية</h4>
@@ -194,7 +104,7 @@
           </div>
 
           <div class="feature-pill">
-            <div class="pill-icon"><i class="fa-solid fa-bolt"></i></div>
+            <div class="pill-icon"><i class="ri-flashlight-line"></i></div>
             <div class="pill-text">
               <h4 data-i18n="hero.pill_2_title">حلول ذكية</h4>
               <p data-i18n="hero.pill_2_desc">
@@ -204,7 +114,7 @@
           </div>
 
           <div class="feature-pill">
-            <div class="pill-icon"><i class="fa-solid fa-users"></i></div>
+            <div class="pill-icon"><i class="ri-user-line"></i></div>
             <div class="pill-text">
               <h4 data-i18n="hero.pill_3_title">للجميع</h4>
               <p data-i18n="hero.pill_3_desc">
@@ -212,6 +122,18 @@
               </p>
             </div>
           </div>
+
+          <div class="feature-pill">
+            <div class="pill-icon"><i class="ri-leaf-line"></i></div>
+            <div class="pill-text">
+              <h4 data-i18n="hero.pill_4_title">توفير واستدامة</h4>
+              <p data-i18n="hero.pill_4_desc">
+                تقليل استهلاك الطاقة بنسبة تصل إلى 35%.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>>
 
           <div class="feature-pill">
             <div class="pill-icon"><i class="fa-solid fa-leaf"></i></div>
@@ -515,7 +437,9 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="logo-brand">
-            <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+            <div class="logo-icon">
+              <img src="images/icon.jpeg" alt="Smartify Icon" />
+            </div>
             <span>SMARTIFY</span>
           </div>
           <p data-i18n="footer.desc">
@@ -523,17 +447,17 @@
             بأعلى أداء وأفضل أسعار.
           </p>
           <div class="social-links">
-            <a href="#" class="social-btn"
-              ><i class="fa-brands fa-facebook-f"></i
+            <a href="#" class="social-btn" aria-label="Facebook"
+              ><i class="ri-facebook-fill"></i
             ></a>
-            <a href="#" class="social-btn"
-              ><i class="fa-brands fa-instagram"></i
+            <a href="#" class="social-btn" aria-label="Instagram"
+              ><i class="ri-instagram-line"></i
             ></a>
-            <a href="#" class="social-btn"
-              ><i class="fa-brands fa-whatsapp"></i
+            <a href="#" class="social-btn" aria-label="WhatsApp"
+              ><i class="ri-whatsapp-line"></i
             ></a>
-            <a href="#" class="social-btn"
-              ><i class="fa-brands fa-linkedin-in"></i
+            <a href="#" class="social-btn" aria-label="LinkedIn"
+              ><i class="ri-linkedin-fill"></i
             ></a>
           </div>
         </div>
@@ -582,21 +506,15 @@
           <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
           <ul>
             <li>
-              <i class="fa-solid fa-phone" style="margin-inline-end: 8px"></i>
+              <i class="ri-phone-line" style="margin-inline-end: 8px"></i>
               +20 100 000 0000
             </li>
             <li>
-              <i
-                class="fa-solid fa-envelope"
-                style="margin-inline-end: 8px"
-              ></i>
+              <i class="ri-mail-line" style="margin-inline-end: 8px"></i>
               info@smartify.eg
             </li>
             <li>
-              <i
-                class="fa-solid fa-location-dot"
-                style="margin-inline-end: 8px"
-              ></i>
+              <i class="ri-map-pin-line" style="margin-inline-end: 8px"></i>
               القاهرة، مصر
             </li>
           </ul>
@@ -608,7 +526,8 @@
       </div>
     </footer>
 
-    <!-- Translation & App Scripts -->
+    <!-- Framework & Application Scripts -->
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
   </body>
