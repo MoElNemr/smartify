@@ -56,7 +56,18 @@ class I18nEngine {
       const key = el.getAttribute('data-i18n');
       const val = this.getNestedValue(this.translations[lang], key);
       if (val) {
-        el.textContent = val;
+        // If element directly contains an icon and no inner data-i18n, preserve the icon
+        const icon = el.querySelector(':scope > i, :scope > [class*="ri-"]');
+        if (icon && !el.querySelector('[data-i18n]')) {
+          const iconClone = icon.cloneNode(true);
+          el.innerHTML = '';
+          el.appendChild(iconClone);
+          el.appendChild(document.createTextNode(' ' + val));
+        } else if (val.includes('<')) {
+          el.innerHTML = val;
+        } else {
+          el.textContent = val;
+        }
       }
     });
 

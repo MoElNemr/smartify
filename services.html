@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title data-i18n="nav.services">الخدمات - Smartify</title>
+    <title data-i18n="services.title">الخدمات والباقات الذكية المتكاملة - Smartify</title>
     <!-- Framework & Icon Stylesheets -->
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="fonts/remixicon.css" />
@@ -23,23 +23,10 @@
         <nav class="nav-menu">
           <div class="nav-links">
             <a href="index.html" data-i18n="nav.home">الرئيسية</a>
-            <a href="services.html" class="active" data-i18n="nav.services">الخدمات</a>
-            <a href="packages.html" data-i18n="nav.packages">الباقات</a>
+            <a href="services.html" class="active" data-i18n="nav.services_packages">الخدمات والباقات</a>
             <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-            <a href="about.html" data-i18n="nav.about">من نحن</a>
+            <a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a>
             <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
-
-            <div class="nav-dropdown">
-              <a href="#" class="nav-dropdown-toggle">
-                <span data-i18n="nav.more">المزيد</span>
-                <i class="ri-arrow-down-s-line"></i>
-              </a>
-              <div class="nav-dropdown-menu">
-                <a href="blog.html" data-i18n="nav.blog">المدونة</a>
-                <a href="faq.html" data-i18n="nav.faq">الأسئلة الشائعة</a>
-                <a href="partners.html" data-i18n="nav.partners">شركاؤنا</a>
-              </div>
-            </div>
           </div>
 
           <div class="nav-actions">
@@ -58,332 +45,240 @@
     </header>
 
     <main id="app-content">
-      <section class="container">
-        <h1
-          style="text-align: center; margin-bottom: 0.5rem"
-          data-i18n="services.title"
-        >
-          حلولنا الذكية المتكاملة
+      <section class="container" style="padding-bottom: 2rem;">
+        <h1 style="text-align: center; margin-bottom: 0.5rem" data-i18n="services.title">
+          حلول وباقات Smartify الذكية المتكاملة
         </h1>
         <p class="section-subtitle" data-i18n="services.subtitle">
-          تقسيم الخدمات حسب الحلول المتكاملة المناسبة لكل مساحة وليست مجرد
-          منتجات منفصلة
+          صممنا لك باقات وحلولاً متكاملة تغطي كافة احتياجات المنازل والشركات بمرونة تامة وأعلى درجات الاعتمادية العالمية
         </p>
 
-        <div class="grid-2" style="margin-top: 3rem">
+        <!-- Interactive Filter Tabs -->
+        <div class="filter-tabs-wrapper">
+          <div class="filter-tabs">
+            <button class="tab-btn active" data-filter-tab="all">
+              <i class="ri-apps-2-line"></i>
+              <span data-i18n="services.tab_all">جميع الحلول والباقات</span>
+            </button>
+            <button class="tab-btn" data-filter-tab="homes">
+              <i class="ri-home-wifi-line"></i>
+              <span data-i18n="services.tab_homes">حلول المنازل الذكية</span>
+            </button>
+            <button class="tab-btn" data-filter-tab="business">
+              <i class="ri-building-line"></i>
+              <span data-i18n="services.tab_business">المكاتب والشركات</span>
+            </button>
+            <button class="tab-btn" data-filter-tab="packages">
+              <i class="ri-gift-line"></i>
+              <span data-i18n="services.tab_packages">باقات الأسعار الجاهزة</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Integrated Solutions Grid -->
+        <div class="grid-2" style="margin-top: 1.5rem;">
           <!-- 1. Smart Home -->
-          <div class="card">
+          <div class="card" data-filter-target="homes">
             <div class="card-icon">
               <i class="ri-home-wifi-line"></i>
             </div>
-            <h3 data-i18n="services.smart_home">Smart Home - المنازل الذكية</h3>
+            <h3 data-i18n="services.smart_home">Smart Home - أتمتة المنازل الذكية</h3>
             <p data-i18n="services.smart_home_desc">
-              تحكم كامل في الإضاءة، التكييف، الستائر، والأجهزة الكهربائية من
-              هاتفك أو عن طريق أليكسا وجوجل.
+              تحكم كامل في الإضاءة، التكييف، الستائر، والأجهزة الكهربائية من هاتفك أو عن طريق أوامر صوتية مع Alexa و Siri و Google Assistant.
             </p>
-            <ul
-              style="
-                margin: 1rem 0;
-                color: var(--text-body);
-                font-size: 0.95rem;
-                display: flex;
-                flex-direction: column;
-                gap: 0.5rem;
-              "
-            >
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                التحكم في التكييف والحرارة قبل الوصول للبيت
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                سيناريوهات الإضاءة الذكية (سينما، نوم، استقبال)
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                فتح وغلق الستائر الكهربائية بمواعيد أو بحساس الشمس
-              </li>
+            <ul style="margin: 1rem 0; color: var(--text-body); font-size: 0.95rem; display: flex; flex-direction: column; gap: 0.5rem;">
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.sh_f1">التحكم في التكييف والحرارة قبل الوصول للبيت</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.sh_f2">سيناريوهات الإضاءة الذكية (سينما، استرخاء، استقبال)</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.sh_f3">فتح وغلق الستائر الكهربائية بمواعيد أو بحساس الشمس</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.sh_f4">تركيب لاسلكي فوري دون تكسير في الحوائط</span></li>
             </ul>
             <div class="card-action">
-              <a
-                href="quote.html"
-                class="btn btn-secondary"
-                data-i18n="cta.request_quote"
-                >اطلب عرض سعر</a
-              >
+              <a href="quote.html" class="btn btn-secondary" data-i18n="cta.request_quote">اطلب عرض سعر</a>
             </div>
           </div>
 
           <!-- 2. Smart Office -->
-          <div class="card">
+          <div class="card" data-filter-target="business">
             <div class="card-icon">
               <i class="ri-building-line"></i>
             </div>
-            <h3 data-i18n="services.smart_office">
-              Smart Office - المكاتب الذكية
-            </h3>
+            <h3 data-i18n="services.smart_office">Smart Office - المكاتب والشركات الذكية</h3>
             <p data-i18n="services.smart_office_desc">
-              أنظمة اجتماعات تفاعلية، إدارة طاقة ذكية، والتحكم في الدخول لتوفير
-              بيئة عمل متطورة وأكثر إنتاجية.
+              أنظمة اجتماعات تفاعلية، إدارة طاقة ذكية، والتحكم في الدخول لتوفير بيئة عمل متطورة وأكثر أماناً وإنتاجية.
             </p>
-            <ul
-              style="
-                margin: 1rem 0;
-                color: var(--text-body);
-                font-size: 0.95rem;
-                display: flex;
-                flex-direction: column;
-                gap: 0.5rem;
-              "
-            >
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                أنظمة دخول بالبصمة والكارت وتتبع الحضور
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                غرف اجتماعات ذكية بلمسة واحدة للشاشة والبروجيكتور
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                إطفاء الإضاءة والتكييفات تلقائياً بعد مواعيد العمل
-              </li>
+            <ul style="margin: 1rem 0; color: var(--text-body); font-size: 0.95rem; display: flex; flex-direction: column; gap: 0.5rem;">
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.so_f1">أنظمة دخول بالبصمة والكارت وتتبع الحضور</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.so_f2">غرف اجتماعات ذكية بلمسة واحدة للشاشة والبروجيكتور</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.so_f3">ترشيد استهلاك الكهرباء وإطفاء التكييف تلقائياً بعد العمل</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.so_f4">شبكة إنترنت موحدة عالية السرعة وتغطية كاملة</span></li>
             </ul>
             <div class="card-action">
-              <a
-                href="quote.html"
-                class="btn btn-secondary"
-                data-i18n="cta.request_quote"
-                >اطلب عرض سعر</a
-              >
+              <a href="quote.html" class="btn btn-secondary" data-i18n="cta.request_quote">اطلب عرض سعر</a>
             </div>
           </div>
 
           <!-- 3. Smart Security -->
-          <div class="card">
-            <div class="card-icon"><i class="ri-shield-user-line"></i></div>
-            <h3 data-i18n="services.smart_security">
-              Smart Security - الأمان الذكي
-            </h3>
+          <div class="card" data-filter-target="homes">
+            <div class="card-icon">
+              <i class="ri-shield-keyhole-line"></i>
+            </div>
+            <h3 data-i18n="services.smart_security">Smart Security - الأمان والتحكم في الدخول</h3>
             <p data-i18n="services.smart_security_desc">
-              كاميرات مراقبة ذكية، أقفال إلكترونية بصمة وبركود، وأنظمة إنذار
-              مبكر ضد السرقات والتسريبات.
+              أقفال ذكية متعددة الخيارات، كاميرات مراقبة فائقة الوضوح، وحساسات أمان ذكية ترسل لك إشعارات فورية على هاتفك.
             </p>
-            <ul
-              style="
-                margin: 1rem 0;
-                color: var(--text-body);
-                font-size: 0.95rem;
-                display: flex;
-                flex-direction: column;
-                gap: 0.5rem;
-              "
-            >
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                أقفال ذكية بالبصمة والرمز السري وتطبيق الموبايل
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                حساسات تسريب الغاز والمياه مع غلق تلقائي للمحابس
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                كاميرات ذكية تتعرف على الوجوه وترسل تنبيهات فورية
-              </li>
+            <ul style="margin: 1rem 0; color: var(--text-body); font-size: 0.95rem; display: flex; flex-direction: column; gap: 0.5rem;">
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.ss_f1">أقفال إلكترونية تدعم البصمة، الكارت، والرقم السري</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.ss_f2">كاميرات مراقبة ذكية مع ميزة التعرف على الوجوه والتسجيل السحابي</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.ss_f3">إنذارات مبكرة وحساسات تسريب الغاز والمياه ضد الحوادث</span></li>
             </ul>
             <div class="card-action">
-              <a
-                href="quote.html"
-                class="btn btn-secondary"
-                data-i18n="cta.request_quote"
-                >اطلب عرض سعر</a
-              >
+              <a href="quote.html" class="btn btn-secondary" data-i18n="cta.request_quote">اطلب عرض سعر</a>
             </div>
           </div>
 
           <!-- 4. Smart Lighting -->
-          <div class="card">
+          <div class="card" data-filter-target="homes">
             <div class="card-icon">
               <i class="ri-lightbulb-line"></i>
             </div>
-            <h3 data-i18n="services.smart_lighting">
-              Smart Lighting - الإضاءة الذكية
-            </h3>
+            <h3 data-i18n="services.smart_lighting">Smart Lighting - الإضاءة الذكية والسيناريوهات</h3>
             <p data-i18n="services.smart_lighting_desc">
-              سيناريوهات إضاءة مخصصة للمزاج والأنشطة، إضاءة مخفية متحركة، وتوفير
-              عالي في استهلاك الكهرباء.
+              تحويل مفاتيح الإضاءة العادية إلى مفاتيح ذكية لمسية وفخمة مع إمكانية ضبط السطوع والألوان والسيناريوهات المجدولة.
             </p>
-            <ul
-              style="
-                margin: 1rem 0;
-                color: var(--text-body);
-                font-size: 0.95rem;
-                display: flex;
-                flex-direction: column;
-                gap: 0.5rem;
-              "
-            >
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                التحكم في شدة الإضاءة (Dimming) وتغيير درجات الألوان
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                إضاءة مسارات الحركة الليلية بدون تشغيل الإضاءة الرئيسية
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                ربط الإضاءة بالموسيقى أو مواعيد شروق وغروب الشمس
-              </li>
+            <ul style="margin: 1rem 0; color: var(--text-body); font-size: 0.95rem; display: flex; flex-direction: column; gap: 0.5rem;">
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.sl_f1">مفاتيح زجاجية لمسية فاخرة بألوان متعددة</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.sl_f2">دمج الإضاءة المخفية والـ LED Strip مع الموسيقى والأنشطة</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.sl_f3">زر خروج رئيسي "All-Off" يطفئ كامل المكان بلمسة واحدة</span></li>
             </ul>
             <div class="card-action">
-              <a
-                href="quote.html"
-                class="btn btn-secondary"
-                data-i18n="cta.request_quote"
-                >اطلب عرض سعر</a
-              >
+              <a href="quote.html" class="btn btn-secondary" data-i18n="cta.request_quote">اطلب عرض سعر</a>
             </div>
           </div>
 
-          <!-- 5. Appliance Control -->
-          <div class="card">
-            <div class="card-icon"><i class="ri-sliders-line"></i></div>
-            <h3 data-i18n="services.appliance_control">
-              التحكم في الأجهزة والستائر
-            </h3>
+          <!-- 5. Multi-room Audio -->
+          <div class="card" data-filter-target="homes">
+            <div class="card-icon">
+              <i class="ri-speaker-3-line"></i>
+            </div>
+            <h3 data-i18n="services.appliance_control">Multi-Room Sound & Cinema - الصوتيات والسينما</h3>
             <p data-i18n="services.appliance_control_desc">
-              ربط الشاشات، أجهزة الصوت، والستائر الكهربائية بجداول زمنية وحساسات
-              حركة لراحة لا مثيل لها.
+              توزيع صوتي ذكي للمنزل والحديقة مع إمكانية تشغيل موسيقى مختلفة في كل غرفة أو توحيد الصوت في الحفلات والتجمعات.
             </p>
-            <ul
-              style="
-                margin: 1rem 0;
-                color: var(--text-body);
-                font-size: 0.95rem;
-                display: flex;
-                flex-direction: column;
-                gap: 0.5rem;
-              "
-            >
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                ريموت شامل في الموبايل للتحكم بجميع الشاشات والدش
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                تشغيل أنظمة الصوت متعددة الغرف Multi-room Audio
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                أتمتة الري الذكي للحدائق المنزلية بناءً على الطقس
-              </li>
+            <ul style="margin: 1rem 0; color: var(--text-body); font-size: 0.95rem; display: flex; flex-direction: column; gap: 0.5rem;">
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.sa_f1">سماعات سقفية مدمجة بأعلى نقاء وأناقة ديكورية</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.sa_f2">ربط فوري مع Spotify و Apple Music و Bluetooth</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.sa_f3">سيناريو سينما متكامل (إعتام الإضاءة، إنزال الشاشة، تشغيل الصوت)</span></li>
             </ul>
             <div class="card-action">
-              <a
-                href="quote.html"
-                class="btn btn-secondary"
-                data-i18n="cta.request_quote"
-                >اطلب عرض سعر</a
-              >
+              <a href="quote.html" class="btn btn-secondary" data-i18n="cta.request_quote">اطلب عرض سعر</a>
             </div>
           </div>
 
-          <!-- 6. Hotel & Enterprise -->
-          <div class="card">
-            <div class="card-icon"><i class="ri-hotel-line"></i></div>
-            <h3 data-i18n="services.hotel_enterprise">
-              الأنظمة الذكية للفنادق والشركات
-            </h3>
+          <!-- 6. Hotel Enterprise -->
+          <div class="card" data-filter-target="business">
+            <div class="card-icon">
+              <i class="ri-hotel-line"></i>
+            </div>
+            <h3 data-i18n="services.hotel_enterprise">Hotel RCU & Commercial - أنظمة الفنادق والمشاريع الكبرى</h3>
             <p data-i18n="services.hotel_enterprise_desc">
-              أنظمة RCU للفنادق لإدارة الغرف ذكياً وتوفير الطاقة مع تجربة فاخرة
-              للنزلاء.
+              أنظمة إدارة غرف النزلاء RCU الذكية للفنادق والمنتجعات مع لوحات تحكم لمسية متطورة وتوفير حقيقي للطاقة.
             </p>
-            <ul
-              style="
-                margin: 1rem 0;
-                color: var(--text-body);
-                font-size: 0.95rem;
-                display: flex;
-                flex-direction: column;
-                gap: 0.5rem;
-              "
-            >
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                لوحات RCU للتحكم بغرف النزلاء وخدمات عدم الإزعاج
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                ربط بنظام الحجز لإدارة التكييفات تلقائياً قبل تسليم الغرفة
-              </li>
-              <li>
-                <i
-                  class="ri-check-line"
-                  style="color: var(--primary); margin-inline-end: 8px"
-                ></i>
-                توفير يصل إلى 40% في تكاليف طاقة الفندق والمبنى الإداري
-              </li>
+            <ul style="margin: 1rem 0; color: var(--text-body); font-size: 0.95rem; display: flex; flex-direction: column; gap: 0.5rem;">
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.he_f1">نظام ترحيبي متكامل للنزيل وتوفير طاقة فوري عند المغادرة</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.he_f2">أقفال فندقية ذكية بتقنية RFID وبرمجة سريعة للبطاقات</span></li>
+              <li><i class="ri-check-line" style="color: var(--primary); margin-inline-end: 8px"></i> <span data-i18n="services.he_f3">لوحة إدارة مركزية لمراقبة استهلاك وأعطال الغرف</span></li>
             </ul>
             <div class="card-action">
-              <a
-                href="quote.html"
-                class="btn btn-secondary"
-                data-i18n="cta.request_quote"
-                >اطلب عرض سعر</a
-              >
+              <a href="quote.html" class="btn btn-secondary" data-i18n="cta.request_quote">اطلب عرض سعر</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MERGED SECTION: Transparent Pricing Packages -->
+      <section id="packages" data-filter-target="packages" style="background: #ffffff; padding: 4.5rem 0; border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
+        <div class="container" style="padding-top: 0; padding-bottom: 0;">
+          <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+            <span style="background: var(--primary-light); color: var(--primary); padding: 0.35rem 1rem; border-radius: 999px; font-weight: 700; font-size: 0.9rem;" data-i18n="packages.badge">
+              باقات أسعار جاهزة ومخصصة
+            </span>
+            <h2 style="margin-top: 0.8rem; margin-bottom: 0.5rem;" data-i18n="packages.title">اختر الباقة الأنسب لمساحتك وميزانيتك</h2>
+            <p style="color: var(--text-muted); font-size: 1.05rem;" data-i18n="packages.subtitle">
+              جميع الباقات قابلة للتعديل والإضافة حسب رغبتك مع ضمان معتمد وتركيب بدون أي تكسير
+            </p>
+          </div>
+
+          <div class="grid-4" style="align-items: stretch;">
+            <!-- Package 1: Starter -->
+            <div class="card package-card">
+              <div class="card-icon"><i class="ri-plant-line"></i></div>
+              <h3 data-i18n="packages.starter">Smart Starter</h3>
+              <p data-i18n="packages.starter_desc">مثالية للشقق والغرف الفردية للبدء في عالم السمارت هوم بأقل تكلفة.</p>
+              <ul class="package-features">
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.starter_f1">تحكم إضاءة 4 مناطق</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.starter_f2">تحكم تكييف ذكي (1)</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.starter_f3">تحكم صوتي (Alexa/Siri)</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.starter_f4">تطبيق موبايل موحد</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.starter_f5">ضمان سنتين معتمد</span></li>
+              </ul>
+              <div class="card-action">
+                <a href="quote.html" class="btn btn-outline" style="width: 100%; text-align: center;" data-i18n="packages.order_starter">اطلب الباقة</a>
+              </div>
+            </div>
+
+            <!-- Package 2: Comfort (Featured) -->
+            <div class="card package-card featured">
+              <div class="card-icon" style="background: var(--primary); color: #fff;">
+                <i class="ri-vip-crown-line"></i>
+              </div>
+              <h3 data-i18n="packages.comfort">Smart Comfort</h3>
+              <p data-i18n="packages.comfort_desc">الباقة الأكثر طلباً للتحكم الكامل في الشقق والفلل الصغيرة والمتوسطة.</p>
+              <ul class="package-features">
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.comfort_f1">تحكم إضاءة 10 مناطق</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.comfort_f2">تحكم تكييف ذكي (3)</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.comfort_f3">قفل ذكي بالبصمة والكارت</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.comfort_f4">تحكم ستائر كهربائية (2)</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.comfort_f5">حساسات حركة وسلامة</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.comfort_f6">ضمان 3 سنوات شامل</span></li>
+              </ul>
+              <div class="card-action">
+                <a href="quote.html" class="btn btn-primary" style="width: 100%; text-align: center;" data-i18n="packages.order_comfort">اطلب الأكثر طلباً</a>
+              </div>
+            </div>
+
+            <!-- Package 3: Luxury -->
+            <div class="card package-card">
+              <div class="card-icon"><i class="ri-vip-diamond-line"></i></div>
+              <h3 data-i18n="packages.luxury">Smart Luxury</h3>
+              <p data-i18n="packages.luxury_desc">تغطية شاملة وفاخرة لجميع أجهزة ومناطق الفلل والقصور الكبرى.</p>
+              <ul class="package-features">
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.luxury_f1">تحكم إضاءة مفتوح لكل المبنى</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.luxury_f2">أتمتة كاملة للتكييف والستائر</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.luxury_f3">أمان وأقفال وكاميرات ذكية</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.luxury_f4">نظام صوتي Multi-room</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.luxury_f5">ري الحديقة وترشيد الطاقة</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.luxury_f6">ضمان 5 سنوات معتمد</span></li>
+              </ul>
+              <div class="card-action">
+                <a href="quote.html" class="btn btn-outline" style="width: 100%; text-align: center;" data-i18n="packages.order_luxury">اطلب الباقة</a>
+              </div>
+            </div>
+
+            <!-- Package 4: Business -->
+            <div class="card package-card">
+              <div class="card-icon"><i class="ri-briefcase-line"></i></div>
+              <h3 data-i18n="packages.business">Smart Business</h3>
+              <p data-i18n="packages.business_desc">حلول مخصصة للمكاتب، الشركات والمشاريع الفندقية والتجارية.</p>
+              <ul class="package-features">
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.business_f1">أتمتة غرف الاجتماعات والشاشات</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.business_f2">أجهزة دخول وبصمة حضور</span></li>
+                <li><i class="ri-check-line" ></i> <span data-i18n="packages.business_f3">ترشيد طاقة المبنى الذكي</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.business_f4">لوحات RCU للفنادق</span></li>
+                <li><i class="ri-check-line"></i> <span data-i18n="packages.business_f5">صيانة ودعم فني دوري</span></li>
+              </ul>
+              <div class="card-action">
+                <a href="quote.html" class="btn btn-outline" style="width: 100%; text-align: center;" data-i18n="packages.order_business">اطلب الباقة</a>
+              </div>
             </div>
           </div>
         </div>
@@ -391,19 +286,13 @@
 
       <!-- CTA Section -->
       <section class="cta-banner">
-        <h2 data-i18n="services.cta_title">محتار في اختيار الحل المناسب لمساحتك؟</h2>
-        <p data-i18n="services.cta_desc">
-          تحدث مع أحد مهندسينا المختصين لمساعدتك في تحديد الاحتياجات الفعلية
-        </p>
-        <a
-          href="quote.html"
-          class="btn btn-secondary cta-button"
-          data-i18n="cta.book_inspection"
-          >احجز معاينة مجانية الآن</a
-        >
+        <h2 data-i18n="services.cta_title">محتار في اختيار الباقة أو الحل الأنسب لمكانك؟</h2>
+        <p data-i18n="services.cta_desc">تحدث مع أحد مهندسينا المختصين لمساعدتك في تحديد الاحتياجات الفعلية واستلام معاينة مجانية</p>
+        <a href="quote.html" class="btn btn-secondary cta-button" data-i18n="cta.book_inspection">احجز معاينة مجانية الآن</a>
       </section>
     </main>
 
+    <!-- Footer -->
     <footer>
       <div class="footer-grid">
         <div class="footer-brand">
@@ -414,39 +303,60 @@
             <span>SMARTIFY</span>
           </div>
           <p data-i18n="footer.desc">
-            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية
-            بأعلى أداء وأفضل أسعار.
+            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار في مصر.
           </p>
           <div class="social-links">
             <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
             <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-            <a href="#" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
+            <a href="https://wa.me/201275795478" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
             <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
           </div>
         </div>
+
         <div class="footer-links">
-          <h4 data-i18n="footer.quick_links">روابط السريعة</h4>
+          <h4 data-i18n="footer.quick_links">روابط سريعة</h4>
           <ul>
             <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-            <li><a href="services.html" data-i18n="nav.services">الخدمات</a></li>
-            <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+            <li><a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a></li>
+            <li><a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a></li>
             <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
           </ul>
         </div>
+
         <div class="footer-links">
-          <h4 data-i18n="footer.services_head">خدماتنا</h4>
+          <h4 data-i18n="footer.services_head">خدماتنا الذكية</h4>
           <ul>
-            <li><a href="services.html" data-i18n="services.smart_home">Smart Home</a></li>
-            <li><a href="services.html" data-i18n="services.smart_office">Smart Office</a></li>
-            <li><a href="services.html" data-i18n="services.smart_security">Smart Security</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_home">Smart Home - المنازل الذكية</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_office">Smart Office - المكاتب الذكية</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security - أقفال وكاميرات</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_lighting">Smart Lighting - الإضاءة الذكية</a></li>
           </ul>
         </div>
+
         <div class="footer-links">
           <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
           <ul>
-            <li><i class="ri-phone-line" style="margin-inline-end: 8px"></i> +20 100 000 0000</li>
-            <li><i class="ri-mail-line" style="margin-inline-end: 8px"></i> info@smartify.eg</li>
-            <li><i class="ri-map-pin-line" style="margin-inline-end: 8px"></i> القاهرة، مصر</li>
+            <li>
+              <a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;">
+                <i class="ri-phone-line"></i> +20 127 579 5478
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/201275795478" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; color: #25D366;">
+                <i class="ri-whatsapp-line"></i> <span data-i18n="footer.whatsapp_label">واتساب: 01275795478</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;">
+                <i class="ri-mail-line"></i> mohamednemr000@gmail.com
+              </a>
+            </li>
+            <li>
+              <span style="display: inline-flex; align-items: center; gap: 8px;">
+                <i class="ri-map-pin-line"></i> <span data-i18n="footer.location">القاهرة، مصر</span>
+              </span>
+            </li>
           </ul>
         </div>
       </div>
