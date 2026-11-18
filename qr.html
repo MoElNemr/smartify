@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smartify QR Code - كود تصميم البيت الذكي</title>
+    <!-- Framework & Icon Stylesheets -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="fonts/remixicon.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .qr-showcase {
+        max-width: 900px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      .qr-card-preview {
+        background: #ffffff;
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-lg);
+        border: 2px solid var(--accent-mint);
+        padding: 2.5rem 1.5rem;
+        text-align: center;
+        margin-bottom: 2rem;
+      }
+      .qr-image-frame {
+        background: #F4F8F6;
+        border: 2px dashed var(--primary);
+        border-radius: var(--radius-md);
+        display: inline-block;
+        padding: 1.5rem;
+        margin: 1.5rem 0;
+        box-shadow: 0 10px 25px rgba(11, 92, 77, 0.08);
+      }
+      .qr-image-frame img {
+        max-width: 320px;
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+      }
+      .qr-download-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+      @media print {
+        header, footer, .qr-download-grid, .btn-print, .back-to-top {
+          display: none !important;
+        }
+        .qr-card-preview {
+          box-shadow: none !important;
+          border: 1px solid #ccc !important;
+          padding: 1rem !important;
+        }
+        body {
+          background: #fff !important;
+          padding: 0 !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Unified Header Navigation -->
+    <header>
+      <div class="nav-container">
+        <a href="index.html" class="logo-brand">
+          <div class="logo-icon">
+            <img src="images/icon.jpeg" alt="Smartify Icon" />
+          </div>
+          <span>SMARTIFY</span>
+        </a>
+
+        <nav class="nav-menu">
+          <div class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="services.html">الخدمات والباقات</a>
+            <a href="portfolio.html">أعمالنا</a>
+            <a href="about.html">من نحن والأسئلة الشائعة</a>
+            <a href="contact.html">تواصل معنا</a>
+          </div>
+
+          <div class="nav-actions">
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn">اطلب تصميم نظامك</a>
+            <button class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line"></i>
+              <span>English</span>
+            </button>
+            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+              <i class="ri-menu-line"></i>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="qr-showcase">
+      <div class="qr-card-preview">
+        <div class="qr-badge" style="margin-bottom: 0.8rem;">
+          <i class="ri-qr-code-line"></i>
+          <span>كود الاستشارة والمقايسة المجانية 100%</span>
+        </div>
+        <h1 style="font-size: clamp(1.6rem, 4vw, 2.4rem); color: var(--primary); margin-bottom: 0.5rem;">
+          صمّم نظام بيتك الذكي في 60 ثانية
+        </h1>
+        <p style="color: var(--text-muted); font-size: 1.05rem; max-width: 550px; margin: 0 auto;">
+          وجّه كاميرا الهاتف نحو الكود للانتقال فوراً إلى مصمم الأنظمة التفاعلي واستلام مقايسة مجانية عبر واتساب
+        </p>
+
+        <!-- QR Display Image -->
+        <div class="qr-image-frame">
+          <img src="images/smartify-qr-clean.png" alt="Smartify Smart Home QR Code" />
+        </div>
+
+        <div style="font-weight: 700; color: var(--primary); font-size: 1.1rem; margin-bottom: 0.25rem;">
+          <a href="https://smartify-alpha.vercel.app/quote" target="_blank" style="color: var(--primary); text-decoration: underline;">
+            https://smartify-alpha.vercel.app/quote
+          </a>
+        </div>
+        <div style="color: #25D366; font-weight: 700; font-size: 1.05rem;">
+          <i class="ri-whatsapp-line"></i> واتساب الدعم الفني: +20 127 579 5478
+        </div>
+
+        <!-- Download & Print Actions -->
+        <div class="qr-download-grid">
+          <a href="images/smartify-qr-clean.png" download="smartify-qr-clean.png" class="btn btn-primary">
+            <i class="ri-download-2-line"></i> تحميل PNG عالي الدقة
+          </a>
+          <a href="images/smartify-qr-transparent.png" download="smartify-qr-transparent.png" class="btn btn-secondary">
+            <i class="ri-file-image-line"></i> تحميل خلفية شفافة
+          </a>
+          <a href="images/smartify-qr-poster.png" download="smartify-qr-stand-poster.png" class="btn btn-primary" style="background: var(--bg-dark-teal);">
+            <i class="ri-article-line"></i> تحميل بوستر الاستاند (Flyer)
+          </a>
+          <a href="images/smartify-qr.svg" download="smartify-qr-vector.svg" class="btn btn-outline">
+            <i class="ri-shape-2-line"></i> تحميل Vector SVG
+          </a>
+        </div>
+
+        <div style="margin-top: 1.5rem;">
+          <button onclick="window.print()" class="btn btn-outline btn-print">
+            <i class="ri-printer-line"></i> طباعة كارت الاستاند مباشرة (A4 / A5)
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo-brand">
+            <div class="logo-icon">
+              <img src="images/icon.jpeg" alt="Smartify Icon" />
+            </div>
+            <span>SMARTIFY</span>
+          </div>
+          <p>
+            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار في مصر.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="services.html">الخدمات والباقات</a></li>
+            <li><a href="quote.html">اطلب تصميم نظامك</a></li>
+            <li><a href="qr.html">كود الـ QR</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>خدماتنا</h4>
+          <ul>
+            <li><a href="services.html">Smart Home - المنازل الذكية</a></li>
+            <li><a href="services.html">Smart Office - المكاتب الذكية</a></li>
+            <li><a href="services.html">Smart Security - أقفال وكاميرات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>بيانات التواصل</h4>
+          <ul>
+            <li><a href="tel:+201275795478"><i class="ri-phone-line"></i> +20 127 579 5478</a></li>
+            <li><a href="https://wa.me/201275795478" target="_blank" style="color: #25D366;"><i class="ri-whatsapp-line"></i> واتساب: 01275795478</a></li>
+            <li><a href="mailto:mohamednemr000@gmail.com"><i class="ri-mail-line"></i> mohamednemr000@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة © Smartify 2026.</p>
+      </div>
+    </footer>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
