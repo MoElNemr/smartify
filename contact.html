@@ -1,43 +1,38 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title data-i18n="nav.contact">تواصل معنا - Smartify</title>
-    <!-- Framework & Icon Stylesheets -->
+    <title data-i18n="nav.contact">Contact — Smartify</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="fonts/remixicon.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- Unified Header Navigation -->
     <header>
       <div class="nav-container">
-        <a href="index.html" class="logo-brand">
-          <div class="logo-icon">
-            <img src="images/icon.jpeg" alt="Smartify Icon" />
-          </div>
-          <span>SMARTIFY</span>
+        <a href="index.html" class="logo-brand" aria-label="Smartify — Smart Living, Simplified">
+          <img src="images/logo-lockup-black.svg" alt="Smartify — Smart Living, Simplified" />
         </a>
 
-        <nav class="nav-menu">
+        <nav class="nav-menu" aria-label="Primary">
           <div class="nav-links">
-            <a href="index.html" data-i18n="nav.home">الرئيسية</a>
-            <a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a>
-            <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-            <a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a>
-            <a href="contact.html" class="active" data-i18n="nav.contact">تواصل معنا</a>
+            <a href="index.html" data-i18n="nav.home">Home</a>
+            <a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a>
+            <a href="portfolio.html" data-i18n="nav.portfolio">Projects</a>
+            <a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a>
+            <a href="contact.html" class="active" data-i18n="nav.contact">Contact</a>
           </div>
 
           <div class="nav-actions">
-            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">اطلب تصميم نظامك</a>
-            <button class="lang-btn" aria-label="Toggle Language">
-              <i class="ri-global-line"></i>
-              <span>English</span>
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">Design Your System</a>
+            <button type="button" class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line" aria-hidden="true"></i>
+              <span>عربي</span>
             </button>
-
-            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
-              <i class="ri-menu-line"></i>
+            <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+              <i class="ri-menu-line" aria-hidden="true"></i>
             </button>
           </div>
         </nav>
@@ -46,134 +41,125 @@
 
     <main id="app-content">
       <section class="container">
-        <h1 style="text-align: center; margin-bottom: 0.5rem" data-i18n="nav.contact">
-          تواصل معنا
-        </h1>
+        <h1 style="text-align: center; margin-bottom: 0.6rem;" data-i18n="nav.contact">Contact</h1>
         <p class="section-subtitle" data-i18n="contact.subtitle">
-          نحن هنا للرد على كافة استفساراتك ومساعدتك في اختيار النظام الأنسب لمساحتك
+          Reach out to discuss your space requirements or schedule an engineering consultation.
         </p>
 
-        <div class="grid-2" style="margin-top: 3rem; align-items: start">
-          <!-- Contact Direct Info -->
-          <div style="display: flex; flex-direction: column; gap: 1.5rem">
-            <!-- WhatsApp -->
-            <div class="card" style="padding: 2rem; display: flex; flex-direction: row; align-items: center; gap: 1.5rem;">
-              <div class="card-icon" style="margin-bottom: 0; background: #25d366; color: #fff;">
-                <i class="ri-whatsapp-line"></i>
+        <div class="grid-2" style="margin-top: 2.5rem; align-items: start;">
+          <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+            <div class="card" style="padding: 1.75rem; display: flex; flex-direction: row; align-items: center; gap: 1.25rem;">
+              <div class="card-icon" style="margin-bottom: 0; background: var(--ink); color: #FFFFFF; flex-shrink: 0;">
+                <i class="ri-whatsapp-line" aria-hidden="true"></i>
               </div>
               <div>
-                <h3 data-i18n="contact.whatsapp_title">واتساب مباشر</h3>
-                <p style="margin-bottom: 0.5rem" data-i18n="contact.whatsapp_desc">
-                  تواصل فوري مع فريق المبيعات والاستشارات الهندسية
-                </p>
-                <a
-                  href="https://wa.me/201275795478"
-                  target="_blank"
-                  class="btn btn-secondary"
-                  style="padding: 0.45rem 1.3rem; font-size: 0.92rem; background: #25D366; color: #fff; border: none;"
-                  data-i18n="contact.chat_whatsapp"
-                >
-                  <i class="ri-whatsapp-line"></i> محادثة واتساب (01275795478)
+                <h3 data-i18n="contact.whatsapp_title">Direct WhatsApp</h3>
+                <p style="margin-bottom: 0.6rem;" data-i18n="contact.whatsapp_desc">Fast response from our project consultation team.</p>
+                <a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.45rem 1.2rem; font-size: 0.9rem;">
+                  <i class="ri-whatsapp-line" aria-hidden="true"></i>
+                  <span data-i18n="contact.chat_whatsapp">Chat on WhatsApp (01275795478)</span>
                 </a>
               </div>
             </div>
 
-            <!-- Phone -->
-            <div class="card" style="padding: 2rem; display: flex; flex-direction: row; align-items: center; gap: 1.5rem;">
-              <div class="card-icon" style="margin-bottom: 0">
-                <i class="ri-phone-line"></i>
+            <div class="card" style="padding: 1.75rem; display: flex; flex-direction: row; align-items: center; gap: 1.25rem;">
+              <div class="card-icon" style="margin-bottom: 0; flex-shrink: 0;">
+                <i class="ri-phone-line" aria-hidden="true"></i>
               </div>
               <div>
-                <h3 data-i18n="contact.phone_title">رقم الهاتف</h3>
-                <p style="margin-bottom: 0; font-weight: 700; font-size: 1.15rem; color: var(--primary);">
+                <h3 data-i18n="contact.phone_title">Phone Number</h3>
+                <p style="margin-bottom: 0.2rem; font-weight: 700; font-size: 1.1rem; color: var(--ink);">
                   <a href="tel:+201275795478">+20 127 579 5478</a>
                 </p>
-                <p style="font-size: 0.85rem; color: var(--text-muted)" data-i18n="contact.hours">
-                  متاح يومياً من 9 صباحاً حتى 10 مساءً
-                </p>
+                <p style="font-size: 0.86rem; margin-bottom: 0;" data-i18n="contact.hours">Daily, 9:00 AM – 10:00 PM</p>
               </div>
             </div>
 
-            <!-- Email -->
-            <div class="card" style="padding: 2rem; display: flex; flex-direction: row; align-items: center; gap: 1.5rem;">
-              <div class="card-icon" style="margin-bottom: 0">
-                <i class="ri-mail-line"></i>
+            <div class="card" style="padding: 1.75rem; display: flex; flex-direction: row; align-items: center; gap: 1.25rem;">
+              <div class="card-icon" style="margin-bottom: 0; flex-shrink: 0;">
+                <i class="ri-mail-line" aria-hidden="true"></i>
               </div>
               <div>
-                <h3 data-i18n="contact.email_title">البريد الإلكتروني</h3>
-                <p style="margin-bottom: 0; font-weight: 700; font-size: 1.05rem;">
+                <h3 data-i18n="contact.email_title">Email Address</h3>
+                <p style="margin-bottom: 0; font-weight: 600; color: var(--ink);">
                   <a href="mailto:mohamednemr000@gmail.com">mohamednemr000@gmail.com</a>
                 </p>
               </div>
             </div>
 
-            <!-- Social Links -->
-            <div class="card" style="padding: 2rem">
-              <h3 data-i18n="contact.social_title">صفحات التواصل الاجتماعي</h3>
-              <div class="social-links" style="margin-top: 1rem">
-                <a href="#" class="social-btn" style="background: var(--primary)" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
-                <a href="#" class="social-btn" style="background: var(--primary)" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-                <a href="https://wa.me/201275795478" target="_blank" class="social-btn" style="background: #25D366" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
-                <a href="#" class="social-btn" style="background: var(--primary)" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <div class="card" style="padding: 1.75rem;">
+              <h3 data-i18n="contact.social_title">Social Channels</h3>
+              <div class="social-links" style="margin-top: 0.85rem;">
+                <a href="#" class="social-btn" style="background: var(--ink);" aria-label="Facebook"><i class="ri-facebook-fill" aria-hidden="true"></i></a>
+                <a href="#" class="social-btn" style="background: var(--ink);" aria-label="Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a>
+                <a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" class="social-btn" style="background: var(--deep-blue);" aria-label="WhatsApp"><i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+                <a href="#" class="social-btn" style="background: var(--ink);" aria-label="LinkedIn"><i class="ri-linkedin-fill" aria-hidden="true"></i></a>
               </div>
             </div>
           </div>
 
-          <!-- Contact Form -->
-          <div class="form-card" style="margin: 0; width: 100%; max-width: none">
-            <h2 style="text-align: start; margin-bottom: 1.5rem" data-i18n="contact.send_msg_title">
-              أرسل لنا رسالة
-            </h2>
-            <form id="contact-simple-form">
+          <div class="form-card" style="margin: 0; width: 100%; max-width: none;">
+            <h2 style="text-align: start; margin-bottom: 1.35rem;" data-i18n="contact.send_msg_title">Send a Message</h2>
+            <form id="contact-simple-form" novalidate>
               <div class="form-group">
-                <label data-i18n="contact.lbl_name">الاسم بالكامل</label>
+                <label for="contact-name" data-i18n="contact.lbl_name">Full Name *</label>
                 <input
                   type="text"
                   id="contact-name"
                   class="form-control"
                   required
-                  placeholder="الاسم بالكامل"
+                  autocomplete="name"
+                  placeholder="Your full name"
                   data-i18n-placeholder="contact.ph_name"
+                  aria-describedby="contact-name-error"
                 />
+                <div class="field-error" id="contact-name-error" role="alert"></div>
               </div>
 
               <div class="form-group">
-                <label data-i18n="contact.lbl_phone">رقم الهاتف / الواتساب</label>
+                <label for="contact-phone" data-i18n="contact.lbl_phone">Phone / WhatsApp Number *</label>
                 <input
                   type="tel"
                   id="contact-phone"
                   class="form-control"
                   required
-                  placeholder="01xxxxxxxxx"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  placeholder="e.g. 010 5552 3481 or +20 10 5552 3481"
                   data-i18n-placeholder="contact.ph_phone"
+                  aria-describedby="contact-phone-hint contact-phone-error"
                 />
+                <small class="field-hint" id="contact-phone-hint" data-i18n="quote.hint_phone">Egyptian mobile (010 / 011 / 012 / 015) or international number with +country code.</small>
+                <div class="field-error" id="contact-phone-error" role="alert"></div>
               </div>
 
               <div class="form-group">
-                <label data-i18n="contact.lbl_email">البريد الإلكتروني</label>
+                <label for="contact-email" data-i18n="contact.lbl_email">Email Address (Optional)</label>
                 <input
                   type="email"
                   id="contact-email"
                   class="form-control"
+                  autocomplete="email"
                   placeholder="name@example.com"
                   data-i18n-placeholder="contact.ph_email"
                 />
               </div>
 
               <div class="form-group">
-                <label data-i18n="contact.lbl_message">الرسالة أو الاستفسار</label>
+                <label for="contact-message" data-i18n="contact.lbl_message">Your Message *</label>
                 <textarea
                   id="contact-message"
                   class="form-control"
                   required
-                  placeholder="اكتب استفسارك هنا..."
+                  placeholder="Tell us briefly about your space or question..."
                   data-i18n-placeholder="contact.ph_message"
-                  style="min-height: 120px"
+                  style="min-height: 120px;"
                 ></textarea>
               </div>
 
-              <button type="submit" class="btn btn-primary" style="width: 100%">
-                <i class="ri-whatsapp-line"></i> <span data-i18n="contact.btn_submit">إرسال عبر واتساب مباشرة</span>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <i class="ri-whatsapp-line" aria-hidden="true"></i>
+                <span data-i18n="contact.btn_submit">Send via WhatsApp</span>
               </button>
             </form>
           </div>
@@ -181,95 +167,57 @@
       </section>
     </main>
 
-    <!-- Footer -->
     <footer>
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="logo-brand">
-            <div class="logo-icon">
-              <img src="images/icon.jpeg" alt="Smartify Icon" />
-            </div>
-            <span>SMARTIFY</span>
+            <img src="images/logo-lockup-white.svg" alt="Smartify — Smart Living, Simplified" />
           </div>
-          <p data-i18n="footer.desc">
-            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار في مصر.
-          </p>
+          <p data-i18n="footer.desc">Intelligent Solutions Integrator. We bring smart systems together so spaces feel easier to live in, work in, and manage.</p>
           <div class="social-links">
-            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
-            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-            <a href="https://wa.me/201275795478" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
-            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a>
+            <a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill" aria-hidden="true"></i></a>
           </div>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.quick_links">روابط سريعة</h4>
+          <h4 data-i18n="footer.quick_links">Quick Links</h4>
           <ul>
-            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-            <li><a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a></li>
-            <li><a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a></li>
-            <li><a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a></li>
-            <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Projects</a></li>
+            <li><a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a></li>
+            <li><a href="quote.html" data-i18n="nav.quote">Design Your System</a></li>
           </ul>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.services_head">خدماتنا الذكية</h4>
+          <h4 data-i18n="footer.services_head">Solution Territories</h4>
           <ul>
-            <li><a href="services.html" data-i18n="footer.smart_home">Smart Home - المنازل الذكية</a></li>
-            <li><a href="services.html" data-i18n="footer.smart_office">Smart Office - المكاتب الذكية</a></li>
-            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security - أقفال وكاميرات</a></li>
-            <li><a href="services.html" data-i18n="footer.smart_lighting">Smart Lighting - الإضاءة الذكية</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_home">Smart Living</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_office">Smart Business</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_lighting">Smart Energy &amp; Lighting</a></li>
           </ul>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
+          <h4 data-i18n="footer.contact_info">Contact</h4>
           <ul>
-            <li>
-              <a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-phone-line"></i> +20 127 579 5478
-              </a>
-            </li>
-            <li>
-              <a href="https://wa.me/201275795478" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; color: #25D366;">
-                <i class="ri-whatsapp-line"></i> <span data-i18n="footer.whatsapp_label">واتساب: 01275795478</span>
-              </a>
-            </li>
-            <li>
-              <a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-mail-line"></i> mohamednemr000@gmail.com
-              </a>
-            </li>
-            <li>
-              <span style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-map-pin-line"></i> <span data-i18n="footer.location">القاهرة، مصر</span>
-              </span>
-            </li>
+            <li><a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-phone-line" aria-hidden="true"></i> +20 127 579 5478</a></li>
+            <li><a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-whatsapp-line" aria-hidden="true"></i> <span data-i18n="footer.whatsapp_label">WhatsApp: 01275795478</span></a></li>
+            <li><a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-mail-line" aria-hidden="true"></i> mohamednemr000@gmail.com</a></li>
+            <li><span style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-map-pin-line" aria-hidden="true"></i> <span data-i18n="footer.location">Cairo, Egypt</span></span></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+        <p data-i18n="footer.rights">© 2026 Smartify. Smart Living, Simplified.</p>
       </div>
     </footer>
 
-    <!-- Framework & Application Scripts -->
     <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="js/i18n.js"></script>
+    <script src="js/quote.js"></script>
     <script src="js/main.js"></script>
-    <script>
-      document.getElementById('contact-simple-form')?.addEventListener('submit', function(e) {
-        e.preventDefault();
-        const name = document.getElementById('contact-name')?.value || '';
-        const phone = document.getElementById('contact-phone')?.value || '';
-        const email = document.getElementById('contact-email')?.value || '';
-        const message = document.getElementById('contact-message')?.value || '';
-
-        const msg = `مرحباً Smartify، لدي استفسار:\n- الاسم: ${name}\n- الهاتف: ${phone}\n- الإيميل: ${email}\n- الرسالة: ${message}`;
-        const url = `https://wa.me/201275795478?text=${encodeURIComponent(msg)}`;
-        window.open(url, '_blank');
-      });
-    </script>
   </body>
 </html>

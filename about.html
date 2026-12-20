@@ -1,43 +1,38 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>من نحن والأسئلة الشائعة - Smartify</title>
-    <!-- Framework & Icon Stylesheets -->
+    <title data-i18n="about.title">Our Story &amp; Approach — Smartify</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="fonts/remixicon.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- Unified Header Navigation -->
     <header>
       <div class="nav-container">
-        <a href="index.html" class="logo-brand">
-          <div class="logo-icon">
-            <img src="images/icon.jpeg" alt="Smartify Icon" />
-          </div>
-          <span>SMARTIFY</span>
+        <a href="index.html" class="logo-brand" aria-label="Smartify — Smart Living, Simplified">
+          <img src="images/logo-lockup-black.svg" alt="Smartify — Smart Living, Simplified" />
         </a>
 
-        <nav class="nav-menu">
+        <nav class="nav-menu" aria-label="Primary">
           <div class="nav-links">
-            <a href="index.html" data-i18n="nav.home">الرئيسية</a>
-            <a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a>
-            <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-            <a href="about.html" class="active" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a>
-            <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+            <a href="index.html" data-i18n="nav.home">Home</a>
+            <a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a>
+            <a href="portfolio.html" data-i18n="nav.portfolio">Projects</a>
+            <a href="about.html" class="active" data-i18n="nav.about_faq">About &amp; FAQ</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
           </div>
 
           <div class="nav-actions">
-            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">اطلب تصميم نظامك</a>
-            <button class="lang-btn" aria-label="Toggle Language">
-              <i class="ri-global-line"></i>
-              <span>English</span>
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">Design Your System</a>
+            <button type="button" class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line" aria-hidden="true"></i>
+              <span>عربي</span>
             </button>
-
-            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
-              <i class="ri-menu-line"></i>
+            <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+              <i class="ri-menu-line" aria-hidden="true"></i>
             </button>
           </div>
         </nav>
@@ -45,318 +40,243 @@
     </header>
 
     <main id="app-content">
-      <!-- Story & Vision -->
       <section class="container">
-        <h1 style="text-align: center; margin-bottom: 0.5rem" data-i18n="about.title">
-          قصتنا ورؤيتنا
-        </h1>
+        <h1 style="text-align: center; margin-bottom: 0.6rem;" data-i18n="about.title">Our Story &amp; Approach</h1>
         <p class="section-subtitle" data-i18n="about.subtitle">
-          رواد حلول الأتمتة والأنظمة الذكية في مصر والشرق الأوسط
+          An Intelligent Solutions Integrator focused on simplicity, reliability, and real spaces.
         </p>
 
-        <div class="grid-2" style="margin-top: 3rem; align-items: center">
-          <div class="card" style="padding: 2.5rem">
-            <div class="card-icon"><i class="ri-rocket-line"></i></div>
-            <h2 style="text-align: start; color: var(--primary)" data-i18n="about.story_title">
-              قصة Smartify
-            </h2>
-            <p style="font-size: 1.1rem; line-height: 1.8" data-i18n="about.story_desc">
-              تأسست Smartify بهدف تحويل المساحات التقليدية إلى بيئات تفاعلية متطورة. نؤمن بأن البيت الذكي ليس رفاهية معقدة، بل وسيلة تجعل حياتك أسهل، أكثر أماناً، وأقل استهلاكاً للطاقة.
+        <div class="grid-2" style="margin-top: 2.5rem; align-items: stretch;">
+          <div class="card" style="padding: 2.5rem;">
+            <div class="card-icon"><i class="ri-links-line" aria-hidden="true"></i></div>
+            <h2 style="text-align: start;" data-i18n="about.story_title">The Smartify Approach</h2>
+            <p style="font-size: 1.05rem; line-height: 1.75;" data-i18n="about.story_desc">
+              Smartify brings intelligent technologies together so a space feels easier to live in, work in, and manage. Our promise is simplicity; our delivery is integration.
             </p>
           </div>
 
-          <div class="card" style="padding: 2.5rem">
-            <div class="card-icon"><i class="ri-eye-line"></i></div>
-            <h2 style="text-align: start; color: var(--primary)" data-i18n="about.vision_title">
-              رؤيتنا
-            </h2>
-            <p style="font-size: 1.1rem; line-height: 1.8" data-i18n="about.vision_desc">
-              أن نكون الخيار الأول والموثوق لكل من يبحث عن الأتمتة والحلول الذكية عبر تقديم أفضل التقنيات العالمية بأيدي مهندسين محترفين ودعم فني دائم.
+          <div class="card" style="padding: 2.5rem;">
+            <div class="card-icon"><i class="ri-shield-check-line" aria-hidden="true"></i></div>
+            <h2 style="text-align: start;" data-i18n="about.vision_title">Our Standard</h2>
+            <p style="font-size: 1.05rem; line-height: 1.75;" data-i18n="about.vision_desc">
+              No disconnected device shelves and no exaggerated guarantees. We specify proven systems, explain trade-offs clearly, and support every installation through handover.
             </p>
           </div>
         </div>
       </section>
 
-      <!-- Why Choose Us -->
-      <section style="background: #ffffff; padding: 4rem 0; border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
+      <section style="background: #FFFFFF; padding: 4.25rem 0; border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
         <div class="container" style="padding-top: 0; padding-bottom: 0;">
-          <h2 data-i18n="why_us.title">لماذا يختار عملاؤنا Smartify؟</h2>
+          <h2 data-i18n="why_us.title">Why Smartify?</h2>
           <p class="section-subtitle" data-i18n="why_us.subtitle">
-            نبتكر تجربة فريدة تجمع بين التقنية العالية والأناقة وسهولة الاستخدام
+            We translate technical capability into calm, practical outcomes for the people using the space.
           </p>
 
           <div class="grid-4">
             <div class="feature-pill" style="flex-direction: column; text-align: center; align-items: center;">
-              <div class="pill-icon" style="width: 60px; height: 60px; font-size: 1.8rem">
-                <i class="ri-hammer-line"></i>
-              </div>
+              <div class="pill-icon" style="width: 56px; height: 56px; font-size: 1.6rem;"><i class="ri-hammer-line" aria-hidden="true"></i></div>
               <div class="pill-text">
-                <h4 data-i18n="why_us.reason_1_title">بدون تكسير في الحوائط</h4>
-                <p data-i18n="why_us.reason_1_desc">
-                  نستخدم أحدث التقنيات اللاسلكية للتثبيت السريع دون الحاجة لتعديلات إنشائية.
-                </p>
+                <h4 data-i18n="why_us.reason_1_title">Retrofit &amp; Pre-Wire Ready</h4>
+                <p data-i18n="why_us.reason_1_desc">Wireless options for finished spaces and coordinated engineering plans for projects under construction.</p>
               </div>
             </div>
 
             <div class="feature-pill" style="flex-direction: column; text-align: center; align-items: center;">
-              <div class="pill-icon" style="width: 60px; height: 60px; font-size: 1.8rem">
-                <i class="ri-mic-line"></i>
-              </div>
+              <div class="pill-icon" style="width: 56px; height: 56px; font-size: 1.6rem;"><i class="ri-mic-line" aria-hidden="true"></i></div>
               <div class="pill-text">
-                <h4 data-i18n="why_us.reason_2_title">تحكم صوتي كامل</h4>
-                <p data-i18n="why_us.reason_2_desc">
-                  دعم كامل باللغتين العربية والإنجليزي مع Apple Siri، Amazon Alexa، وGoogle Assistant.
-                </p>
+                <h4 data-i18n="why_us.reason_2_title">Bilingual Voice &amp; App Control</h4>
+                <p data-i18n="why_us.reason_2_desc">Works with supported platforms including Apple HomeKit, Google Assistant, and Amazon Alexa in English and Arabic.</p>
               </div>
             </div>
 
             <div class="feature-pill" style="flex-direction: column; text-align: center; align-items: center;">
-              <div class="pill-icon" style="width: 60px; height: 60px; font-size: 1.8rem">
-                <i class="ri-shield-check-line"></i>
-              </div>
+              <div class="pill-icon" style="width: 56px; height: 56px; font-size: 1.6rem;"><i class="ri-shield-check-line" aria-hidden="true"></i></div>
               <div class="pill-text">
-                <h4 data-i18n="why_us.reason_3_title">ضمان معتمد 5 سنوات</h4>
-                <p data-i18n="why_us.reason_3_desc">
-                  ضمان حقيقي يصل إلى 5 سنوات على الأجهزة مع دعم فني وصيانة دورية وسريعة.
-                </p>
+                <h4 data-i18n="why_us.reason_3_title">Clear Warranty Terms</h4>
+                <p data-i18n="why_us.reason_3_desc">Documented manufacturer and installation warranty terms matched to each selected hardware tier.</p>
               </div>
             </div>
 
             <div class="feature-pill" style="flex-direction: column; text-align: center; align-items: center;">
-              <div class="pill-icon" style="width: 60px; height: 60px; font-size: 1.8rem">
-                <i class="ri-flashlight-line"></i>
-              </div>
+              <div class="pill-icon" style="width: 56px; height: 56px; font-size: 1.6rem;"><i class="ri-flashlight-line" aria-hidden="true"></i></div>
               <div class="pill-text">
-                <h4 data-i18n="why_us.reason_4_title">وفر في فاتورة الكهرباء</h4>
-                <p data-i18n="why_us.reason_4_desc">
-                  حساسات ذكية تفصل الأجهزة والتكييف تلقائياً لتوفير ما يصل إلى 35% من الطاقة.
-                </p>
+                <h4 data-i18n="why_us.reason_4_title">Considered Energy Use</h4>
+                <p data-i18n="why_us.reason_4_desc">Occupancy sensors and smart schedules help avoid unnecessary AC and lighting runtime.</p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Certified Global Partners -->
-      <section id="partners" class="container" style="padding-top: 4rem; padding-bottom: 2rem;">
-        <h2 style="margin-bottom: 0.5rem;" data-i18n="about.partners_title">شركاء النجاح العالمية</h2>
+      <section id="partners" class="container" style="padding-top: 4rem; padding-bottom: 2.5rem;">
+        <h2 style="margin-bottom: 0.5rem;" data-i18n="about.partners_title">Compatible Global Ecosystems</h2>
         <p class="section-subtitle" data-i18n="about.partners_sub">
-          نتعامل مع أكبر العلامات التجارية والمنصات المصنعة للأنظمة والأجهزة الذكية في العالم
+          We select and integrate proven platforms based on your space requirements and availability.
         </p>
 
         <div class="grid-3" style="margin-top: 2rem;">
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem"><i class="ri-cpu-line"></i></div>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 60px; height: 60px; font-size: 1.7rem;"><i class="ri-cpu-line" aria-hidden="true"></i></div>
             <h3>Tuya Smart</h3>
-            <p data-i18n="about.tuya_desc">أكبر منصة IoT عالمية تربط ملايين الأجهزة والمقابس واللوحات الذكية بحماية سحابية عالية.</p>
+            <p data-i18n="about.tuya_desc">Broad IoT device ecosystem enabling flexible lighting, switch, and sensor integration.</p>
           </div>
-
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem"><i class="ri-wifi-line"></i></div>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 60px; height: 60px; font-size: 1.7rem;"><i class="ri-wifi-line" aria-hidden="true"></i></div>
             <h3>Sonoff</h3>
-            <p data-i18n="about.sonoff_desc">الماركة الأولى في مفاتيح الكهرباء اللاسلكية والحساسات الذكية عالية الاعتمادية والأمان.</p>
+            <p data-i18n="about.sonoff_desc">Reliable wireless retrofit switches, relays, and smart monitoring accessories.</p>
           </div>
-
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem"><i class="ri-signal-tower-line"></i></div>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 60px; height: 60px; font-size: 1.7rem;"><i class="ri-signal-tower-line" aria-hidden="true"></i></div>
             <h3>Aqara</h3>
-            <p data-i18n="about.aqara_desc">أجهزة الاستشعار الأرقى مع دعم رسمي كامل لمنظومة Apple HomeKit وبروتوكول Zigbee 3.0.</p>
+            <p data-i18n="about.aqara_desc">Compact Zigbee 3.0 sensors and controllers with Apple HomeKit compatibility.</p>
           </div>
-
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem"><i class="ri-building-line"></i></div>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 60px; height: 60px; font-size: 1.7rem;"><i class="ri-building-line" aria-hidden="true"></i></div>
             <h3>Schneider Electric</h3>
-            <p data-i18n="about.schneider_desc">الحلول الأوروبية الفاخرة للوحات التحكم وأتمتة الفنادق والمباني الإدارية الكبرى.</p>
+            <p data-i18n="about.schneider_desc">Architectural electrical hardware and building automation systems for larger projects.</p>
           </div>
-
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem"><i class="ri-lightbulb-line"></i></div>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 60px; height: 60px; font-size: 1.7rem;"><i class="ri-lightbulb-line" aria-hidden="true"></i></div>
             <h3>Philips Hue</h3>
-            <p data-i18n="about.philips_desc">الأنظمة الأكثر ابتكاراً وتدرجاً في الإضاءة الذكية والسيناريوهات الملونة المتزامنة.</p>
+            <p data-i18n="about.philips_desc">Precision dimming and ambient lighting scenes across residential and hospitality spaces.</p>
           </div>
-
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem"><i class="ri-speaker-3-line"></i></div>
-            <h3>Sonos & Bose</h3>
-            <p data-i18n="about.bose_desc">أرقى أنظمة التوزيع الصوتي والسينما المنزلية المحيطية بدقة صوتية لا تضاهى.</p>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 60px; height: 60px; font-size: 1.7rem;"><i class="ri-speaker-3-line" aria-hidden="true"></i></div>
+            <h3>Sonos &amp; Bose</h3>
+            <p data-i18n="about.bose_desc">Multi-room architectural audio solutions tailored to interior acoustics.</p>
           </div>
         </div>
       </section>
 
-      <!-- MERGED SECTION: FAQ Accordion -->
-      <section id="faq" style="background: #ffffff; padding: 4rem 0; border-top: 1px solid var(--card-border);">
+      <section id="faq" style="background: #FFFFFF; padding: 4.25rem 0; border-top: 1px solid var(--card-border);">
         <div class="container" style="padding-top: 0; padding-bottom: 0;">
-          <h2 style="margin-bottom: 0.5rem;" data-i18n="faq.title">الأسئلة الشائعة</h2>
+          <h2 style="margin-bottom: 0.5rem;" data-i18n="faq.title">Frequently Asked Questions</h2>
           <p class="section-subtitle" data-i18n="faq.subtitle">
-            إجابات واضحة وشفافة على كافة تساؤلاتك حول الأتمتة والمنازل الذكية
+            Practical answers to common questions about planning and installing smart systems.
           </p>
 
-          <div class="faq-accordion" style="max-width: 900px; margin: 2rem auto 0 auto;">
-            <!-- FAQ 1 -->
+          <div class="faq-accordion">
             <div class="faq-item active">
-              <div class="faq-question">
-                <span data-i18n="faq.q1">هل يحتاج تركيب السمارت هوم لتكسير أو تمديد أسلاك جديدة؟</span>
-                <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-              </div>
+              <button type="button" class="faq-question" aria-expanded="true">
+                <span data-i18n="faq.q1">Does installation require breaking walls or pulling new wires?</span>
+                <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+              </button>
               <div class="faq-answer">
-                <p data-i18n="faq.q1_a">
-                  لا نهائياً! نعتمد على التقنيات اللاسلكية الذكية (Wireless Zigbee / Wi-Fi) والتي يتم تركيبها فوراً على المفاتيح الموجودة دون أي تكسير أو تغيير في الدهانات أو الديكور.
-                </p>
+                <p data-i18n="faq.q1_a">Not always. For occupied spaces, wireless Zigbee or Wi-Fi modules can often retrofit into existing switch boxes. Our engineer verifies wiring compatibility during assessment.</p>
               </div>
             </div>
 
-            <!-- FAQ 2 -->
             <div class="faq-item">
-              <div class="faq-question">
-                <span data-i18n="faq.q2">هل يعمل النظام مع أليكسا وسيري وجوجل؟</span>
-                <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-              </div>
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span data-i18n="faq.q2">Does the system support Alexa, Siri, and Google Assistant?</span>
+                <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+              </button>
               <div class="faq-answer">
-                <p data-i18n="faq.q2_a">
-                  نعم بالكامل. يمكنك التحكم في جميع أجهزة ومنظومة Smartify بالأوامر الصوتية باللغتين العربية والإنجليزية عبر Amazon Alexa, Apple Siri, و Google Home.
-                </p>
+                <p data-i18n="faq.q2_a">Yes, when paired with compatible hubs and hardware, systems support voice control in English and Arabic through Amazon Alexa, Apple Siri, and Google Assistant.</p>
               </div>
             </div>
 
-            <!-- FAQ 3 -->
             <div class="faq-item">
-              <div class="faq-question">
-                <span data-i18n="faq.q3">هل السمارت هوم يوفر في استهلاك الكهرباء بالفعل؟</span>
-                <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-              </div>
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span data-i18n="faq.q3">Can smart systems help reduce electricity waste?</span>
+                <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+              </button>
               <div class="faq-answer">
-                <p data-i18n="faq.q3_a">
-                  بالتأكيد! يساعد النظام الذكي في تقليل الاستهلاك بنسبة 25% إلى 35% بفضل الحساسات وجداول إغلاق التكييف والإضاءة تلقائياً عند عدم وجود أحد في الغرفة.
-                </p>
+                <p data-i18n="faq.q3_a">Yes. Occupancy sensors, timers, and AC scheduling reduce avoidable runtime. Actual savings depend on property insulation, appliance efficiency, and daily usage patterns.</p>
               </div>
             </div>
 
-            <!-- FAQ 4 -->
             <div class="faq-item">
-              <div class="faq-question">
-                <span data-i18n="faq.q4">ما هي مدة الضمان والدعم الفني؟</span>
-                <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-              </div>
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span data-i18n="faq.q4">What warranty and support terms do you provide?</span>
+                <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+              </button>
               <div class="faq-answer">
-                <p data-i18n="faq.q4_a">
-                  نقدم ضماناً حقيقياً يصل إلى 5 سنوات على الأجهزة مع دعم فني متواصل وصيانة دورية وسريعة عند الحاجة.
-                </p>
+                <p data-i18n="faq.q4_a">Warranty coverage depends on the selected hardware brand and installation tier. All warranty durations and support terms are documented clearly in your proposal.</p>
               </div>
             </div>
 
-            <!-- FAQ 5 -->
             <div class="faq-item">
-              <div class="faq-question">
-                <span data-i18n="faq.q5">كم تستغرق مدة التركيب للمكان بالكامل؟</span>
-                <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-              </div>
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span data-i18n="faq.q5">How long does installation take?</span>
+                <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+              </button>
               <div class="faq-answer">
-                <p data-i18n="faq.q5_a">
-                  تستغرق عملية التركيب والبرمجة للشقة أو الفيلا عادة بين 24 إلى 48 ساعة فقط، نظراً لأننا نستخدم وحدات لاسلكية سريعة البرمجة بدون تعطل للحياة اليومية.
-                </p>
+                <p data-i18n="faq.q5_a">Timeline depends on property area, finishing stage, and system scope. Small wireless retrofits are typically faster than full pre-wired builds; exact dates are confirmed before work begins.</p>
               </div>
             </div>
 
-            <!-- FAQ 6 -->
             <div class="faq-item">
-              <div class="faq-question">
-                <span data-i18n="faq.q6">ماذا يحدث إذا انقطعت شبكة الإنترنت؟</span>
-                <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-              </div>
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span data-i18n="faq.q6">What happens if the internet goes down?</span>
+                <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+              </button>
               <div class="faq-answer">
-                <p data-i18n="faq.q6_a">
-                  تظل كافة المفاتيح والحساسات تعمل بشكل يدوي ومحلي تماماً عن طريق البروتوكول الداخلي (Zigbee Mesh) حتى في حال عدم وجود إنترنت.
-                </p>
+                <p data-i18n="faq.q6_a">Wall switches continue operating manually, and local Zigbee scenes keep running inside the property even without an active internet connection.</p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- CTA Banner -->
       <section class="cta-banner">
-        <h2 data-i18n="cta.banner_title">جاهز لتحويل مكانك إلى عالم ذكي؟</h2>
-        <p data-i18n="cta.banner_subtitle">احصل على معاينة مجانية واستشارة تقنية من مهندسينا الآن</p>
-        <a href="quote.html" class="btn btn-secondary cta-button" data-i18n="cta.book_inspection">احجز معاينة مجانية الآن</a>
+        <h2 data-i18n="cta.banner_title">A space that works with you.</h2>
+        <p data-i18n="cta.banner_subtitle">Book a consultation or space assessment to plan the right integrated system for your home or workspace.</p>
+        <a href="quote.html" class="btn btn-secondary" data-i18n="cta.book_inspection">Book a Consultation</a>
       </section>
     </main>
 
-    <!-- Footer -->
     <footer>
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="logo-brand">
-            <div class="logo-icon">
-              <img src="images/icon.jpeg" alt="Smartify Icon" />
-            </div>
-            <span>SMARTIFY</span>
+            <img src="images/logo-lockup-white.svg" alt="Smartify — Smart Living, Simplified" />
           </div>
-          <p data-i18n="footer.desc">
-            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار في مصر.
-          </p>
+          <p data-i18n="footer.desc">Intelligent Solutions Integrator. We bring smart systems together so spaces feel easier to live in, work in, and manage.</p>
           <div class="social-links">
-            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
-            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-            <a href="https://wa.me/201275795478" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
-            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a>
+            <a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill" aria-hidden="true"></i></a>
           </div>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.quick_links">روابط سريعة</h4>
+          <h4 data-i18n="footer.quick_links">Quick Links</h4>
           <ul>
-            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-            <li><a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a></li>
-            <li><a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a></li>
-            <li><a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a></li>
-            <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Projects</a></li>
+            <li><a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a></li>
+            <li><a href="quote.html" data-i18n="nav.quote">Design Your System</a></li>
           </ul>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.services_head">خدماتنا الذكية</h4>
+          <h4 data-i18n="footer.services_head">Solution Territories</h4>
           <ul>
-            <li><a href="services.html" data-i18n="footer.smart_home">Smart Home - المنازل الذكية</a></li>
-            <li><a href="services.html" data-i18n="footer.smart_office">Smart Office - المكاتب الذكية</a></li>
-            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security - أقفال وكاميرات</a></li>
-            <li><a href="services.html" data-i18n="footer.smart_lighting">Smart Lighting - الإضاءة الذكية</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_home">Smart Living</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_office">Smart Business</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_lighting">Smart Energy &amp; Lighting</a></li>
           </ul>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
+          <h4 data-i18n="footer.contact_info">Contact</h4>
           <ul>
-            <li>
-              <a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-phone-line"></i> +20 127 579 5478
-              </a>
-            </li>
-            <li>
-              <a href="https://wa.me/201275795478" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; color: #25D366;">
-                <i class="ri-whatsapp-line"></i> <span data-i18n="footer.whatsapp_label">واتساب: 01275795478</span>
-              </a>
-            </li>
-            <li>
-              <a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-mail-line"></i> mohamednemr000@gmail.com
-              </a>
-            </li>
-            <li>
-              <span style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-map-pin-line"></i> <span data-i18n="footer.location">القاهرة، مصر</span>
-              </span>
-            </li>
+            <li><a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-phone-line" aria-hidden="true"></i> +20 127 579 5478</a></li>
+            <li><a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-whatsapp-line" aria-hidden="true"></i> <span data-i18n="footer.whatsapp_label">WhatsApp: 01275795478</span></a></li>
+            <li><a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-mail-line" aria-hidden="true"></i> mohamednemr000@gmail.com</a></li>
+            <li><span style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-map-pin-line" aria-hidden="true"></i> <span data-i18n="footer.location">Cairo, Egypt</span></span></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+        <p data-i18n="footer.rights">© 2026 Smartify. Smart Living, Simplified.</p>
       </div>
     </footer>
 
-    <!-- Framework & Application Scripts -->
     <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="js/i18n.js"></script>
+    <script src="js/quote.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

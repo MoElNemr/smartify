@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Smartify S Monogram">
+  <defs>
+    <clipPath id="s-cut-black">
+      <polygon points="0,0 107,0 85,36 120,36 120,120 13,120 35,84 0,84" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#s-cut-black)" fill="none" stroke="#050505" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M 108 16 L 42 16 A 25.5 25.5 0 0 0 42 67 L 78 67 A 11.5 11.5 0 0 1 78 90 L 26 90" />
+    <path d="M 94 30 L 42 30 A 11.5 11.5 0 0 0 42 53 L 78 53 A 25.5 25.5 0 0 1 78 104 L 12 104" />
+  </g>
+</svg>

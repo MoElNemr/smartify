@@ -1,43 +1,38 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>الأسئلة الشائعة - Smartify</title>
-    <!-- Framework & Icon Stylesheets -->
+    <title data-i18n="faq.title">Frequently Asked Questions — Smartify</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="fonts/remixicon.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- Unified Header Navigation -->
     <header>
       <div class="nav-container">
-        <a href="index.html" class="logo-brand">
-          <div class="logo-icon">
-            <img src="images/icon.jpeg" alt="Smartify Icon" />
-          </div>
-          <span>SMARTIFY</span>
+        <a href="index.html" class="logo-brand" aria-label="Smartify — Smart Living, Simplified">
+          <img src="images/logo-lockup-black.svg" alt="Smartify — Smart Living, Simplified" />
         </a>
 
-        <nav class="nav-menu">
+        <nav class="nav-menu" aria-label="Primary">
           <div class="nav-links">
-            <a href="index.html" data-i18n="nav.home">الرئيسية</a>
-            <a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a>
-            <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-            <a href="about.html" class="active" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a>
-            <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+            <a href="index.html" data-i18n="nav.home">Home</a>
+            <a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a>
+            <a href="portfolio.html" data-i18n="nav.portfolio">Projects</a>
+            <a href="about.html" class="active" data-i18n="nav.about_faq">About &amp; FAQ</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
           </div>
 
           <div class="nav-actions">
-            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">اطلب تصميم نظامك</a>
-            <button class="lang-btn" aria-label="Toggle Language">
-              <i class="ri-global-line"></i>
-              <span>English</span>
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">Design Your System</a>
+            <button type="button" class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line" aria-hidden="true"></i>
+              <span>عربي</span>
             </button>
-
-            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
-              <i class="ri-menu-line"></i>
+            <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+              <i class="ri-menu-line" aria-hidden="true"></i>
             </button>
           </div>
         </nav>
@@ -46,178 +41,118 @@
 
     <main id="app-content">
       <section class="container">
-        <h1 style="text-align: center; margin-bottom: 0.5rem" data-i18n="faq.title">
-          الأسئلة الشائعة
-        </h1>
+        <h1 style="text-align: center; margin-bottom: 0.6rem;" data-i18n="faq.title">Frequently Asked Questions</h1>
         <p class="section-subtitle" data-i18n="faq.subtitle">
-          إجابات شفافة ومباشرة على كافة استفساراتك حول الأنظمة الذكية
+          Practical answers to common questions about planning and installing smart systems.
         </p>
 
-        <div class="faq-accordion" style="max-width: 900px; margin: 3rem auto 0 auto;">
-          <!-- FAQ 1 -->
+        <div class="faq-accordion" style="margin-top: 2.5rem;">
           <div class="faq-item active">
-            <div class="faq-question">
-              <span data-i18n="faq.q1">هل يحتاج تركيب السمارت هوم لتكسير أو تمديد أسلاك جديدة؟</span>
-              <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-            </div>
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span data-i18n="faq.q1">Does installation require breaking walls or pulling new wires?</span>
+              <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+            </button>
             <div class="faq-answer">
-              <p data-i18n="faq.q1_a">
-                لا! نعتمد على التقنيات اللاسلكية الذكية (Wireless Zigbee / Wi-Fi) والتي يتم تركيبها فوراً على المفاتيح الموجودة دون أي تكسير أو تغيير في الديكور.
-              </p>
+              <p data-i18n="faq.q1_a">Not always. For occupied spaces, wireless Zigbee or Wi-Fi modules can often retrofit into existing switch boxes. Our engineer verifies wiring compatibility during assessment.</p>
             </div>
           </div>
 
-          <!-- FAQ 2 -->
           <div class="faq-item">
-            <div class="faq-question">
-              <span data-i18n="faq.q2">هل يعمل النظام مع أليكسا وسيري وجوجل؟</span>
-              <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-            </div>
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q2">Does the system support Alexa, Siri, and Google Assistant?</span>
+              <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+            </button>
             <div class="faq-answer">
-              <p data-i18n="faq.q2_a">
-                نعم بالكامل. يمكنك التحكم في جميع أجهزة ومنظومة Smartify بالأوامر الصوتية باللغتين العربية والإنجليزي عبر Amazon Alexa, Apple Siri, و Google Home.
-              </p>
+              <p data-i18n="faq.q2_a">Yes, when paired with compatible hubs and hardware, systems support voice control in English and Arabic through Amazon Alexa, Apple Siri, and Google Assistant.</p>
             </div>
           </div>
 
-          <!-- FAQ 3 -->
           <div class="faq-item">
-            <div class="faq-question">
-              <span data-i18n="faq.q3">هل السمارت هوم يوفر في استهلاك الكهرباء بالفعل؟</span>
-              <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-            </div>
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q3">Can smart systems help reduce electricity waste?</span>
+              <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+            </button>
             <div class="faq-answer">
-              <p data-i18n="faq.q3_a">
-                بالتأكيد! يساعد النظام الذكي في تقليل الاستهلاك بنسبة 25% إلى 35% بفضل الحساسات وجداول إغلاق التكييف والإضاءة عند عدم وجود أحد.
-              </p>
+              <p data-i18n="faq.q3_a">Yes. Occupancy sensors, timers, and AC scheduling reduce avoidable runtime. Actual savings depend on property insulation, appliance efficiency, and daily usage patterns.</p>
             </div>
           </div>
 
-          <!-- FAQ 4 -->
           <div class="faq-item">
-            <div class="faq-question">
-              <span data-i18n="faq.q4">ما هي مدة الضمان والدعم الفني؟</span>
-              <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-            </div>
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q4">What warranty and support terms do you provide?</span>
+              <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+            </button>
             <div class="faq-answer">
-              <p data-i18n="faq.q4_a">
-                نقدم ضماناً حقيقياً يصل إلى 5 سنوات على الأجهزة مع دعم فني متواصل وصيانة فورية عند الحاجة.
-              </p>
+              <p data-i18n="faq.q4_a">Warranty coverage depends on the selected hardware brand and installation tier. All warranty durations and support terms are documented clearly in your proposal.</p>
             </div>
           </div>
 
-          <!-- FAQ 5 -->
           <div class="faq-item">
-            <div class="faq-question">
-              <span data-i18n="faq.q5">كم تستغرق مدة التركيب للمكان بالكامل؟</span>
-              <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-            </div>
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q5">How long does installation take?</span>
+              <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+            </button>
             <div class="faq-answer">
-              <p data-i18n="faq.q5_a">
-                تستغرق عملية التركيب والبرمجة للشقة أو الفيلا عادة بين 24 إلى 48 ساعة فقط، نظراً لأننا نستخدم وحدات لاسلكية سريعة البرمجة بدون تعطل للحياة اليومية.
-              </p>
+              <p data-i18n="faq.q5_a">Timeline depends on property area, finishing stage, and system scope. Small wireless retrofits are typically faster than full pre-wired builds; exact dates are confirmed before work begins.</p>
             </div>
           </div>
 
-          <!-- FAQ 6 -->
           <div class="faq-item">
-            <div class="faq-question">
-              <span data-i18n="faq.q6">ماذا يحدث إذا انقطعت شبكة الإنترنت؟</span>
-              <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-            </div>
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q6">What happens if the internet goes down?</span>
+              <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+            </button>
             <div class="faq-answer">
-              <p data-i18n="faq.q6_a">
-                تظل كافة المفاتيح والحساسات تعمل بشكل يدوي ومحلي تماماً عن طريق البروتوكول الداخلي (Zigbee Mesh) حتى في حال عدم وجود إنترنت.
-              </p>
+              <p data-i18n="faq.q6_a">Wall switches continue operating manually, and local Zigbee scenes keep running inside the property even without an active internet connection.</p>
             </div>
           </div>
         </div>
       </section>
-
-      <!-- CTA Banner -->
-      <section class="cta-banner">
-        <h2>هل لديك استفسار آخر لم تجد إجابته هنا؟</h2>
-        <p>فريقنا الهندسي متاح للإجابة على جميع تساؤلاتك واستفساراتك عبر واتساب الآن</p>
-        <a href="quote.html" class="btn btn-secondary cta-button">تواصل مع مهندس مختص</a>
-      </section>
     </main>
 
-    <!-- Footer -->
     <footer>
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="logo-brand">
-            <div class="logo-icon">
-              <img src="images/icon.jpeg" alt="Smartify Icon" />
-            </div>
-            <span>SMARTIFY</span>
+            <img src="images/logo-lockup-white.svg" alt="Smartify — Smart Living, Simplified" />
           </div>
-          <p data-i18n="footer.desc">
-            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار في مصر.
-          </p>
-          <div class="social-links">
-            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
-            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-            <a href="https://wa.me/201275795478" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
-            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
-          </div>
+          <p data-i18n="footer.desc">Intelligent Solutions Integrator. We bring smart systems together so spaces feel easier to live in, work in, and manage.</p>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.quick_links">روابط سريعة</h4>
+          <h4 data-i18n="footer.quick_links">Quick Links</h4>
           <ul>
-            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-            <li><a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a></li>
-            <li><a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a></li>
-            <li><a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a></li>
-            <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Projects</a></li>
+            <li><a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a></li>
+            <li><a href="quote.html" data-i18n="nav.quote">Design Your System</a></li>
           </ul>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.services_head">خدماتنا الذكية</h4>
+          <h4 data-i18n="footer.services_head">Solution Territories</h4>
           <ul>
-            <li><a href="services.html">Smart Home - المنازل الذكية</a></li>
-            <li><a href="services.html">Smart Office - المكاتب الذكية</a></li>
-            <li><a href="services.html">Smart Security - أقفال وكاميرات</a></li>
-            <li><a href="services.html">Smart Lighting - الإضاءة الذكية</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_home">Smart Living</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_office">Smart Business</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security</a></li>
           </ul>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
+          <h4 data-i18n="footer.contact_info">Contact</h4>
           <ul>
-            <li>
-              <a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-phone-line"></i> +20 127 579 5478
-              </a>
-            </li>
-            <li>
-              <a href="https://wa.me/201275795478" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; color: #25D366;">
-                <i class="ri-whatsapp-line"></i> واتساب: 01275795478
-              </a>
-            </li>
-            <li>
-              <a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-mail-line"></i> mohamednemr000@gmail.com
-              </a>
-            </li>
-            <li>
-              <span style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-map-pin-line"></i> القاهرة، مصر
-              </span>
-            </li>
+            <li><a href="tel:+201275795478"><i class="ri-phone-line" aria-hidden="true"></i> +20 127 579 5478</a></li>
+            <li><a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer"><i class="ri-whatsapp-line" aria-hidden="true"></i> <span data-i18n="footer.whatsapp_label">WhatsApp: 01275795478</span></a></li>
+            <li><a href="mailto:mohamednemr000@gmail.com"><i class="ri-mail-line" aria-hidden="true"></i> mohamednemr000@gmail.com</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+        <p data-i18n="footer.rights">© 2026 Smartify. Smart Living, Simplified.</p>
       </div>
     </footer>
 
-    <!-- Framework & Application Scripts -->
     <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="js/i18n.js"></script>
+    <script src="js/quote.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

@@ -1,43 +1,38 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title data-i18n="quote.page_title">صمّم نظام بيتك الذكي في 60 ثانية - Smartify</title>
-    <!-- Framework & Icon Stylesheets -->
+    <title data-i18n="quote.page_title">Smartify QR Experience — Design Your System</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="fonts/remixicon.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- Unified Header Navigation -->
     <header>
       <div class="nav-container">
-        <a href="index.html" class="logo-brand">
-          <div class="logo-icon">
-            <img src="images/icon.jpeg" alt="Smartify Icon" />
-          </div>
-          <span>SMARTIFY</span>
+        <a href="index.html" class="logo-brand" aria-label="Smartify — Smart Living, Simplified">
+          <img src="images/logo-lockup-black.svg" alt="Smartify — Smart Living, Simplified" />
         </a>
 
-        <nav class="nav-menu">
+        <nav class="nav-menu" aria-label="Primary">
           <div class="nav-links">
-            <a href="index.html" data-i18n="nav.home">الرئيسية</a>
-            <a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a>
-            <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-            <a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a>
-            <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+            <a href="index.html" data-i18n="nav.home">Home</a>
+            <a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a>
+            <a href="portfolio.html" data-i18n="nav.portfolio">Projects</a>
+            <a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
           </div>
 
           <div class="nav-actions">
-            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn active" data-i18n="nav.quote">اطلب تصميم نظامك</a>
-            <button class="lang-btn" aria-label="Toggle Language">
-              <i class="ri-global-line"></i>
-              <span>English</span>
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn active" data-i18n="nav.quote">Design Your System</a>
+            <button type="button" class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line" aria-hidden="true"></i>
+              <span>عربي</span>
             </button>
-
-            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
-              <i class="ri-menu-line"></i>
+            <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+              <i class="ri-menu-line" aria-hidden="true"></i>
             </button>
           </div>
         </nav>
@@ -45,315 +40,378 @@
     </header>
 
     <main id="app-content">
-      <!-- High-Conversion QR Landing Hero -->
       <section class="qr-landing-hero">
-        <div class="container" style="padding-top: 1rem; padding-bottom: 2rem;">
+        <div class="container" style="padding-top: 0.5rem; padding-bottom: 1.5rem;">
           <div class="qr-badge">
-            <i class="ri-qr-code-line"></i>
-            <span data-i18n="quote.qr_badge">عرض خاص لمسح الكود | استشارة ومعاينة هندسية مجانية 100%</span>
+            <i class="ri-qr-code-line" aria-hidden="true"></i>
+            <span data-i18n="quote.qr_badge">Smartify QR Experience | Consultation &amp; Space Assessment</span>
           </div>
           <h1>
-            <span data-i18n="quote.title_main">صمّم نظام بيتك الذكي</span>
-            <span style="color: #4ade80;" data-i18n="quote.title_accent">في 60 ثانية</span>
+            <span data-i18n="quote.title_main">Design Your Smart System</span>
+            <span data-i18n="quote.title_accent">in Minutes</span>
           </h1>
           <p data-i18n="quote.hero_desc">
-            اختر مواصفات مكانك بلمسات بسيطة، شاهد ملخص نظامك الذكي المخصص فوراً،
-            واستلم تسعيراً ومقايسة مجانية عبر واتساب مباشرة من مهندسينا المختصين.
+            Choose your property details and preferred solutions below. Review your live summary and submit your project request directly to our team via WhatsApp.
           </p>
 
-          <!-- Micro Trust Strip -->
           <div class="trust-strip">
             <div class="trust-item">
-              <i class="ri-star-fill"></i>
-              <span data-i18n="quote.trust_rating">تقييم 4.9/5 من أكثر من 500 عميل</span>
+              <i class="ri-compasses-2-line" aria-hidden="true"></i>
+              <span data-i18n="quote.trust_assess">Space Assessment (scope &amp; coverage confirmed on booking)</span>
             </div>
             <div class="trust-item">
-              <i class="ri-flashlight-line"></i>
-              <span data-i18n="quote.trust_speed">تركيب وبرمجة في 48 ساعة</span>
+              <i class="ri-hammer-line" aria-hidden="true"></i>
+              <span data-i18n="quote.trust_retrofit">Retrofit options for occupied spaces without wall chasing</span>
             </div>
             <div class="trust-item">
-              <i class="ri-shield-check-line"></i>
-              <span data-i18n="quote.trust_warranty">ضمان شامل معتمد 5 سنوات</span>
+              <i class="ri-wifi-off-line" aria-hidden="true"></i>
+              <span data-i18n="quote.trust_local">Local manual &amp; Zigbee control works even without internet</span>
             </div>
             <div class="trust-item">
-              <i class="ri-hammer-line"></i>
-              <span data-i18n="quote.trust_nowall">تركيب لاسلكي بدون تكسير في الحوائط</span>
+              <i class="ri-shield-check-line" aria-hidden="true"></i>
+              <span data-i18n="quote.trust_warranty">Written hardware &amp; installation warranty per proposal</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Interactive System Configurator -->
       <section class="configurator-wrapper">
         <div class="configurator-card">
-          <form id="quote-interactive-form">
+          <!-- 5-Step Progress Indicator -->
+          <div class="config-progress" aria-label="Configurator progress">
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="progress-steps">
+              <button type="button" class="progress-step active" data-step="1" aria-current="step">
+                <span class="progress-dot">1</span>
+                <span class="progress-label" data-i18n="quote.progress_1">Property</span>
+              </button>
+              <button type="button" class="progress-step" data-step="2">
+                <span class="progress-dot">2</span>
+                <span class="progress-label" data-i18n="quote.progress_2">Stage &amp; Area</span>
+              </button>
+              <button type="button" class="progress-step" data-step="3">
+                <span class="progress-dot">3</span>
+                <span class="progress-label" data-i18n="quote.progress_3">Solutions</span>
+              </button>
+              <button type="button" class="progress-step" data-step="4">
+                <span class="progress-dot">4</span>
+                <span class="progress-label" data-i18n="quote.progress_4">Package</span>
+              </button>
+              <button type="button" class="progress-step" data-step="5">
+                <span class="progress-dot">5</span>
+                <span class="progress-label" data-i18n="quote.progress_5">Contact</span>
+              </button>
+            </div>
+          </div>
+
+          <form id="quote-interactive-form" novalidate>
             <!-- Step 1: Property Type -->
-            <div class="config-step">
+            <div class="config-step" id="config-step-1">
               <div class="step-header">
                 <span class="step-num">1</span>
                 <div>
-                  <h3 data-i18n="quote.step1_title">نوع المكان أو العقار</h3>
-                  <p data-i18n="quote.step1_desc">حدد نوع العقار لتخصيص أفضل وحدات ذكية تناسبه</p>
+                  <h3 data-i18n="quote.step1_title">Property Type</h3>
+                  <p data-i18n="quote.step1_desc">Select the type of space so we can align the right system architecture.</p>
                 </div>
               </div>
-              <div class="choices-grid" id="property-type-group">
-                <div class="choice-card selected" data-value="شقة سكنية" data-value-en="Residential Apartment">
-                  <i class="ri-home-4-line"></i>
-                  <span data-i18n="quote.prop_apt">شقة سكنية</span>
-                  <small data-i18n="quote.prop_apt_sub">غرف وصالة ومطبخ</small>
+              <fieldset class="choice-fieldset">
+                <legend class="sr-only" data-i18n="quote.step1_title">Property Type</legend>
+                <div class="choices-grid" id="property-type-group">
+                  <label class="choice-card selected" data-value="شقة سكنية" data-value-en="Residential Apartment">
+                    <input type="radio" name="property_type" value="apartment" class="sr-only" checked />
+                    <i class="ri-home-4-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.prop_apt">Residential Apartment</span>
+                    <small data-i18n="quote.prop_apt_sub">Bedrooms, living hall &amp; kitchen</small>
+                  </label>
+                  <label class="choice-card" data-value="فيلا / دوبلكس" data-value-en="Villa / Duplex">
+                    <input type="radio" name="property_type" value="villa" class="sr-only" />
+                    <i class="ri-building-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.prop_villa">Villa / Duplex</span>
+                    <small data-i18n="quote.prop_villa_sub">Multiple floors &amp; outdoor zones</small>
+                  </label>
+                  <label class="choice-card" data-value="مكتب / شركة" data-value-en="Office / Company">
+                    <input type="radio" name="property_type" value="office" class="sr-only" />
+                    <i class="ri-briefcase-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.prop_office">Office / Company</span>
+                    <small data-i18n="quote.prop_office_sub">Meeting rooms &amp; workspaces</small>
+                  </label>
+                  <label class="choice-card" data-value="مشروع تجاري / فندق" data-value-en="Commercial / Hotel">
+                    <input type="radio" name="property_type" value="hotel" class="sr-only" />
+                    <i class="ri-hotel-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.prop_hotel">Commercial / Hotel</span>
+                    <small data-i18n="quote.prop_hotel_sub">Hospitality RCU &amp; energy control</small>
+                  </label>
                 </div>
-                <div class="choice-card" data-value="فيلا / دوبلكس" data-value-en="Villa / Duplex">
-                  <i class="ri-building-line"></i>
-                  <span data-i18n="quote.prop_villa">فيلا / دوبلكس</span>
-                  <small data-i18n="quote.prop_villa_sub">أدوار متعددة وحديقة</small>
-                </div>
-                <div class="choice-card" data-value="مكتب / شركة" data-value-en="Office / Company">
-                  <i class="ri-briefcase-line"></i>
-                  <span data-i18n="quote.prop_office">مكتب / شركة</span>
-                  <small data-i18n="quote.prop_office_sub">غرف اجتماعات ومكاتب</small>
-                </div>
-                <div class="choice-card" data-value="مشروع تجاري / فندق" data-value-en="Commercial / Hotel">
-                  <i class="ri-hotel-line"></i>
-                  <span data-i18n="quote.prop_hotel">مشروع تجاري / فندق</span>
-                  <small data-i18n="quote.prop_hotel_sub">نظام RCU وإدارة طاقة</small>
-                </div>
-              </div>
+              </fieldset>
             </div>
 
-            <!-- Step 2: Property State & Area -->
-            <div class="config-step">
+            <!-- Step 2: Property Stage & Area -->
+            <div class="config-step" id="config-step-2">
               <div class="step-header">
                 <span class="step-num">2</span>
                 <div>
-                  <h3 data-i18n="quote.step2_title">حالة المكان والمساحة التقريبية</h3>
-                  <p data-i18n="quote.step2_desc">هل المكان مسكون حالياً أم في مرحلة التشطيب؟</p>
-                </div>
-              </div>
-              
-              <div class="choices-grid" id="property-state-group" style="margin-bottom: 1.25rem;">
-                <div class="choice-card selected" data-value="ساكن حالياً (بدون تكسير نهائياً)" data-value-en="Currently Occupied (No Wall Chasing)">
-                  <i class="ri-key-line"></i>
-                  <span data-i18n="quote.state_lived">ساكن حالياً</span>
-                  <small data-i18n="quote.state_lived_sub">تركيب لاسلكي سريع على نفس المفاتيح</small>
-                </div>
-                <div class="choice-card" data-value="تحت التشطيب / تأسيس جديد" data-value-en="Under Construction (New Setup)">
-                  <i class="ri-tools-line"></i>
-                  <span data-i18n="quote.state_finish">تحت التشطيب</span>
-                  <small data-i18n="quote.state_finish_sub">تأسيس هندسي كامل ومخططات</small>
+                  <h3 data-i18n="quote.step2_title">Property Stage &amp; Approximate Area</h3>
+                  <p data-i18n="quote.step2_desc">Tell us whether the space is occupied or under finishing, and select approximate area.</p>
                 </div>
               </div>
 
-              <div class="form-group">
-                <label style="font-weight: 700; margin-bottom: 0.5rem; display: block;" data-i18n="quote.area_label">المساحة التقريبية (متر مربع):</label>
-                <div class="choices-grid" id="area-group" style="margin-bottom: 1.5rem;">
-                  <div class="choice-card" data-value="أقل من 150 م²" data-value-en="Under 150 sqm">
-                    <i class="ri-shape-line"></i>
-                    <span data-i18n="quote.area_under150">أقل من 150 م²</span>
-                  </div>
-                  <div class="choice-card selected" data-value="150 - 300 م²" data-value-en="150 - 300 sqm">
-                    <i class="ri-aspect-ratio-line"></i>
-                    <span data-i18n="quote.area_150_300">150 - 300 م²</span>
-                  </div>
-                  <div class="choice-card" data-value="300 - 600 م²" data-value-en="300 - 600 sqm">
-                    <i class="ri-fullscreen-line"></i>
-                    <span data-i18n="quote.area_300_600">300 - 600 م²</span>
-                  </div>
-                  <div class="choice-card" data-value="أكثر من 600 م²" data-value-en="Over 600 sqm">
-                    <i class="ri-community-line"></i>
-                    <span data-i18n="quote.area_above600">أكثر من 600 م²</span>
-                  </div>
+              <fieldset class="choice-fieldset">
+                <legend class="sr-only" data-i18n="quote.step2_title">Property Stage</legend>
+                <div class="choices-grid" id="property-state-group" style="margin-bottom: 1.35rem;">
+                  <label class="choice-card selected" data-value="ساكن حالياً (تركيب لاسلكي)" data-value-en="Currently Occupied (Wireless Retrofit)">
+                    <input type="radio" name="property_stage" value="occupied" class="sr-only" checked />
+                    <i class="ri-key-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.state_lived">Currently Occupied</span>
+                    <small data-i18n="quote.state_lived_sub">Wireless retrofit on existing switch boxes</small>
+                  </label>
+                  <label class="choice-card" data-value="تحت التشطيب / تأسيس جديد" data-value-en="Under Finishing (New Build)">
+                    <input type="radio" name="property_stage" value="finishing" class="sr-only" />
+                    <i class="ri-tools-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.state_finish">Under Finishing</span>
+                    <small data-i18n="quote.state_finish_sub">Coordinated pre-wiring &amp; engineering plans</small>
+                  </label>
                 </div>
-              </div>
+              </fieldset>
+
+              <fieldset class="choice-fieldset">
+                <legend style="font-weight: 600; font-size: 0.94rem; margin-bottom: 0.65rem; color: var(--ink);" data-i18n="quote.area_label">Approximate Area (m²):</legend>
+                <div class="choices-grid" id="area-group">
+                  <label class="choice-card" data-value="أقل من 150 م²" data-value-en="Under 150 m²">
+                    <input type="radio" name="property_area" value="under-150" class="sr-only" />
+                    <i class="ri-shape-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.area_under150">Under 150 m²</span>
+                  </label>
+                  <label class="choice-card selected" data-value="150 – 300 م²" data-value-en="150 – 300 m²">
+                    <input type="radio" name="property_area" value="150-300" class="sr-only" checked />
+                    <i class="ri-aspect-ratio-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.area_150_300">150 – 300 m²</span>
+                  </label>
+                  <label class="choice-card" data-value="300 – 600 م²" data-value-en="300 – 600 m²">
+                    <input type="radio" name="property_area" value="300-600" class="sr-only" />
+                    <i class="ri-fullscreen-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.area_300_600">300 – 600 m²</span>
+                  </label>
+                  <label class="choice-card" data-value="أكثر من 600 م²" data-value-en="Over 600 m²">
+                    <input type="radio" name="property_area" value="over-600" class="sr-only" />
+                    <i class="ri-community-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.area_above600">Over 600 m²</span>
+                  </label>
+                </div>
+              </fieldset>
             </div>
 
-            <!-- Step 3: Desired Systems (Multi-select) -->
-            <div class="config-step">
+            <!-- Step 3: Desired Solutions (Multi-Select Checkboxes) -->
+            <div class="config-step" id="config-step-3">
               <div class="step-header">
                 <span class="step-num">3</span>
                 <div>
-                  <h3 data-i18n="quote.step3_title">الأنظمة الذكية المرغوبة</h3>
-                  <p data-i18n="quote.step3_desc">اختر الأنظمة التي تود التحكم بها في مكانك (يمكنك اختيار أكثر من نظام)</p>
+                  <h3 data-i18n="quote.step3_title">Desired Smart Solutions</h3>
+                  <p data-i18n="quote.step3_desc">Select one or more solutions to include in your project request.</p>
                 </div>
               </div>
-              <div class="systems-grid" id="systems-group">
-                <div class="system-card selected" data-system="إضاءة ذكية وسيناريوهات" data-system-en="Smart Lighting & Scenes">
-                  <div class="system-icon"><i class="ri-lightbulb-line"></i></div>
-                  <div class="system-info">
-                    <h4 data-i18n="quote.sys_light_title">الإضاءة الذكية والسيناريوهات</h4>
-                    <p data-i18n="quote.sys_light_desc">تحكم بالهاتف والصوت، ألوان مخصصة وسيناريوهات سينما ونوم</p>
-                  </div>
-                </div>
+              <fieldset class="choice-fieldset">
+                <legend class="sr-only" data-i18n="quote.step3_title">Desired Smart Solutions</legend>
+                <div class="systems-grid" id="systems-group">
+                  <label class="system-card selected" data-system="إضاءة ذكية وسيناريوهات" data-system-en="Smart Lighting & Scenes">
+                    <input type="checkbox" name="solutions" value="lighting" class="sr-only" checked />
+                    <div class="system-icon"><i class="ri-lightbulb-line" aria-hidden="true"></i></div>
+                    <div class="system-info">
+                      <h4 data-i18n="quote.sys_light_title">Smart Lighting &amp; Scenes</h4>
+                      <p data-i18n="quote.sys_light_desc">App, switch, and voice control with dimming and routine scenes.</p>
+                    </div>
+                  </label>
 
-                <div class="system-card selected" data-system="تحكم ذكي بالتكييف والحرارة" data-system-en="Smart Climate & AC Control">
-                  <div class="system-icon"><i class="ri-temp-cold-line"></i></div>
-                  <div class="system-info">
-                    <h4 data-i18n="quote.sys_ac_title">التحكم الذكي بالتكييف</h4>
-                    <p data-i18n="quote.sys_ac_desc">تشغيل التكييف قبل الوصول، وجداول توفير استهلاك الكهرباء</p>
-                  </div>
-                </div>
+                  <label class="system-card selected" data-system="تحكم ذكي بالتكييف والحرارة" data-system-en="Smart Climate & AC Control">
+                    <input type="checkbox" name="solutions" value="climate" class="sr-only" checked />
+                    <div class="system-icon"><i class="ri-temp-cold-line" aria-hidden="true"></i></div>
+                    <div class="system-info">
+                      <h4 data-i18n="quote.sys_ac_title">Smart Climate &amp; AC Control</h4>
+                      <p data-i18n="quote.sys_ac_desc">Pre-cooling schedules and considered energy management.</p>
+                    </div>
+                  </label>
 
-                <div class="system-card selected" data-system="أقفال إلكترونية وكاميرات أمان" data-system-en="Smart Locks & Security">
-                  <div class="system-icon"><i class="ri-shield-keyhole-line"></i></div>
-                  <div class="system-info">
-                    <h4 data-i18n="quote.sys_sec_title">أقفال إلكترونية وأمان</h4>
-                    <p data-i18n="quote.sys_sec_desc">فتح بالبصمة، الكارت، والرقم السري مع كاميرات مراقبة ذكية</p>
-                  </div>
-                </div>
+                  <label class="system-card selected" data-system="أقفال إلكترونية وكاميرات أمان" data-system-en="Smart Locks & Security">
+                    <input type="checkbox" name="solutions" value="security" class="sr-only" checked />
+                    <div class="system-icon"><i class="ri-shield-keyhole-line" aria-hidden="true"></i></div>
+                    <div class="system-info">
+                      <h4 data-i18n="quote.sys_sec_title">Smart Locks &amp; Security</h4>
+                      <p data-i18n="quote.sys_sec_desc">Fingerprint, card, and PIN access paired with smart cameras.</p>
+                    </div>
+                  </label>
 
-                <div class="system-card" data-system="ستائر كهربائية أوتوماتيكية" data-system-en="Motorized Electric Curtains">
-                  <div class="system-icon"><i class="ri-equalizer-line"></i></div>
-                  <div class="system-info">
-                    <h4 data-i18n="quote.sys_curtain_title">ستائر كهربائية أوتوماتيكية</h4>
-                    <p data-i18n="quote.sys_curtain_desc">فتح وإغلاق بمواعيد الشروق والغروب أو بالأوامر الصوتية</p>
-                  </div>
-                </div>
+                  <label class="system-card" data-system="ستائر كهربائية أوتوماتيكية" data-system-en="Motorized Curtains">
+                    <input type="checkbox" name="solutions" value="curtains" class="sr-only" />
+                    <div class="system-icon"><i class="ri-equalizer-line" aria-hidden="true"></i></div>
+                    <div class="system-info">
+                      <h4 data-i18n="quote.sys_curtain_title">Motorized Curtains</h4>
+                      <p data-i18n="quote.sys_curtain_desc">Scheduled open/close routines and effortless manual control.</p>
+                    </div>
+                  </label>
 
-                <div class="system-card" data-system="نظام صوتي وسينما منزلية" data-system-en="Multi-room Audio & Cinema">
-                  <div class="system-icon"><i class="ri-speaker-3-line"></i></div>
-                  <div class="system-info">
-                    <h4 data-i18n="quote.sys_sound_title">نظام صوتي وسينما Multi-room</h4>
-                    <p data-i18n="quote.sys_sound_desc">سماعات سقفية مدمجة وتشغيل الموسيقى في كل غرفة بسهولة</p>
-                  </div>
-                </div>
+                  <label class="system-card" data-system="نظام صوتي متعدد الغرف وسينما" data-system-en="Multi-Room Audio & Cinema">
+                    <input type="checkbox" name="solutions" value="audio" class="sr-only" />
+                    <div class="system-icon"><i class="ri-speaker-3-line" aria-hidden="true"></i></div>
+                    <div class="system-info">
+                      <h4 data-i18n="quote.sys_sound_title">Multi-Room Audio &amp; Cinema</h4>
+                      <p data-i18n="quote.sys_sound_desc">Discreet ceiling speakers with unified zone control.</p>
+                    </div>
+                  </label>
 
-                <div class="system-card" data-system="حساسات أمان وترشيد طاقة" data-system-en="Safety & Energy Sensors">
-                  <div class="system-icon"><i class="ri-sensor-line"></i></div>
-                  <div class="system-info">
-                    <h4 data-i18n="quote.sys_sensor_title">حساسات حركة وأمان وترشيد</h4>
-                    <p data-i18n="quote.sys_sensor_desc">حساسات تسريب مياه وغاز وحركة لإطفاء الأجهزة عند الخروج</p>
-                  </div>
+                  <label class="system-card" data-system="حساسات أمان وترشيد طاقة" data-system-en="Safety & Energy Sensors">
+                    <input type="checkbox" name="solutions" value="sensors" class="sr-only" />
+                    <div class="system-icon"><i class="ri-sensor-line" aria-hidden="true"></i></div>
+                    <div class="system-info">
+                      <h4 data-i18n="quote.sys_sensor_title">Safety &amp; Energy Sensors</h4>
+                      <p data-i18n="quote.sys_sensor_desc">Water leak, smoke, and occupancy alerts tied to automations.</p>
+                    </div>
+                  </label>
                 </div>
-              </div>
+                <div class="field-error" id="systems-error" role="alert"></div>
+              </fieldset>
             </div>
 
-            <!-- Step 4: Budget Tier -->
-            <div class="config-step">
+            <!-- Step 4: Estimated Package Level -->
+            <div class="config-step" id="config-step-4">
               <div class="step-header">
                 <span class="step-num">4</span>
                 <div>
-                  <h3 data-i18n="quote.step4_title">مستوى الباقة التقديرية</h3>
-                  <p data-i18n="quote.step4_desc">اختر المستوى المناسب لميزانيتك وتطلعاتك</p>
+                  <h3 data-i18n="quote.step4_title">Estimated Package Level</h3>
+                  <p data-i18n="quote.step4_desc">Choose the planning tier closest to your project goals.</p>
                 </div>
               </div>
-              <div class="choices-grid" id="budget-group">
-                <div class="choice-card" data-value="باقة Smart Starter (اقتصادية)" data-value-en="Smart Starter (Economy)">
-                  <i class="ri-plant-line"></i>
-                  <span data-i18n="quote.tier_starter">Smart Starter</span>
-                  <small data-i18n="quote.tier_starter_sub">بداية ذكية مرنة وموفرة</small>
+              <fieldset class="choice-fieldset">
+                <legend class="sr-only" data-i18n="quote.step4_title">Estimated Package Level</legend>
+                <div class="choices-grid" id="budget-group">
+                  <label class="choice-card" data-value="Smart Starter" data-value-en="Smart Starter">
+                    <input type="radio" name="package_tier" value="starter" class="sr-only" />
+                    <i class="ri-plant-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.tier_starter">Smart Starter</span>
+                    <small data-i18n="quote.tier_starter_sub">Focused entry scope for key zones</small>
+                  </label>
+                  <label class="choice-card selected" data-value="Smart Comfort" data-value-en="Smart Comfort">
+                    <input type="radio" name="package_tier" value="comfort" class="sr-only" checked />
+                    <i class="ri-vip-crown-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.tier_comfort">Smart Comfort</span>
+                    <small data-i18n="quote.tier_comfort_sub">Balanced integration across core systems</small>
+                  </label>
+                  <label class="choice-card" data-value="Smart Luxury" data-value-en="Smart Luxury">
+                    <input type="radio" name="package_tier" value="luxury" class="sr-only" />
+                    <i class="ri-vip-diamond-line" aria-hidden="true"></i>
+                    <span data-i18n="quote.tier_luxury">Smart Luxury</span>
+                    <small data-i18n="quote.tier_luxury_sub">Whole-property automation &amp; audio</small>
+                  </label>
                 </div>
-                <div class="choice-card selected" data-value="باقة Smart Comfort (الأكثر طلباً)" data-value-en="Smart Comfort (Most Popular)">
-                  <i class="ri-vip-crown-line"></i>
-                  <span data-i18n="quote.tier_comfort">Smart Comfort</span>
-                  <small data-i18n="quote.tier_comfort_sub">الأكثر توازناً وطلباً للفلل والشقق</small>
-                </div>
-                <div class="choice-card" data-value="باقة Smart Luxury (فاخرة شاملة)" data-value-en="Smart Luxury (Premium Comprehensive)">
-                  <i class="ri-vip-diamond-line"></i>
-                  <span data-i18n="quote.tier_luxury">Smart Luxury</span>
-                  <small data-i18n="quote.tier_luxury_sub">أقصى درجات الرفاهية والأتمتة الشاملة</small>
-                </div>
-              </div>
+              </fieldset>
             </div>
 
-            <!-- Live Quote Summary Panel -->
-            <div class="quote-summary-panel" id="summary-panel">
+            <!-- Live Project Summary Panel -->
+            <div class="quote-summary-panel" id="summary-panel" aria-live="polite">
               <div class="summary-header">
                 <h4>
-                  <i class="ri-file-list-3-line"></i>
-                  <span data-i18n="quote.summary_heading">ملخص نظامك المخصص في Smartify</span>
+                  <i class="ri-file-list-3-line" aria-hidden="true"></i>
+                  <span data-i18n="quote.summary_heading">Your Live Project Summary</span>
                 </h4>
-                <span style="background: #25D366; color: #fff; padding: 0.2rem 0.75rem; border-radius: 999px; font-size: 0.82rem; font-weight: 700;" data-i18n="quote.summary_badge">
-                  عرض مسح الكود مجاني 100%
-                </span>
+                <span class="summary-badge" data-i18n="quote.summary_badge">Updates Automatically</span>
               </div>
 
               <div class="summary-details">
                 <div class="summary-item">
-                  <strong data-i18n="quote.summary_lbl_prop">نوع العقار والحالة:</strong>
-                  <span id="summary-property">شقة سكنية (ساكن حالياً)</span>
+                  <strong data-i18n="quote.summary_lbl_prop">Property &amp; Stage:</strong>
+                  <span id="summary-property">Residential Apartment — Currently Occupied</span>
                 </div>
                 <div class="summary-item">
-                  <strong data-i18n="quote.summary_lbl_area">المساحة:</strong>
-                  <span id="summary-area">150 - 300 م²</span>
+                  <strong data-i18n="quote.summary_lbl_area">Area:</strong>
+                  <span id="summary-area">150 – 300 m²</span>
                 </div>
                 <div class="summary-item">
-                  <strong data-i18n="quote.summary_lbl_sys">الأنظمة المختارة:</strong>
-                  <span id="summary-systems-count">3 أنظمة ذكية</span>
+                  <strong data-i18n="quote.summary_lbl_sys">Selected Solutions:</strong>
+                  <span id="summary-systems-count">3 solutions</span>
                 </div>
                 <div class="summary-item">
-                  <strong data-i18n="quote.summary_lbl_tier">مستوى الباقة:</strong>
-                  <span id="summary-budget">Smart Comfort (الأكثر طلباً)</span>
+                  <strong data-i18n="quote.summary_lbl_tier">Package Tier:</strong>
+                  <span id="summary-budget">Smart Comfort</span>
                 </div>
               </div>
 
+              <div class="summary-systems-tags" id="summary-systems-tags"></div>
+
               <div class="included-perks">
-                <span><i class="ri-check-double-line"></i> <span data-i18n="quote.perk_consult">استشارة ومعاينة مجانية 100%</span></span>
-                <span><i class="ri-shield-check-line"></i> <span data-i18n="quote.perk_warranty">ضمان 5 سنوات معتمد</span></span>
-                <span><i class="ri-customer-service-2-line"></i> <span data-i18n="quote.perk_support">دعم فني وصيانة سريعة</span></span>
-                <span><i class="ri-mic-line"></i> <span data-i18n="quote.perk_arabic">دعم صوتي باللغة العربية والإنجليزية</span></span>
+                <span><i class="ri-check-double-line" aria-hidden="true"></i> <span data-i18n="quote.perk_consult">Consultation &amp; scope review</span></span>
+                <span><i class="ri-shield-check-line" aria-hidden="true"></i> <span data-i18n="quote.perk_warranty">Warranty terms per hardware tier</span></span>
+                <span><i class="ri-toggle-line" aria-hidden="true"></i> <span data-i18n="quote.perk_local">Offline manual switch operation</span></span>
+                <span><i class="ri-mic-line" aria-hidden="true"></i> <span data-i18n="quote.perk_arabic">Arabic &amp; English voice ecosystem support</span></span>
               </div>
             </div>
 
-            <!-- Step 5: Contact Details & Direct WhatsApp Action -->
-            <div class="config-step">
+            <!-- Step 5: Contact Details -->
+            <div class="config-step" id="config-step-5">
               <div class="step-header">
                 <span class="step-num">5</span>
                 <div>
-                  <h3 data-i18n="quote.step5_title">بيانات التواصل لتأكيد العرض</h3>
-                  <p data-i18n="quote.step5_desc">اكتب اسمك ورقم الواتساب وسنقوم بإرسال المقايسة الفورية مباشرة</p>
+                  <h3 data-i18n="quote.step5_title">Contact Details</h3>
+                  <p data-i18n="quote.step5_desc">Enter your name and a valid phone/WhatsApp number to submit your project request.</p>
                 </div>
               </div>
 
               <div class="form-grid">
                 <div class="form-group">
-                  <label for="client-name" data-i18n="quote.lbl_name">الاسم بالكامل *</label>
+                  <label for="client-name" data-i18n="quote.lbl_name">Full Name *</label>
                   <input
                     type="text"
                     class="form-control"
                     id="client-name"
+                    name="customer_name"
                     required
-                    placeholder="الاسم بالكامل"
+                    autocomplete="name"
+                    placeholder="Your full name"
                     data-i18n-placeholder="quote.ph_name"
+                    aria-describedby="client-name-error"
                   />
+                  <div class="field-error" id="client-name-error" role="alert"></div>
                 </div>
 
                 <div class="form-group">
-                  <label for="client-phone" data-i18n="quote.lbl_phone">رقم الهاتف / الواتساب *</label>
+                  <label for="client-phone" data-i18n="quote.lbl_phone">Phone / WhatsApp Number *</label>
                   <input
                     type="tel"
                     class="form-control"
                     id="client-phone"
+                    name="customer_phone"
                     required
-                    placeholder="01xxxxxxxxx"
+                    inputmode="tel"
+                    autocomplete="tel"
+                    placeholder="e.g. 010 5552 3481 or +20 10 5552 3481"
                     data-i18n-placeholder="quote.ph_phone"
+                    aria-describedby="client-phone-hint client-phone-error"
                   />
+                  <small class="field-hint" id="client-phone-hint" data-i18n="quote.hint_phone">Egyptian mobile (010 / 011 / 012 / 015) or international number with +country code.</small>
+                  <div class="field-error" id="client-phone-error" role="alert"></div>
                 </div>
 
                 <div class="form-group full-width">
-                  <label for="client-notes" data-i18n="quote.lbl_notes">ملاحظات أو طلبات خاصة (اختياري)</label>
+                  <label for="client-notes" data-i18n="quote.lbl_notes">Project Notes or Special Requests (Optional)</label>
                   <textarea
                     class="form-control"
                     id="client-notes"
+                    name="customer_notes"
                     rows="3"
-                    placeholder="اكتب أي ملاحظات أو تفاصيل إضافية هنا..."
+                    placeholder="Share finishing timeline, room count, or specific goals..."
                     data-i18n-placeholder="quote.ph_notes"
                   ></textarea>
                 </div>
               </div>
 
-              <!-- Big WhatsApp Submit CTA -->
-              <div style="text-align: center; margin-top: 2rem;">
+              <div style="text-align: center; margin-top: 1.75rem;">
                 <button type="submit" class="quote-submit-btn">
-                  <i class="ri-whatsapp-line" style="font-size: 1.5rem;"></i>
-                  <span data-i18n="quote.btn_submit">إرسال تفاصيل نظامي لمهندس Smartify عبر واتساب</span>
+                  <i class="ri-whatsapp-line" style="font-size: 1.35rem;" aria-hidden="true"></i>
+                  <span data-i18n="quote.btn_submit">Submit Project Request via WhatsApp</span>
                 </button>
                 <br />
-                <a
-                  href="https://wa.me/201275795478"
-                  target="_blank"
-                  class="direct-quick-chat"
-                >
-                  <i class="ri-chat-3-line"></i>
-                  <span data-i18n="quote.btn_quick_chat">أو تحدث فوراً مع مهندس الاستشارات (محادثة سريعة مباشرة)</span>
+                <a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" class="direct-quick-chat">
+                  <i class="ri-chat-3-line" aria-hidden="true"></i>
+                  <span data-i18n="quote.btn_quick_chat">Or chat directly with the Smartify team</span>
                 </a>
               </div>
             </div>
@@ -361,391 +419,217 @@
         </div>
       </section>
 
-      <!-- 3-Step Process (Why Action Works) -->
-      <section class="container" style="padding-top: 0; padding-bottom: 3rem;">
-        <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;" data-i18n="quote.process_title">كيف نبدأ العمل معك؟</h2>
-        <p class="section-subtitle" data-i18n="quote.process_sub">رحلة سريعة وسلسة من التصميم وحتى التشغيل الكامل</p>
-        
+      <!-- Process -->
+      <section class="container" style="padding-top: 0; padding-bottom: 3.5rem;">
+        <h2 style="font-size: 1.9rem; margin-bottom: 0.5rem;" data-i18n="quote.process_title">How we work with you</h2>
+        <p class="section-subtitle" data-i18n="quote.process_sub">A clear engineering path from initial request to handover.</p>
+
         <div class="workflow-steps">
           <div class="step-card">
             <div class="step-badge">1</div>
-            <h3 data-i18n="quote.proc1_title">1. صمم نظامك واستلم العرض</h3>
-            <p data-i18n="quote.proc1_desc">تختار احتياجاتك وتتلقى مقايسة تقنية شفافة تتناسب تماماً مع ميزانيتك.</p>
+            <h3 data-i18n="quote.proc1_title">1. Submit Your Scope</h3>
+            <p data-i18n="quote.proc1_desc">Share your space type, stage, and desired systems to open your request.</p>
           </div>
           <div class="step-card">
             <div class="step-badge">2</div>
-            <h3 data-i18n="quote.proc2_title">2. معاينة هندسية مجانية</h3>
-            <p data-i18n="quote.proc2_desc">يزورك مهندس مختص لمطابقة المكان على الطبيعة وتقديم المشورة الفنية الدقيقة.</p>
+            <h3 data-i18n="quote.proc2_title">2. Space Assessment &amp; Proposal</h3>
+            <p data-i18n="quote.proc2_desc">Our engineer reviews your layout and prepares a transparent technical proposal with warranty and timeline terms.</p>
           </div>
           <div class="step-card">
             <div class="step-badge">3</div>
-            <h3 data-i18n="quote.proc3_title">3. تركيب وتشغيل في 48 ساعة</h3>
-            <p data-i18n="quote.proc3_desc">فريقنا يركّب ويبرمج المنظومة بدون تكسير ويدربك على التطبيق والتحكم الصوتي.</p>
+            <h3 data-i18n="quote.proc3_title">3. Planned Installation &amp; Handover</h3>
+            <p data-i18n="quote.proc3_desc">We install according to the approved schedule, configure routines, and walk you through daily use.</p>
           </div>
         </div>
       </section>
 
-      <!-- Customer Testimonials -->
-      <section style="background: #ffffff; padding: 4rem 0; border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
+      <!-- Real Integration Scenarios (replaces unverified testimonials) -->
+      <section style="background: #FFFFFF; padding: 4.25rem 0; border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
         <div class="container" style="padding-top: 0; padding-bottom: 0;">
-          <h2 data-i18n="quote.testim_title">تجارب عملاء حقيقيين وثقوا بنا</h2>
-          <p class="section-subtitle" data-i18n="quote.testim_sub">شاهد ما يقوله عملاؤنا عن سهولة وسرعة التحول إلى الحياة الذكية مع Smartify</p>
+          <h2 data-i18n="quote.scenarios_title">Real Integration Scenarios</h2>
+          <p class="section-subtitle" data-i18n="quote.scenarios_sub">
+            Practical examples of how Smartify coordinates technology around everyday spaces. Real project photography is published with client permission.
+          </p>
 
-          <div class="testimonial-grid">
-            <div class="testimonial-card">
-              <p data-i18n="quote.testim1_txt">
-                "أفضل قرار أخذته في تشطيب الفيلا! التركيب كان منظم جداً وبدون أي تكسير، والتحكم في التكييف والإضاءة من التليفون أو بصوتي موفر عليا وقت ومجهود كبير."
-              </p>
-              <div class="client-meta">
-                <div class="client-avatar">م.هـ</div>
-                <div>
-                  <div class="client-name" data-i18n="quote.testim1_name">م. هشام الشريف</div>
-                  <div class="client-loc" data-i18n="quote.testim1_loc">فيلا بالتجمع الخامس (650 م²)</div>
-                </div>
+          <div class="scenario-grid">
+            <article class="scenario-card">
+              <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+                alt="Modern residential villa living room with warm architectural lighting"
+                class="scenario-card-img"
+                loading="lazy"
+              />
+              <div class="scenario-card-body">
+                <h4 data-i18n="quote.scen1_title">Residential Villa Integration</h4>
+                <p data-i18n="quote.scen1_desc">Coordinated lighting scenes, climate scheduling, main-entry access, and outdoor controls managed from one interface.</p>
               </div>
-            </div>
+            </article>
 
-            <div class="testimonial-card">
-              <p data-i18n="quote.testim2_txt">
-                "كنت خايفة من فكرة السمارت هوم وتمديد الأسلاك في شقتي المسكونة، لكن فريق Smartify ركبوا المفاتيح اللاسلكية في 24 ساعة بدون أي فوضى. الضمان والدعم الفني ممتاز."
-              </p>
-              <div class="client-meta">
-                <div class="client-avatar">س.ع</div>
-                <div>
-                  <div class="client-name" data-i18n="quote.testim2_name">أ. سارة عبد الرحمن</div>
-                  <div class="client-loc" data-i18n="quote.testim2_loc">شقة بمدينة الشيخ زايد (220 م²)</div>
-                </div>
+            <article class="scenario-card">
+              <img
+                src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=800&q=80"
+                alt="Finished apartment interior with calm natural daylight"
+                class="scenario-card-img"
+                loading="lazy"
+              />
+              <div class="scenario-card-body">
+                <h4 data-i18n="quote.scen2_title">Occupied Apartment Retrofit</h4>
+                <p data-i18n="quote.scen2_desc">Wireless switches and sensors added directly to existing wall boxes to keep finishes and decor intact.</p>
               </div>
-            </div>
+            </article>
 
-            <div class="testimonial-card">
-              <p data-i18n="quote.testim3_txt">
-                "ركبنا أقفال البصمة وإدارة طاقة التكييف وغرف الاجتماعات في الشركة، وفرنا حوالي 30% من استهلاك الكهرباء، وسهولة فتح الأبواب والتحكم رائعة جداً."
-              </p>
-              <div class="client-meta">
-                <div class="client-avatar">د.ع</div>
-                <div>
-                  <div class="client-name" data-i18n="quote.testim3_name">د. عمرو فهمي</div>
-                  <div class="client-loc" data-i18n="quote.testim3_loc">مقر شركة بالمعادي</div>
-                </div>
+            <article class="scenario-card">
+              <img
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80"
+                alt="Minimalist connected office workspace and meeting room"
+                class="scenario-card-img"
+                loading="lazy"
+              />
+              <div class="scenario-card-body">
+                <h4 data-i18n="quote.scen3_title">Connected Office &amp; Hospitality</h4>
+                <p data-i18n="quote.scen3_desc">Meeting room scenes, controlled access, and scheduled after-hours shutdowns to support teams and operations.</p>
               </div>
-            </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- Supported Systems & Brands -->
-      <section class="container" style="text-align: center; padding: 3.5rem 1rem;">
-        <h3 style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 1.5rem;" data-i18n="quote.ecosystem_title">
-          متوافق مع أفضل الأنظمة والمنصات العالمية
+      <!-- Compatible Ecosystems -->
+      <section class="container" style="text-align: center; padding: 3.5rem 1.25rem;">
+        <h3 style="color: var(--text-muted); font-size: 1rem; font-weight: 600; margin-bottom: 1.5rem;" data-i18n="quote.ecosystem_title">
+          Compatible With Leading Global Ecosystems
         </h3>
-        <div style="display: flex; justify-content: center; align-items: center; gap: 2rem; flex-wrap: wrap; opacity: 0.85;">
-          <div style="font-weight: 700; font-size: 1.1rem; color: var(--primary);"><i class="ri-apple-line"></i> Apple HomeKit</div>
-          <div style="font-weight: 700; font-size: 1.1rem; color: var(--primary);"><i class="ri-google-line"></i> Google Assistant</div>
-          <div style="font-weight: 700; font-size: 1.1rem; color: var(--primary);"><i class="ri-amazon-line"></i> Amazon Alexa</div>
-          <div style="font-weight: 700; font-size: 1.1rem; color: var(--primary);"><i class="ri-wifi-line"></i> Zigbee 3.0</div>
-          <div style="font-weight: 700; font-size: 1.1rem; color: var(--primary);"><i class="ri-cpu-line"></i> Tuya Smart</div>
-          <div style="font-weight: 700; font-size: 1.1rem; color: var(--primary);"><i class="ri-flashlight-line"></i> Sonoff</div>
+        <div style="display: flex; justify-content: center; align-items: center; gap: 2rem; flex-wrap: wrap;">
+          <div style="font-weight: 700; font-size: 1rem; color: var(--ink);"><i class="ri-apple-line" aria-hidden="true"></i> Apple HomeKit</div>
+          <div style="font-weight: 700; font-size: 1rem; color: var(--ink);"><i class="ri-google-line" aria-hidden="true"></i> Google Assistant</div>
+          <div style="font-weight: 700; font-size: 1rem; color: var(--ink);"><i class="ri-amazon-line" aria-hidden="true"></i> Amazon Alexa</div>
+          <div style="font-weight: 700; font-size: 1rem; color: var(--ink);"><i class="ri-wifi-line" aria-hidden="true"></i> Zigbee 3.0</div>
+          <div style="font-weight: 700; font-size: 1rem; color: var(--ink);"><i class="ri-cpu-line" aria-hidden="true"></i> Tuya Smart</div>
+          <div style="font-weight: 700; font-size: 1rem; color: var(--ink);"><i class="ri-flashlight-line" aria-hidden="true"></i> Sonoff</div>
         </div>
       </section>
 
-      <!-- Instant FAQ on Landing Page -->
-      <section class="container" style="padding-top: 0; padding-bottom: 4rem;">
-        <h2 data-i18n="quote.faq_title">الأسئلة الأكثر شيوعاً</h2>
-        <p class="section-subtitle" data-i18n="quote.faq_sub">إجابات واضحة لأكثر الاستفسارات التي تهم كل من يفكر في السمارت هوم</p>
+      <!-- FAQ -->
+      <section class="container" style="padding-top: 0; padding-bottom: 4.5rem;">
+        <h2 data-i18n="quote.faq_title">Frequently Asked Questions</h2>
+        <p class="section-subtitle" data-i18n="quote.faq_sub">Clear, practical answers before you plan your project.</p>
 
-        <div class="faq-accordion" style="max-width: 850px; margin: 0 auto;">
+        <div class="faq-accordion">
           <div class="faq-item active">
-            <div class="faq-question">
-              <span data-i18n="quote.faq1_q">هل يحتاج تركيب النظام لتكسير أو تمديد أسلاك جديدة؟</span>
-              <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-            </div>
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span data-i18n="quote.faq1_q">Does installation require breaking walls or pulling new wires?</span>
+              <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+            </button>
             <div class="faq-answer">
-              <p data-i18n="quote.faq1_a">
-                نهائياً! إذا كان بيتك مسكوناً بالفعل، نستخدم المفاتيح والحساسات اللاسلكية الذكية (Zigbee / Wi-Fi) التي تركب فوراً على نفس العلب والمفاتيح القائمة دون أي مساس بالدهانات أو الديكور.
-              </p>
+              <p data-i18n="quote.faq1_a">For occupied spaces, wireless Zigbee or Wi-Fi modules can retrofit into compatible existing wall boxes without wall chasing. Compatibility is verified during the technical assessment.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <div class="faq-question">
-              <span data-i18n="quote.faq2_q">ماذا يحدث إذا انقطعت شبكة الإنترنت؟</span>
-              <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-            </div>
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="quote.faq2_q">What happens if the internet goes down?</span>
+              <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+            </button>
             <div class="faq-answer">
-              <p data-i18n="quote.faq2_a">
-                تظل جميع المفاتيح والحساسات تعمل بشكل يدوي ومحلي 100%، كما يستمر تشغيل السيناريوهات الداخلية عبر شبكة Zigbee المحلية حتى بدون اتصال خارجي بالإنترنت.
-              </p>
+              <p data-i18n="quote.faq2_a">Wall switches continue operating manually, and Zigbee-based local automations continue running inside the space even without external internet access.</p>
             </div>
           </div>
 
           <div class="faq-item">
-            <div class="faq-question">
-              <span data-i18n="quote.faq3_q">كم مدة الضمان وماذا تشمل المعاينة؟</span>
-              <i class="ri-arrow-down-s-line faq-toggle-icon"></i>
-            </div>
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="quote.faq3_q">What warranty and timeline apply to my project?</span>
+              <i class="ri-arrow-down-s-line faq-toggle-icon" aria-hidden="true"></i>
+            </button>
             <div class="faq-answer">
-              <p data-i18n="quote.faq3_a">
-                نقدم ضماناً شاملاً معتمداً يصل إلى 5 سنوات على الأجهزة مع دعم فني وصيانة سريعة. المعاينة مجانية بالكامل لزوار الكود، وتشمل فحص المكان، تحديد الاحتياجات، وتقديم مقايسة وتصميم هندسي مخصص.
-              </p>
+              <p data-i18n="quote.faq3_a">Warranty duration varies by hardware brand and package tier, and installation duration depends on property size and finishing stage. Both are stated clearly in your written proposal.</p>
             </div>
           </div>
         </div>
       </section>
+
+      <!-- Customer Confirmation Modal (Template 2) -->
+      <div class="confirmation-modal-backdrop" id="confirmation-modal" role="dialog" aria-modal="true" aria-labelledby="confirmation-modal-title" aria-hidden="true">
+        <div class="confirmation-card">
+          <button type="button" class="confirmation-close-btn" id="confirmation-close-x" aria-label="Close confirmation">&times;</button>
+          <h3 id="confirmation-modal-title" data-i18n="quote.confirm_title" style="margin-bottom: 0.4rem;">Project Request Ready</h3>
+          <p data-i18n="quote.confirm_sub" style="margin-bottom: 0.5rem; font-size: 0.94rem;">Your request details were prepared and opened in WhatsApp. Keep your reference number below.</p>
+          <div class="confirmation-message-box" id="confirmation-message-box"></div>
+          <div class="confirmation-actions">
+            <button type="button" class="btn btn-primary" id="confirmation-copy-btn">
+              <i class="ri-file-copy-line" aria-hidden="true"></i>
+              <span data-i18n="quote.confirm_copy">Copy Confirmation</span>
+            </button>
+            <button type="button" class="btn btn-secondary" id="confirmation-wa-btn">
+              <i class="ri-whatsapp-line" aria-hidden="true"></i>
+              <span data-i18n="quote.confirm_whatsapp">Open WhatsApp Again</span>
+            </button>
+            <button type="button" class="btn btn-outline" id="confirmation-close-btn" data-i18n="quote.confirm_close">Close</button>
+          </div>
+        </div>
+      </div>
     </main>
 
-    <!-- Mobile Sticky CTA Bottom Bar -->
     <div class="mobile-sticky-cta">
-      <a
-        href="https://wa.me/201275795478"
-        target="_blank"
-      >
-        <i class="ri-whatsapp-line" style="font-size: 1.3rem;"></i>
-        <span data-i18n="quote.mobile_sticky">احصل على معاينة واستشارة فورية عبر واتساب</span>
+      <a href="#config-step-5">
+        <i class="ri-whatsapp-line" style="font-size: 1.2rem;" aria-hidden="true"></i>
+        <span data-i18n="quote.mobile_sticky">Design Your System &amp; Request via WhatsApp</span>
       </a>
     </div>
 
-    <!-- Footer -->
     <footer>
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="logo-brand">
-            <div class="logo-icon">
-              <img src="images/icon.jpeg" alt="Smartify Icon" />
-            </div>
-            <span>SMARTIFY</span>
+            <img src="images/logo-lockup-white.svg" alt="Smartify — Smart Living, Simplified" />
           </div>
-          <p data-i18n="footer.desc">
-            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار في مصر.
-          </p>
+          <p data-i18n="footer.desc">Intelligent Solutions Integrator. We bring smart systems together so spaces feel easier to live in, work in, and manage.</p>
           <div class="social-links">
-            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
-            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-            <a href="https://wa.me/201275795478" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
-            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a>
+            <a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill" aria-hidden="true"></i></a>
           </div>
         </div>
 
         <div class="footer-links">
-          <h4 data-i18n="footer.quick_links">روابط سريعة</h4>
+          <h4 data-i18n="footer.quick_links">Quick Links</h4>
           <ul>
-            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-            <li><a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a></li>
-            <li><a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a></li>
-            <li><a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a></li>
-            <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Projects</a></li>
+            <li><a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a></li>
+            <li><a href="quote.html" data-i18n="nav.quote">Design Your System</a></li>
           </ul>
         </div>
 
         <div class="footer-links">
-          <h4 data-i18n="footer.services_head">خدماتنا الذكية</h4>
+          <h4 data-i18n="footer.services_head">Solution Territories</h4>
           <ul>
-            <li><a href="services.html" data-i18n="footer.smart_home">Smart Home - المنازل الذكية</a></li>
-            <li><a href="services.html" data-i18n="footer.smart_office">Smart Office - المكاتب الذكية</a></li>
-            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security - أقفال وكاميرات</a></li>
-            <li><a href="services.html" data-i18n="footer.smart_lighting">Smart Lighting - الإضاءة الذكية</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_home">Smart Living</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_office">Smart Business</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_lighting">Smart Energy &amp; Lighting</a></li>
           </ul>
         </div>
 
         <div class="footer-links">
-          <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
+          <h4 data-i18n="footer.contact_info">Contact</h4>
           <ul>
-            <li>
-              <a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-phone-line"></i> +20 127 579 5478
-              </a>
-            </li>
-            <li>
-              <a href="https://wa.me/201275795478" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; color: #25D366;">
-                <i class="ri-whatsapp-line"></i> <span data-i18n="footer.whatsapp_label">واتساب: 01275795478</span>
-              </a>
-            </li>
-            <li>
-              <a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-mail-line"></i> mohamednemr000@gmail.com
-              </a>
-            </li>
-            <li>
-              <span style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-map-pin-line"></i> <span data-i18n="footer.location">القاهرة، مصر</span>
-              </span>
-            </li>
+            <li><a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-phone-line" aria-hidden="true"></i> +20 127 579 5478</a></li>
+            <li><a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-whatsapp-line" aria-hidden="true"></i> <span data-i18n="footer.whatsapp_label">WhatsApp: 01275795478</span></a></li>
+            <li><a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-mail-line" aria-hidden="true"></i> mohamednemr000@gmail.com</a></li>
+            <li><span style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-map-pin-line" aria-hidden="true"></i> <span data-i18n="footer.location">Cairo, Egypt</span></span></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+        <p data-i18n="footer.rights">© 2026 Smartify. Smart Living, Simplified.</p>
       </div>
     </footer>
 
-    <!-- Framework & Application Scripts -->
     <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="js/i18n.js"></script>
+    <script src="js/quote.js"></script>
     <script src="js/main.js"></script>
-    
-    <!-- Interactive Quote Configurator Engine -->
-    <script>
-      function initQuoteLanding() {
-        const propTypeGroup = document.getElementById("property-type-group");
-        const propStateGroup = document.getElementById("property-state-group");
-        const areaGroup = document.getElementById("area-group");
-        const systemsGroup = document.getElementById("systems-group");
-        const budgetGroup = document.getElementById("budget-group");
-        const form = document.getElementById("quote-interactive-form");
-
-        if (!form) return;
-
-        // Single-select choice cards handler
-        function setupSingleChoice(container) {
-          if (!container) return;
-          const cards = container.querySelectorAll(".choice-card");
-          cards.forEach((card) => {
-            card.onclick = () => {
-              cards.forEach((c) => c.classList.remove("selected"));
-              card.classList.add("selected");
-              updateLiveSummary();
-            };
-          });
-        }
-
-        setupSingleChoice(propTypeGroup);
-        setupSingleChoice(propStateGroup);
-        setupSingleChoice(areaGroup);
-        setupSingleChoice(budgetGroup);
-
-        // Multi-select systems handler
-        if (systemsGroup) {
-          const systemCards = systemsGroup.querySelectorAll(".system-card");
-          systemCards.forEach((card) => {
-            card.onclick = () => {
-              card.classList.toggle("selected");
-              updateLiveSummary();
-            };
-          });
-        }
-
-        // Live Summary Update
-        function updateLiveSummary() {
-          const isEn = window.i18n && window.i18n.currentLang === 'en';
-
-          const propCard = propTypeGroup?.querySelector(".choice-card.selected");
-          const stateCard = propStateGroup?.querySelector(".choice-card.selected");
-          const areaCard = areaGroup?.querySelector(".choice-card.selected");
-          const budgetCard = budgetGroup?.querySelector(".choice-card.selected");
-
-          const selectedType = isEn 
-            ? (propCard?.getAttribute("data-value-en") || "Residential Apartment") 
-            : (propCard?.getAttribute("data-value") || "شقة سكنية");
-
-          const selectedState = isEn 
-            ? (stateCard?.getAttribute("data-value-en") || "Currently Occupied") 
-            : (stateCard?.getAttribute("data-value") || "ساكن حالياً");
-
-          const selectedArea = isEn 
-            ? (areaCard?.getAttribute("data-value-en") || "150 - 300 sqm") 
-            : (areaCard?.getAttribute("data-value") || "150 - 300 م²");
-
-          const selectedBudget = isEn 
-            ? (budgetCard?.getAttribute("data-value-en") || "Smart Comfort (Most Popular)") 
-            : (budgetCard?.getAttribute("data-value") || "Smart Comfort (الأكثر طلباً)");
-          
-          const selectedSystems = Array.from(systemsGroup?.querySelectorAll(".system-card.selected") || []);
-
-          const summaryProperty = document.getElementById("summary-property");
-          const summaryArea = document.getElementById("summary-area");
-          const summarySystemsCount = document.getElementById("summary-systems-count");
-          const summaryBudget = document.getElementById("summary-budget");
-
-          if (summaryProperty) summaryProperty.textContent = `${selectedType} (${selectedState})`;
-          if (summaryArea) summaryArea.textContent = selectedArea;
-          if (summarySystemsCount) {
-            summarySystemsCount.textContent = isEn 
-              ? `${selectedSystems.length} Smart Systems` 
-              : `${selectedSystems.length} أنظمة ذكية`;
-          }
-          if (summaryBudget) summaryBudget.textContent = selectedBudget;
-        }
-
-        updateLiveSummary();
-
-        // Listen for language toggles to update dynamic values
-        window.addEventListener('languageChanged', () => {
-          updateLiveSummary();
-        });
-
-        // Form Submit -> WhatsApp Message Generation
-        form.onsubmit = function (e) {
-          e.preventDefault();
-          const isEn = window.i18n && window.i18n.currentLang === 'en';
-          const name = document.getElementById("client-name")?.value.trim() || "";
-          const phone = document.getElementById("client-phone")?.value.trim() || "";
-          const notes = document.getElementById("client-notes")?.value.trim() || "";
-
-          const propCard = propTypeGroup?.querySelector(".choice-card.selected");
-          const stateCard = propStateGroup?.querySelector(".choice-card.selected");
-          const areaCard = areaGroup?.querySelector(".choice-card.selected");
-          const budgetCard = budgetGroup?.querySelector(".choice-card.selected");
-
-          let msg = "";
-          if (isEn) {
-            const selectedType = propCard?.getAttribute("data-value-en") || "Residential Apartment";
-            const selectedState = stateCard?.getAttribute("data-value-en") || "Currently Occupied";
-            const selectedArea = areaCard?.getAttribute("data-value-en") || "150 - 300 sqm";
-            const selectedBudget = budgetCard?.getAttribute("data-value-en") || "Smart Comfort";
-            const selectedSystems = Array.from(systemsGroup?.querySelectorAll(".system-card.selected") || [])
-              .map((c) => "• " + (c.getAttribute("data-system-en") || c.getAttribute("data-system")))
-              .join("\n");
-
-            msg = `🌟 *New Smart Home Quote Request (QR Scan)* 🌟
---------------------------------------
-👤 *Full Name:* ${name}
-📞 *Phone/WhatsApp:* ${phone}
-🏢 *Property Type:* ${selectedType}
-🔑 *Status:* ${selectedState}
-📐 *Approx Area:* ${selectedArea}
-💰 *Package Tier:* ${selectedBudget}
-
-⚙️ *Requested Systems:*
-${selectedSystems || "• None specified"}
-
-📝 *Client Notes:*
-${notes || "None"}
---------------------------------------
-🎁 *Included Offer:* 100% Free Consultation & Site Survey + 5-Year Certified Warranty.`;
-          } else {
-            const selectedType = propCard?.getAttribute("data-value") || "شقة سكنية";
-            const selectedState = stateCard?.getAttribute("data-value") || "ساكن حالياً";
-            const selectedArea = areaCard?.getAttribute("data-value") || "150 - 300 م²";
-            const selectedBudget = budgetCard?.getAttribute("data-value") || "Smart Comfort";
-            const selectedSystems = Array.from(systemsGroup?.querySelectorAll(".system-card.selected") || [])
-              .map((c) => "• " + c.getAttribute("data-system"))
-              .join("\n");
-
-            msg = `🌟 *طلب تصميم نظام ذكي جديد (مسح كود QR)* 🌟
---------------------------------------
-👤 *الاسم:* ${name}
-📞 *الهاتف/واتساب:* ${phone}
-🏢 *نوع العقار:* ${selectedType}
-🔑 *حالة المكان:* ${selectedState}
-📐 *المساحة:* ${selectedArea}
-💰 *مستوى الباقة:* ${selectedBudget}
-
-⚙️ *الأنظمة المطلوبة:*
-${selectedSystems || "• لم يتم تحديد أنظمة محددة"}
-
-📝 *ملاحظات العميل:*
-${notes || "لا توجد ملاحظات إضافية"}
---------------------------------------
-🎁 *يشمل العرض:* معاينة واستشارة هندسية مجانية 100% + ضمان معتمد 5 سنوات.`;
-          }
-
-          const targetNumber = window.SMARTIFY_CONFIG?.whatsapp || "201275795478";
-          const url = `https://wa.me/${targetNumber}?text=${encodeURIComponent(msg)}`;
-          window.open(url, "_blank");
-        };
-      }
-
-      document.addEventListener("DOMContentLoaded", initQuoteLanding);
-    </script>
   </body>
 </html>

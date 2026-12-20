@@ -1,43 +1,38 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>شركاء النجاح - Smartify</title>
-    <!-- Framework & Icon Stylesheets -->
+    <title data-i18n="partners.title">Compatible Global Ecosystems — Smartify</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="fonts/remixicon.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- Unified Header Navigation -->
     <header>
       <div class="nav-container">
-        <a href="index.html" class="logo-brand">
-          <div class="logo-icon">
-            <img src="images/icon.jpeg" alt="Smartify Icon" />
-          </div>
-          <span>SMARTIFY</span>
+        <a href="index.html" class="logo-brand" aria-label="Smartify — Smart Living, Simplified">
+          <img src="images/logo-lockup-black.svg" alt="Smartify — Smart Living, Simplified" />
         </a>
 
-        <nav class="nav-menu">
+        <nav class="nav-menu" aria-label="Primary">
           <div class="nav-links">
-            <a href="index.html" data-i18n="nav.home">الرئيسية</a>
-            <a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a>
-            <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-            <a href="about.html" class="active" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a>
-            <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+            <a href="index.html" data-i18n="nav.home">Home</a>
+            <a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a>
+            <a href="portfolio.html" data-i18n="nav.portfolio">Projects</a>
+            <a href="about.html" class="active" data-i18n="nav.about_faq">About &amp; FAQ</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
           </div>
 
           <div class="nav-actions">
-            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">اطلب تصميم نظامك</a>
-            <button class="lang-btn" aria-label="Toggle Language">
-              <i class="ri-global-line"></i>
-              <span>English</span>
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">Design Your System</a>
+            <button type="button" class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line" aria-hidden="true"></i>
+              <span>عربي</span>
             </button>
-
-            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
-              <i class="ri-menu-line"></i>
+            <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+              <i class="ri-menu-line" aria-hidden="true"></i>
             </button>
           </div>
         </nav>
@@ -46,160 +41,89 @@
 
     <main id="app-content">
       <section class="container">
-        <h1 style="text-align: center; margin-bottom: 0.5rem" data-i18n="partners.title">
-          شركاء النجاح العالمية
-        </h1>
+        <h1 style="text-align: center; margin-bottom: 0.6rem;" data-i18n="partners.title">Compatible Global Ecosystems</h1>
         <p class="section-subtitle" data-i18n="partners.subtitle">
-          نتعامل مع أكبر العلامات التجارية المصنعة للأنظمة الذكية والأجهزة القوية عالمياً
+          We integrate proven IoT and building automation ecosystems suited to your project specification.
         </p>
 
-        <div class="grid-3" style="margin-top: 3rem">
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 70px; height: 70px; font-size: 2rem">
-              <i class="ri-cpu-line"></i>
-            </div>
+        <div class="grid-3" style="margin-top: 2.5rem;">
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem;"><i class="ri-cpu-line" aria-hidden="true"></i></div>
             <h3 data-i18n="partners.p1">Tuya Smart</h3>
-            <p data-i18n="partners.p1_desc">
-              أكبر منصة IoT عالمية تربط ملايين الأجهزة والمقابس واللوحات الذكية.
-            </p>
+            <p data-i18n="partners.p1_desc">Broad IoT platform supporting lighting, switches, and connected sensors.</p>
           </div>
-
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 70px; height: 70px; font-size: 2rem">
-              <i class="ri-wifi-line"></i>
-            </div>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem;"><i class="ri-wifi-line" aria-hidden="true"></i></div>
             <h3 data-i18n="partners.p2">Sonoff</h3>
-            <p data-i18n="partners.p2_desc">
-              الماركة الأولى في مفاتيح الكهرباء اللاسلكية والحساسات عالية الاعتمادية.
-            </p>
+            <p data-i18n="partners.p2_desc">Wireless retrofit switches, smart relays, and energy-monitoring devices.</p>
           </div>
-
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 70px; height: 70px; font-size: 2rem">
-              <i class="ri-signal-tower-line"></i>
-            </div>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem;"><i class="ri-signal-tower-line" aria-hidden="true"></i></div>
             <h3 data-i18n="partners.p3">Aqara</h3>
-            <p data-i18n="partners.p3_desc">
-              أجهزة الاستشعار الأرقى مع دعم رسمي ومنظومة Apple HomeKit وZigbee 3.0.
-            </p>
+            <p data-i18n="partners.p3_desc">Zigbee 3.0 sensors and controllers with native Apple HomeKit support.</p>
           </div>
-
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 70px; height: 70px; font-size: 2rem">
-              <i class="ri-flashlight-line"></i>
-            </div>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem;"><i class="ri-building-line" aria-hidden="true"></i></div>
             <h3 data-i18n="partners.p4">Schneider Electric</h3>
-            <p data-i18n="partners.p4_desc">
-              الحلول الألمانية والأوروبية الفاخرة لوحة مفاتيح الأتمتة والمباني الكبرى.
-            </p>
+            <p data-i18n="partners.p4_desc">Architectural switches and enterprise building automation hardware.</p>
           </div>
-
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 70px; height: 70px; font-size: 2rem">
-              <i class="ri-lightbulb-line"></i>
-            </div>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem;"><i class="ri-lightbulb-line" aria-hidden="true"></i></div>
             <h3 data-i18n="partners.p5">Philips Hue</h3>
-            <p data-i18n="partners.p5_desc">
-              الأنظمة العالمية الأكثر ابتكاراً في الإضاءة الذكية والسيناريوهات الملونة.
-            </p>
+            <p data-i18n="partners.p5_desc">Precision dimming and ambient lighting scenes across interiors.</p>
           </div>
-
-          <div class="card" style="text-align: center; align-items: center">
-            <div class="card-icon" style="width: 70px; height: 70px; font-size: 2rem">
-              <i class="ri-speaker-line"></i>
-            </div>
+          <div class="card" style="text-align: center; align-items: center;">
+            <div class="card-icon" style="width: 64px; height: 64px; font-size: 1.8rem;"><i class="ri-speaker-3-line" aria-hidden="true"></i></div>
             <h3 data-i18n="partners.p6">Sonos / Bose</h3>
-            <p data-i18n="partners.p6_desc">
-              أنظمة التوزيع الصوتي والسينما المنزلية المعتمدة بتكامل لا سلكي ممتاز.
-            </p>
+            <p data-i18n="partners.p6_desc">Multi-room architectural audio solutions tailored to each zone.</p>
           </div>
         </div>
       </section>
-
-      <!-- CTA Banner -->
-      <section class="cta-banner">
-        <h2>هل تريد نظاماً متكاملاً بأرقى الماركات العالمية؟</h2>
-        <p>احصل على معاينة مجانية واستشارة تقنية من مهندسينا الآن</p>
-        <a href="quote.html" class="btn btn-secondary cta-button">احجز معاينة مجانية الآن</a>
-      </section>
     </main>
 
-    <!-- Footer -->
     <footer>
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="logo-brand">
-            <div class="logo-icon">
-              <img src="images/icon.jpeg" alt="Smartify Icon" />
-            </div>
-            <span>SMARTIFY</span>
+            <img src="images/logo-lockup-white.svg" alt="Smartify — Smart Living, Simplified" />
           </div>
-          <p data-i18n="footer.desc">
-            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار في مصر.
-          </p>
-          <div class="social-links">
-            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
-            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-            <a href="https://wa.me/201275795478" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
-            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
-          </div>
+          <p data-i18n="footer.desc">Intelligent Solutions Integrator. We bring smart systems together so spaces feel easier to live in, work in, and manage.</p>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.quick_links">روابط سريعة</h4>
+          <h4 data-i18n="footer.quick_links">Quick Links</h4>
           <ul>
-            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-            <li><a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a></li>
-            <li><a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a></li>
-            <li><a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a></li>
-            <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Projects</a></li>
+            <li><a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a></li>
+            <li><a href="quote.html" data-i18n="nav.quote">Design Your System</a></li>
           </ul>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.services_head">خدماتنا الذكية</h4>
+          <h4 data-i18n="footer.services_head">Solution Territories</h4>
           <ul>
-            <li><a href="services.html">Smart Home - المنازل الذكية</a></li>
-            <li><a href="services.html">Smart Office - المكاتب الذكية</a></li>
-            <li><a href="services.html">Smart Security - أقفال وكاميرات</a></li>
-            <li><a href="services.html">Smart Lighting - الإضاءة الذكية</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_home">Smart Living</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_office">Smart Business</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security</a></li>
           </ul>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
+          <h4 data-i18n="footer.contact_info">Contact</h4>
           <ul>
-            <li>
-              <a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-phone-line"></i> +20 127 579 5478
-              </a>
-            </li>
-            <li>
-              <a href="https://wa.me/201275795478" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; color: #25D366;">
-                <i class="ri-whatsapp-line"></i> واتساب: 01275795478
-              </a>
-            </li>
-            <li>
-              <a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-mail-line"></i> mohamednemr000@gmail.com
-              </a>
-            </li>
-            <li>
-              <span style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-map-pin-line"></i> القاهرة، مصر
-              </span>
-            </li>
+            <li><a href="tel:+201275795478"><i class="ri-phone-line" aria-hidden="true"></i> +20 127 579 5478</a></li>
+            <li><a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer"><i class="ri-whatsapp-line" aria-hidden="true"></i> <span data-i18n="footer.whatsapp_label">WhatsApp: 01275795478</span></a></li>
+            <li><a href="mailto:mohamednemr000@gmail.com"><i class="ri-mail-line" aria-hidden="true"></i> mohamednemr000@gmail.com</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+        <p data-i18n="footer.rights">© 2026 Smartify. Smart Living, Simplified.</p>
       </div>
     </footer>
 
-    <!-- Framework & Application Scripts -->
     <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="js/i18n.js"></script>
+    <script src="js/quote.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

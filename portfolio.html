@@ -1,43 +1,38 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title data-i18n="portfolio.title">أعمالنا وقصص النجاح - Smartify</title>
-    <!-- Framework & Icon Stylesheets -->
+    <title data-i18n="portfolio.title">Project Contexts &amp; Applications — Smartify</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="fonts/remixicon.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- Unified Header Navigation -->
     <header>
       <div class="nav-container">
-        <a href="index.html" class="logo-brand">
-          <div class="logo-icon">
-            <img src="images/icon.jpeg" alt="Smartify Icon" />
-          </div>
-          <span>SMARTIFY</span>
+        <a href="index.html" class="logo-brand" aria-label="Smartify — Smart Living, Simplified">
+          <img src="images/logo-lockup-black.svg" alt="Smartify — Smart Living, Simplified" />
         </a>
 
-        <nav class="nav-menu">
+        <nav class="nav-menu" aria-label="Primary">
           <div class="nav-links">
-            <a href="index.html" data-i18n="nav.home">الرئيسية</a>
-            <a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a>
-            <a href="portfolio.html" class="active" data-i18n="nav.portfolio">أعمالنا</a>
-            <a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a>
-            <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+            <a href="index.html" data-i18n="nav.home">Home</a>
+            <a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a>
+            <a href="portfolio.html" class="active" data-i18n="nav.portfolio">Projects</a>
+            <a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
           </div>
 
           <div class="nav-actions">
-            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">اطلب تصميم نظامك</a>
-            <button class="lang-btn" aria-label="Toggle Language">
-              <i class="ri-global-line"></i>
-              <span>English</span>
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">Design Your System</a>
+            <button type="button" class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line" aria-hidden="true"></i>
+              <span>عربي</span>
             </button>
-
-            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
-              <i class="ri-menu-line"></i>
+            <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+              <i class="ri-menu-line" aria-hidden="true"></i>
             </button>
           </div>
         </nav>
@@ -46,111 +41,76 @@
 
     <main id="app-content">
       <section class="container">
-        <h1
-          style="text-align: center; margin-bottom: 0.5rem"
-          data-i18n="portfolio.title"
-        >
-          أعمالنا وقصص النجاح
+        <h1 style="text-align: center; margin-bottom: 0.6rem;" data-i18n="portfolio.title">
+          Project Contexts &amp; Applications
         </h1>
         <p class="section-subtitle" data-i18n="portfolio.subtitle">
-          نماذج واقعية ومشاريع حقيقية قمنا بتنفيذها وتصميمها بأعلى معايير الجودة
+          Representative residential, commercial, and hospitality environments. Verified client case photography is added only with approved documentation.
         </p>
 
-        <div class="grid-3" style="margin-top: 3rem">
-          <!-- Project 1 -->
-          <div class="card">
+        <div class="grid-3" style="margin-top: 2.5rem;">
+          <article class="card">
             <div class="card-img-wrapper">
-              <svg viewBox="0 0 400 220" width="100%" height="100%">
-                <rect width="400" height="220" fill="#063B32" />
-                <path d="M100 160 L200 80 L300 160 Z" fill="#0B5C4D" />
-                <rect x="130" y="140" width="140" height="60" fill="#08483B" />
-                <rect x="180" y="160" width="40" height="40" fill="#D1E7DF" />
-                <circle cx="200" cy="110" r="10" fill="#D1E7DF" opacity="0.8" />
-              </svg>
+              <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
+                alt="Architectural living room inside a luxury residential villa with warm lighting"
+                loading="lazy"
+              />
             </div>
             <div class="blog-card-meta">
-              <span class="blog-tag" data-i18n="portfolio.tag_villas">فيلات سكنية</span>
-              <span data-i18n="portfolio.p1_area">المساحة: 600 م²</span>
+              <span class="blog-tag" data-i18n="portfolio.tag_villas">Residential</span>
+              <span data-i18n="portfolio.p1_area">Smart Living</span>
             </div>
-            <h3 data-i18n="portfolio.p1_title">مشروع فيلا التجمع الخامس</h3>
+            <h3 data-i18n="portfolio.p1_title">Luxury Residential Villa</h3>
             <p data-i18n="portfolio.p1_desc">
-              أتمتة كاملة للإضاءة، التكييف، الأقفال، والحديقة لفيلا بمساحة 600
-              متر مع نظام صوتي سينمائي.
+              Integrated lighting scenes, multi-zone climate scheduling, main-entry access, and garden automation planned around daily family routines.
             </p>
             <div class="card-action">
-              <a
-                href="quote.html"
-                class="btn btn-secondary"
-                style="width: 100%; text-align: center"
-                data-i18n="portfolio.view_details"
-                >شاهد تفاصيل المشروع</a
-              >
+              <a href="quote.html" class="btn btn-secondary" style="width: 100%;" data-i18n="portfolio.view_details">Plan a Similar Project</a>
             </div>
-          </div>
+          </article>
 
-          <!-- Project 2 -->
-          <div class="card">
+          <article class="card">
             <div class="card-img-wrapper">
-              <svg viewBox="0 0 400 220" width="100%" height="100%">
-                <rect width="400" height="220" fill="#08483B" />
-                <rect x="120" y="50" width="160" height="150" fill="#063B32" />
-                <rect x="140" y="70" width="30" height="30" fill="#D1E7DF" />
-                <rect x="195" y="70" width="30" height="30" fill="#D1E7DF" />
-                <rect x="140" y="115" width="30" height="30" fill="#D1E7DF" />
-                <rect x="195" y="115" width="30" height="30" fill="#D1E7DF" />
-              </svg>
+              <img
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
+                alt="Modern connected office workspace and meeting room interior"
+                loading="lazy"
+              />
             </div>
             <div class="blog-card-meta">
-              <span class="blog-tag" data-i18n="portfolio.tag_offices">شركات ومكاتب</span>
-              <span data-i18n="portfolio.p2_area">300 موظف</span>
+              <span class="blog-tag" data-i18n="portfolio.tag_offices">Commercial</span>
+              <span data-i18n="portfolio.p2_area">Smart Business</span>
             </div>
-            <h3 data-i18n="portfolio.p2_title">مقر شركة برمجيات بالشيخ زايد</h3>
+            <h3 data-i18n="portfolio.p2_title">Commercial Office Workspace</h3>
             <p data-i18n="portfolio.p2_desc">
-              تجهيز نظام مكاتب ذكية وتحكم بالصوت والأمان وإدارة الطاقة للمبنى
-              بالكامل.
+              Meeting room lighting and display scenes, controlled staff entry, and after-hours HVAC shutdown schedules.
             </p>
             <div class="card-action">
-              <a
-                href="quote.html"
-                class="btn btn-secondary"
-                style="width: 100%; text-align: center"
-                data-i18n="portfolio.view_details"
-                >شاهد تفاصيل المشروع</a
-              >
+              <a href="quote.html" class="btn btn-secondary" style="width: 100%;" data-i18n="portfolio.view_details">Plan a Similar Project</a>
             </div>
-          </div>
+          </article>
 
-          <!-- Project 3 -->
-          <div class="card">
+          <article class="card">
             <div class="card-img-wrapper">
-              <svg viewBox="0 0 400 220" width="100%" height="100%">
-                <rect width="400" height="220" fill="#0B5C4D" />
-                <rect x="80" y="90" width="240" height="100" fill="#063B32" />
-                <circle cx="200" cy="70" r="25" fill="#D1E7DF" opacity="0.9" />
-                <rect x="100" y="120" width="40" height="40" fill="#EAF4F1" />
-                <rect x="180" y="120" width="40" height="40" fill="#EAF4F1" />
-                <rect x="260" y="120" width="40" height="40" fill="#EAF4F1" />
-              </svg>
+              <img
+                src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=900&q=80"
+                alt="Minimal boutique hotel suite with calm integrated ambient lighting"
+                loading="lazy"
+              />
             </div>
             <div class="blog-card-meta">
-              <span class="blog-tag" data-i18n="portfolio.tag_hotels">فنادق وضيافة</span>
-              <span data-i18n="portfolio.p3_area">45 غرفة RCU</span>
+              <span class="blog-tag" data-i18n="portfolio.tag_hotels">Hospitality</span>
+              <span data-i18n="portfolio.p3_area">Smart Infrastructure</span>
             </div>
-            <h3 data-i18n="portfolio.p3_title">فندق بوتيك بالساحل الشمالي</h3>
+            <h3 data-i18n="portfolio.p3_title">Boutique Hospitality RCU</h3>
             <p data-i18n="portfolio.p3_desc">
-              نظام RCU ذكي لـ 45 غرفة فندقية مع تحكم كامل بالتكييف والدخول
-              وتوفير الطاقة.
+              Guest room welcome scenes, RFID door access, and vacant-room energy management for hospitality operations.
             </p>
             <div class="card-action">
-              <a
-                href="quote.html"
-                class="btn btn-secondary"
-                style="width: 100%; text-align: center"
-                data-i18n="portfolio.view_details"
-                >شاهد تفاصيل المشروع</a
-              >
+              <a href="quote.html" class="btn btn-secondary" style="width: 100%;" data-i18n="portfolio.view_details">Plan a Similar Project</a>
             </div>
-          </div>
+          </article>
         </div>
       </section>
     </main>
@@ -159,75 +119,53 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="logo-brand">
-            <div class="logo-icon">
-              <img src="images/icon.jpeg" alt="Smartify Icon" />
-            </div>
-            <span>SMARTIFY</span>
+            <img src="images/logo-lockup-white.svg" alt="Smartify — Smart Living, Simplified" />
           </div>
-          <p data-i18n="footer.desc">
-            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية
-            بأعلى أداء وأفضل أسعار.
-          </p>
+          <p data-i18n="footer.desc">Intelligent Solutions Integrator. We bring smart systems together so spaces feel easier to live in, work in, and manage.</p>
           <div class="social-links">
-            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
-            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-            <a href="https://wa.me/201275795478" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
-            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a>
+            <a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill" aria-hidden="true"></i></a>
           </div>
         </div>
         <div class="footer-links">
-          <h4 data-i18n="footer.quick_links">روابط سريعة</h4>
+          <h4 data-i18n="footer.quick_links">Quick Links</h4>
           <ul>
-            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-            <li><a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a></li>
-            <li><a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a></li>
-            <li><a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a></li>
-            <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Projects</a></li>
+            <li><a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a></li>
+            <li><a href="quote.html" data-i18n="nav.quote">Design Your System</a></li>
           </ul>
         </div>
         <div class="footer-links">
-          <h4 data-i18n="footer.services_head">خدماتنا الذكية</h4>
+          <h4 data-i18n="footer.services_head">Solution Territories</h4>
           <ul>
-            <li><a href="services.html">Smart Home - المنازل الذكية</a></li>
-            <li><a href="services.html">Smart Office - المكاتب الذكية</a></li>
-            <li><a href="services.html">Smart Security - أقفال وكاميرات</a></li>
-            <li><a href="services.html">Smart Lighting - الإضاءة الذكية</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_home">Smart Living</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_office">Smart Business</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_lighting">Smart Energy &amp; Lighting</a></li>
           </ul>
         </div>
         <div class="footer-links">
-          <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
+          <h4 data-i18n="footer.contact_info">Contact</h4>
           <ul>
-            <li>
-              <a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-phone-line"></i> +20 127 579 5478
-              </a>
-            </li>
-            <li>
-              <a href="https://wa.me/201275795478" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; color: #25D366;">
-                <i class="ri-whatsapp-line"></i> واتساب: 01275795478
-              </a>
-            </li>
-            <li>
-              <a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-mail-line"></i> mohamednemr000@gmail.com
-              </a>
-            </li>
-            <li>
-              <span style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-map-pin-line"></i> القاهرة، مصر
-              </span>
-            </li>
+            <li><a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-phone-line" aria-hidden="true"></i> +20 127 579 5478</a></li>
+            <li><a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-whatsapp-line" aria-hidden="true"></i> <span data-i18n="footer.whatsapp_label">WhatsApp: 01275795478</span></a></li>
+            <li><a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-mail-line" aria-hidden="true"></i> mohamednemr000@gmail.com</a></li>
+            <li><span style="display: inline-flex; align-items: center; gap: 8px;"><i class="ri-map-pin-line" aria-hidden="true"></i> <span data-i18n="footer.location">Cairo, Egypt</span></span></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+        <p data-i18n="footer.rights">© 2026 Smartify. Smart Living, Simplified.</p>
       </div>
     </footer>
 
-    <!-- Framework & Application Scripts -->
     <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="js/i18n.js"></script>
+    <script src="js/quote.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

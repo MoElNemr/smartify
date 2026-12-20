@@ -1,43 +1,38 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>باقات Smartify الذكية - Smartify</title>
-    <!-- Framework & Icon Stylesheets -->
+    <title data-i18n="packages.title">Smartify Planning Tiers</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" />
     <link rel="stylesheet" href="fonts/remixicon.css" />
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <!-- Unified Header Navigation -->
     <header>
       <div class="nav-container">
-        <a href="index.html" class="logo-brand">
-          <div class="logo-icon">
-            <img src="images/icon.jpeg" alt="Smartify Icon" />
-          </div>
-          <span>SMARTIFY</span>
+        <a href="index.html" class="logo-brand" aria-label="Smartify — Smart Living, Simplified">
+          <img src="images/logo-lockup-black.svg" alt="Smartify — Smart Living, Simplified" />
         </a>
 
-        <nav class="nav-menu">
+        <nav class="nav-menu" aria-label="Primary">
           <div class="nav-links">
-            <a href="index.html" data-i18n="nav.home">الرئيسية</a>
-            <a href="services.html" class="active" data-i18n="nav.services_packages">الخدمات والباقات</a>
-            <a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a>
-            <a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a>
-            <a href="contact.html" data-i18n="nav.contact">تواصل معنا</a>
+            <a href="index.html" data-i18n="nav.home">Home</a>
+            <a href="services.html" class="active" data-i18n="nav.services_packages">Solutions &amp; Packages</a>
+            <a href="portfolio.html" data-i18n="nav.portfolio">Projects</a>
+            <a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact</a>
           </div>
 
           <div class="nav-actions">
-            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">اطلب تصميم نظامك</a>
-            <button class="lang-btn" aria-label="Toggle Language">
-              <i class="ri-global-line"></i>
-              <span>English</span>
+            <a href="quote.html" class="btn btn-sm btn-primary nav-cta-btn" data-i18n="nav.quote">Design Your System</a>
+            <button type="button" class="lang-btn" aria-label="Toggle Language">
+              <i class="ri-global-line" aria-hidden="true"></i>
+              <span>عربي</span>
             </button>
-
-            <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
-              <i class="ri-menu-line"></i>
+            <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+              <i class="ri-menu-line" aria-hidden="true"></i>
             </button>
           </div>
         </nav>
@@ -47,174 +42,129 @@
     <main id="app-content">
       <section class="container">
         <div style="text-align: center; margin-bottom: 2rem;">
-          <a href="services.html" class="btn btn-secondary" style="font-size: 0.9rem; margin-bottom: 1rem;">
-            <i class="ri-arrow-right-line"></i> استكشف جميع حلول وخدمات Smartify المتكاملة
+          <a href="services.html" class="btn btn-secondary" style="font-size: 0.9rem; margin-bottom: 1.25rem;">
+            <i class="ri-arrow-left-line" aria-hidden="true"></i>
+            <span data-i18n="cta.explore_services">Explore Solutions</span>
           </a>
-          <h1 style="margin-bottom: 0.5rem">باقات Smartify الذكية</h1>
-          <p class="section-subtitle">
-            اختر الباقة المناسبة لاحتياجاتك ومساحتك مع إمكانية التعديل والتخصيص الكامل
+          <h1 style="margin-bottom: 0.5rem;" data-i18n="packages.title">Choose a starting scope for your space</h1>
+          <p class="section-subtitle" data-i18n="packages.subtitle">
+            Every tier is customized after a technical assessment. Warranty terms and delivery timeline are confirmed in your written proposal.
           </p>
         </div>
 
-        <div class="grid-4" style="margin-top: 2rem; align-items: stretch">
-          <!-- 1. Starter -->
+        <div class="grid-4" style="align-items: stretch;">
           <div class="card package-card">
-            <div class="card-icon"><i class="ri-plant-line"></i></div>
-            <h3>Smart Starter</h3>
-            <p>مثالية للشقق والغرف الفردية للبدء في عالم السمارت هوم.</p>
+            <div class="card-icon"><i class="ri-plant-line" aria-hidden="true"></i></div>
+            <h3 data-i18n="packages.starter">Smart Starter</h3>
+            <p data-i18n="packages.starter_desc">Focused starting scope for apartments or key living areas.</p>
             <ul class="package-features">
-              <li><i class="ri-check-line"></i> تحكم إضاءة 4 مناطق</li>
-              <li><i class="ri-check-line"></i> تحكم تكييف ذكي (1)</li>
-              <li><i class="ri-check-line"></i> تحكم صوتي (Alexa/Siri)</li>
-              <li><i class="ri-check-line"></i> تطبيق موبايل موحد</li>
-              <li><i class="ri-check-line"></i> ضمان سنتين</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.starter_f1">Essential smart lighting zones</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.starter_f2">Climate control starter integration</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.starter_f3">Mobile app &amp; supported voice assistants</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.starter_f4">Local manual override on wall switches</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.starter_f5">Manufacturer &amp; installation warranty per proposal</span></li>
             </ul>
             <div class="card-action">
-              <a href="quote.html" class="btn btn-outline" style="width: 100%; text-align: center;">اطلب الباقة</a>
+              <a href="quote.html" class="btn btn-outline" style="width: 100%;" data-i18n="packages.order_starter">Select Starter</a>
             </div>
           </div>
 
-          <!-- 2. Comfort (Featured) -->
           <div class="card package-card featured">
-            <div class="card-icon" style="background: var(--primary); color: #fff;">
-              <i class="ri-vip-crown-line"></i>
-            </div>
-            <h3>Smart Comfort</h3>
-            <p>الباقة الأكثر طلباً للتحكم الكامل في الشقق والفيلا الصغيرة.</p>
+            <div class="card-icon" style="background: var(--ink); color: #FFFFFF;"><i class="ri-vip-crown-line" aria-hidden="true"></i></div>
+            <h3 data-i18n="packages.comfort">Smart Comfort</h3>
+            <p data-i18n="packages.comfort_desc">Balanced multi-system integration across lighting, climate, and access.</p>
             <ul class="package-features">
-              <li><i class="ri-check-line"></i> تحكم إضاءة 10 مناطق</li>
-              <li><i class="ri-check-line"></i> تحكم تكييف ذكي (3)</li>
-              <li><i class="ri-check-line"></i> قفل ذكي بالبصمة</li>
-              <li><i class="ri-check-line"></i> تحكم ستائر كهربائية (2)</li>
-              <li><i class="ri-check-line"></i> حساسات حركة وسلامة</li>
-              <li><i class="ri-check-line"></i> ضمان 3 سنوات</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.comfort_f1">Expanded multi-room lighting scenes</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.comfort_f2">Multi-zone AC &amp; climate scheduling</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.comfort_f3">Main-entry smart lock integration</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.comfort_f4">Selected motorized curtain control</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.comfort_f5">Core motion &amp; safety sensors</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.comfort_f6">Warranty terms detailed by device tier</span></li>
             </ul>
             <div class="card-action">
-              <a href="quote.html" class="btn btn-primary" style="width: 100%; text-align: center;">اطلب الباقة الأكثر طلباً</a>
+              <a href="quote.html" class="btn btn-primary" style="width: 100%;" data-i18n="packages.order_comfort">Select Comfort</a>
             </div>
           </div>
 
-          <!-- 3. Luxury -->
           <div class="card package-card">
-            <div class="card-icon"><i class="ri-vip-diamond-line"></i></div>
-            <h3>Smart Luxury</h3>
-            <p>تغطية شاملة وفاخرة لجميع أجهزة الفيلات والقصور.</p>
+            <div class="card-icon"><i class="ri-vip-diamond-line" aria-hidden="true"></i></div>
+            <h3 data-i18n="packages.luxury">Smart Luxury</h3>
+            <p data-i18n="packages.luxury_desc">Comprehensive whole-property automation for villas and flagship spaces.</p>
             <ul class="package-features">
-              <li><i class="ri-check-line"></i> تحكم إضاءة مفتوح لكل المبنى</li>
-              <li><i class="ri-check-line"></i> أتمتة كاملة للتكييف والستائر</li>
-              <li><i class="ri-check-line"></i> نظام أمان وكاميرات ذكية</li>
-              <li><i class="ri-check-line"></i> نظام صوتي Multi-room</li>
-              <li><i class="ri-check-line"></i> أنظمة الري والحديقة الذكية</li>
-              <li><i class="ri-check-line"></i> ضمان 5 سنوات شامل</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.luxury_f1">Whole-property lighting &amp; architectural scenes</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.luxury_f2">Integrated climate, shading &amp; outdoor routines</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.luxury_f3">Multi-point smart access &amp; camera coverage</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.luxury_f4">Multi-room audio zone planning</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.luxury_f5">Energy visibility &amp; smart load scheduling</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.luxury_f6">Priority engineering handover &amp; support terms</span></li>
             </ul>
             <div class="card-action">
-              <a href="quote.html" class="btn btn-outline" style="width: 100%; text-align: center;">اطلب الباقة</a>
+              <a href="quote.html" class="btn btn-outline" style="width: 100%;" data-i18n="packages.order_luxury">Select Luxury</a>
             </div>
           </div>
 
-          <!-- 4. Business -->
           <div class="card package-card">
-            <div class="card-icon"><i class="ri-briefcase-line"></i></div>
-            <h3>Smart Business</h3>
-            <p>حلول مخصصة للمكاتب، الشركات والمشاريع الفندقية.</p>
+            <div class="card-icon"><i class="ri-briefcase-line" aria-hidden="true"></i></div>
+            <h3 data-i18n="packages.business">Smart Business</h3>
+            <p data-i18n="packages.business_desc">Tailored integration for commercial offices, developers, and hospitality.</p>
             <ul class="package-features">
-              <li><i class="ri-check-line"></i> أتمتة غرف الاجتماعات</li>
-              <li><i class="ri-check-line"></i> أجهزة دخول وبصمة حضور</li>
-              <li><i class="ri-check-line"></i> ترشيد طاقة المبنى الذكي</li>
-              <li><i class="ri-check-line"></i> لوحات RCU للفنادق</li>
-              <li><i class="ri-check-line"></i> دعم فني وصيانة 24/7</li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.business_f1">Meeting room scene &amp; display automation</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.business_f2">Staff access &amp; attendance integration options</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.business_f3">Scheduled lighting &amp; HVAC energy controls</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.business_f4">Hospitality RCU architecture &amp; panel planning</span></li>
+              <li><i class="ri-check-line" aria-hidden="true"></i> <span data-i18n="packages.business_f5">Commissioning documentation &amp; support SLA</span></li>
             </ul>
             <div class="card-action">
-              <a href="quote.html" class="btn btn-outline" style="width: 100%; text-align: center;">اطلب الباقة</a>
+              <a href="quote.html" class="btn btn-outline" style="width: 100%;" data-i18n="packages.order_business">Select Business</a>
             </div>
           </div>
         </div>
       </section>
-
-      <!-- CTA Banner -->
-      <section class="cta-banner">
-        <h2>جاهز لاختيار باقتك الذكية؟</h2>
-        <p>احصل على معاينة مجانية واستشارة تقنية من مهندسينا الآن</p>
-        <a href="quote.html" class="btn btn-secondary cta-button">احجز معاينة مجانية الآن</a>
-      </section>
     </main>
 
-    <!-- Footer -->
     <footer>
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="logo-brand">
-            <div class="logo-icon">
-              <img src="images/icon.jpeg" alt="Smartify Icon" />
-            </div>
-            <span>SMARTIFY</span>
+            <img src="images/logo-lockup-white.svg" alt="Smartify — Smart Living, Simplified" />
           </div>
-          <p data-i18n="footer.desc">
-            Smartify هي وجهتك الأولى لتصميم وتنفيذ أحدث الأنظمة والمنازل الذكية بأعلى أداء وأفضل أسعار في مصر.
-          </p>
-          <div class="social-links">
-            <a href="#" class="social-btn" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
-            <a href="#" class="social-btn" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
-            <a href="https://wa.me/201275795478" target="_blank" class="social-btn" aria-label="WhatsApp"><i class="ri-whatsapp-line"></i></a>
-            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
-          </div>
+          <p data-i18n="footer.desc">Intelligent Solutions Integrator. We bring smart systems together so spaces feel easier to live in, work in, and manage.</p>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.quick_links">روابط سريعة</h4>
+          <h4 data-i18n="footer.quick_links">Quick Links</h4>
           <ul>
-            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
-            <li><a href="services.html" data-i18n="nav.services_packages">الخدمات والباقات</a></li>
-            <li><a href="portfolio.html" data-i18n="nav.portfolio">أعمالنا</a></li>
-            <li><a href="about.html" data-i18n="nav.about_faq">من نحن والأسئلة الشائعة</a></li>
-            <li><a href="quote.html" data-i18n="nav.quote">اطلب تصميم نظامك</a></li>
+            <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="services.html" data-i18n="nav.services_packages">Solutions &amp; Packages</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">Projects</a></li>
+            <li><a href="about.html" data-i18n="nav.about_faq">About &amp; FAQ</a></li>
+            <li><a href="quote.html" data-i18n="nav.quote">Design Your System</a></li>
           </ul>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.services_head">خدماتنا الذكية</h4>
+          <h4 data-i18n="footer.services_head">Solution Territories</h4>
           <ul>
-            <li><a href="services.html">Smart Home - المنازل الذكية</a></li>
-            <li><a href="services.html">Smart Office - المكاتب الذكية</a></li>
-            <li><a href="services.html">Smart Security - أقفال وكاميرات</a></li>
-            <li><a href="services.html">Smart Lighting - الإضاءة الذكية</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_home">Smart Living</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_office">Smart Business</a></li>
+            <li><a href="services.html" data-i18n="footer.smart_security">Smart Security</a></li>
           </ul>
         </div>
-
         <div class="footer-links">
-          <h4 data-i18n="footer.contact_info">بيانات التواصل</h4>
+          <h4 data-i18n="footer.contact_info">Contact</h4>
           <ul>
-            <li>
-              <a href="tel:+201275795478" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-phone-line"></i> +20 127 579 5478
-              </a>
-            </li>
-            <li>
-              <a href="https://wa.me/201275795478" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; color: #25D366;">
-                <i class="ri-whatsapp-line"></i> واتساب: 01275795478
-              </a>
-            </li>
-            <li>
-              <a href="mailto:mohamednemr000@gmail.com" style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-mail-line"></i> mohamednemr000@gmail.com
-              </a>
-            </li>
-            <li>
-              <span style="display: inline-flex; align-items: center; gap: 8px;">
-                <i class="ri-map-pin-line"></i> القاهرة، مصر
-              </span>
-            </li>
+            <li><a href="tel:+201275795478"><i class="ri-phone-line" aria-hidden="true"></i> +20 127 579 5478</a></li>
+            <li><a href="https://wa.me/201275795478" target="_blank" rel="noopener noreferrer"><i class="ri-whatsapp-line" aria-hidden="true"></i> <span data-i18n="footer.whatsapp_label">WhatsApp: 01275795478</span></a></li>
+            <li><a href="mailto:mohamednemr000@gmail.com"><i class="ri-mail-line" aria-hidden="true"></i> mohamednemr000@gmail.com</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-i18n="footer.rights">جميع الحقوق محفوظة © Smartify 2026.</p>
+        <p data-i18n="footer.rights">© 2026 Smartify. Smart Living, Simplified.</p>
       </div>
     </footer>
 
-    <!-- Framework & Application Scripts -->
     <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="js/i18n.js"></script>
+    <script src="js/quote.js"></script>
     <script src="js/main.js"></script>
   </body>
 </html>

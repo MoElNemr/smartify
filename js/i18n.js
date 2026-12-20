@@ -5,7 +5,7 @@
 
 class I18nEngine {
   constructor() {
-    this.currentLang = localStorage.getItem('smartify_lang') || 'ar';
+    this.currentLang = localStorage.getItem('smartify_lang') || 'en';
     this.translations = {};
     this.init();
   }
